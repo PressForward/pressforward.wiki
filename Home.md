@@ -1,5 +1,5 @@
 Welcome to the pressforward wiki! Extensive documentation is forming here. 
 
-== Major Sections ==
+# Major Sections #
 
 [User Control][User-Control]
