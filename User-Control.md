@@ -12,6 +12,7 @@ The following options are used internally for setting user control.
  + Default: _edit_others_posts_
 * `pf_menu_add_nomination_access` - Access to the  Add Nomination menu page. 
  + Default: _edit_posts_
+From `admin.php ln 38`
 
 In constructing future user control options note the structure:
 pf_[feature type]_[feature name]_access
