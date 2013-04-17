@@ -16,4 +16,4 @@ The following options are used internally for setting user control.
 From: `admin.php ln 38`
 
 In constructing future user control options note the structure:
-`pf_access[ [feature type]_[feature name] ]`
+`pf_[feature type]_[feature name]_access`
