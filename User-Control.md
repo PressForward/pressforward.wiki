@@ -1,16 +1,16 @@
 The following options are used internally for setting user control.
 
-* `pf_access[menu_group]` - Overall access of the PressForward menu group in WordPress
+* `pf_menu_group_access` - Overall access of the PressForward menu group in WordPress
  + Default: _edit_posts_
-* `pf_access[menu_all_content]` - Access to the All Content menu page.
+* `pf_menu_all_content_access` - Access to the All Content menu page.
 * * Default: _edit_posts_
-* `pf_access[menu_under_review]` - Access to the Under Review menu page.
+* `pf_menu_under_review_access` - Access to the Under Review menu page.
  + Default: _edit_posts_
-* `pf_access[menu_preferences]` - Access to the Preferences page. 
+* `pf_menu_preferences_access` - Access to the Preferences page. 
  + Default: _edit_posts_
-* `pf_access[menu_feeder]` - Access to the Feeder menu page. 
+* `pf_menu_feeder_access` - Access to the Feeder menu page. 
  + Default: _edit_others_posts_
-* `pf_access[menu_add_nomination]` - Access to the  Add Nomination menu page. 
+* `pf_menu_add_nomination_access` - Access to the  Add Nomination menu page. 
  + Default: _edit_posts_
 
 From: `admin.php ln 38`
