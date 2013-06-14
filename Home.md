@@ -4,6 +4,8 @@ Welcome to the pressforward wiki! Extensive documentation is forming here.
 
 [[User Manual | User-Manual]]
 
+[[README | README]]
+
 [[User Control | User-Control]]
 
 [[Debugging | debug]]
