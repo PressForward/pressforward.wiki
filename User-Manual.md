@@ -1,4 +1,4 @@
-### How to Install
+### How to Install the Plugin
 1. Go to [https://github.com/PressForward/pressforward/tags](https://github.com/PressForward/pressforward/tags)
 1. Download the zip or tar.gz file of the most recent version
 1. Rename zipped folder 'pressforward'
