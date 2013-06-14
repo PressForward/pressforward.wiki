@@ -61,7 +61,7 @@ From left to right:
 + Select the **Double Arrow** to nominate the piece for editorial review
 + Select **Close** to exit the full post view.
 
-### How to Use the "Nominate This Bookmarklet
+### How to Use the "Nominate This" Bookmarklet
 In addition to nominating items in the feed via the double arrow button for each post, users can nominate content that is not accessible via RSS feeds using the **Nominate This** bookmarklet
 
 #### _Installing the Bookmarklet_
@@ -94,7 +94,9 @@ In addition to nominating items in the feed via the double arrow button for each
 1. Each item has a similar icon bar to the **All Content** with two variations
 ![Second Toolbar](https://lh5.googleusercontent.com/R_eZuFWBaEZ_3aJ6U3MHVLxUvEBoVyTbLdZEXz5cM25iW30TR0e1eacvuUJ9a34b7XXD2ZAwe-aRr343MxsKlWfACIuuc-lZiIjFaP4gcGlxytZosPvuHgHpOg)
    + The icon next to the comment counter **Archives** the nomination
-   + The **Double Arrow** sends the nomination to draft and will turn green 
+   + The **Double Arrow** sends the full content and metadata of the post into the regular WordPress dashboard as a draft post. The button will turn green 
+   + Nominated posts remain visible in Under Review until **Archived**
+
 1. After all the items have been sent to draft that you wish to publish, switch to the normal Wordpress **Posts** view to see them
 1. Check each post to ensure that it is formatted how you wish
 1. Publish like you would a standard Wordpress post
