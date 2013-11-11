@@ -4,6 +4,5 @@ The following feeds/sites are known not to work with PressForward. Currently the
 * http://www.starshipsofa.com/feed
 * http://www.zemanta.com/blog/feed/
 * http://globalhistoryatlse.wordpress.com/
-* http://gpdh.org/?feed=feedforward
 
 Particular related issues can be found in issues using [the Incompatible Feeds tag](https://github.com/PressForward/pressforward/issues?labels=Incompatible+Feeds).
