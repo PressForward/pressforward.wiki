@@ -10,4 +10,7 @@ Function order:
 * Check that the system has properly notified other actors that we have inside the overall iteration with the `iterate_going_switch`
 * Check if we are on the last key.
 * If we are, we'll need to reset the retrieval process and set the `iterate_going_switch` to zero, so no further iteration occurs. We'll also be setting the feed position back to zero.
-* 
+* If we are not then iterate the `feeds_iteration` variable in order to send the next iteration to the correct location.
+* If neither case is true than ... huh? We're going to log it.
+* Update the `feeds_iteration` option with the new value so the next iteration works.
+* Attempt to retrieve the feed (ln267)
