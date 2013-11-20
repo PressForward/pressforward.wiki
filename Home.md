@@ -10,4 +10,6 @@ Welcome to the pressforward wiki! Extensive documentation is forming here.
 
 [[Debugging | debug]]
 
+[[Developer Handbook | devbook]]
+
 [[Known Incompatible Feeds | broken-feeds]]
