@@ -1,6 +1,6 @@
 Function order:
 * Call `step_through_feedlist`
-* Retrieve feedlist using `pf_feedlist`
+* Retrieve feedlist using `pf_feedlist` (ln316)
 * Get `feeds_iteration` option to determine position.
 * Check if option indicates we are go to retrieve `feeds_go_switch`
 * Check what the last iteration was from option `prev_iteration`
