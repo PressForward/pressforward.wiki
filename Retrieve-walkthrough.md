@@ -13,4 +13,8 @@ Function order:
 * If we are not then iterate the `feeds_iteration` variable in order to send the next iteration to the correct location.
 * If neither case is true than ... huh? We're going to log it.
 * Update the `feeds_iteration` option with the new value so the next iteration works.
-* Attempt to retrieve the feed (ln267)
+* Attempt to retrieve the feed (ln266)
+* If it fails, log it.
+* Check for failure states and log
+* Check for bad process states and log.
+* If all is well, return the Feed as an object. 
