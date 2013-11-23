@@ -1,7 +1,7 @@
 Function order:
 * Call `import-cron.php`
 * Call `PF_Feed_Item::assemble_feed_for_pull()`
-* Call `PF_Feed_Item::get_the_feed_object()`
+* Call `PF_Feed_Item::get_the_feed_object()` (feed-items.php:ln321)
 * Call `PF_Feed_Retrieve::step_through_feedlist()`
 * Retrieve feedlist using `pf_feedlist` (ln316)
 * Get `feeds_iteration` option to determine position.
@@ -20,12 +20,19 @@ Function order:
 * If the feed is empty and this is the last feed, set all states ready to reset and return false.
 * Take the feed object and transform it into an object containing items we can understand by calling `feed_handler()` (slurp.php:ln265)
 * Set up the feed CPT
-* Check if the feed type is registered by a module by calling `PF_Feeds_Schema::get_pf_feed_type($id)`. (slurp.php:ln394)
+* Check if the feed type is on the Feed CPT by calling `PF_Feeds_Schema::get_pf_feed_type($id)`. (slurp.php:ln394)
 * Get post meta by id to check for feed type. (feeds.php:ln416)
 * IF an error is returned or a false is returned pass-through the fail data.
 * ELSE return the type.
+* Check if the feed's type exists with `PF_Feed_Retrieve::does_type_exist($type)`
+* Use `get_the_feed_object()` to get the object using the correct module function.
+* Unlock the process so that the system knows it can go ahead and retrieve another feed.
+* Return the translated set of items. 
 * Attempt to retrieve the feed (ln266)
 * If it fails, log it.
 * Check for failure states and log
 * Check for bad process states and log.
 * If all is well, return the Feed as an object. 
+* Begin the loop to move through each feed item and send it to the database. (feed-items.php:ln321)
+* Create each post and add the meta data to post_meta
+* Advance Feeds using `advance_feeds()`
