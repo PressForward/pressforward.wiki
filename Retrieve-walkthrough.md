@@ -9,13 +9,16 @@ Function order:
 * Check what the last iteration was from option `prev_iteration`
 * Insure current iteration count is one greater than the last count.
 * Check that we are past the last feed.
-* Get the feed data from the feedlist by taking what is stored in the `feeds_iteration` as the position of the array.
+* Get the feed data from the feedlist by taking what is stored in the `feeds_iteration` as the position of the array. (slurp.php:ln190)
 * Check that the system has properly notified other actors that we have inside the overall iteration with the `iterate_going_switch`
 * Check if we are on the last key.
 * If we are, we'll need to reset the retrieval process and set the `iterate_going_switch` to zero, so no further iteration occurs. We'll also be setting the feed position back to zero.
 * If we are not then iterate the `feeds_iteration` variable in order to send the next iteration to the correct location.
-* If neither case is true than ... huh? We're going to log it.
+* If neither case is true than ... huh? We're going to log it.  (slurp.php:ln235)
 * Update the `feeds_iteration` option with the new value so the next iteration works.
+* If the feed is empty or an error and it isn't the last key, re-call this function to get the next feed.
+* If the feed is empty and this is the last feed, set all states ready to reset and return false.
+* Take the feed object and transform it into an object we can understand (slurp.php:ln265)
 * Attempt to retrieve the feed (ln266)
 * If it fails, log it.
 * Check for failure states and log
