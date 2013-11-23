@@ -18,7 +18,12 @@ Function order:
 * Update the `feeds_iteration` option with the new value so the next iteration works.
 * If the feed is empty or an error and it isn't the last key, re-call this function to get the next feed.
 * If the feed is empty and this is the last feed, set all states ready to reset and return false.
-* Take the feed object and transform it into an object we can understand (slurp.php:ln265)
+* Take the feed object and transform it into an object containing items we can understand by calling `feed_handler()` (slurp.php:ln265)
+* Set up the feed CPT
+* Check if the feed type is registered by a module by calling `PF_Feeds_Schema::get_pf_feed_type($id)`. (slurp.php:ln394)
+* Get post meta by id to check for feed type. (feeds.php:ln416)
+* IF an error is returned or a false is returned pass-through the fail data.
+* ELSE return the type.
 * Attempt to retrieve the feed (ln266)
 * If it fails, log it.
 * Check for failure states and log
