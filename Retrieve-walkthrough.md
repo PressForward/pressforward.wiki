@@ -1,5 +1,8 @@
 Function order:
-* Call `step_through_feedlist`
+* Call `import-cron.php`
+* Call `PF_Feed_Item::assemble_feed_for_pull()`
+* Call `PF_Feed_Item::get_the_feed_object()`
+* Call `PF_Feed_Retrieve::step_through_feedlist()`
 * Retrieve feedlist using `pf_feedlist` (ln316)
 * Get `feeds_iteration` option to determine position.
 * Check if option indicates we are go to retrieve `feeds_go_switch`
