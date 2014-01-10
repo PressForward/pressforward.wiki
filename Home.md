@@ -8,6 +8,8 @@ Welcome to the pressforward wiki! Extensive documentation is forming here.
 
 [[User Control | User-Control]]
 
+[[List of Meta Fields on Published Content | meta-fields]]
+
 [[Debugging | debug]]
 
 [[Developer Handbook | devbook]]
