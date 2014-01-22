@@ -1,4 +1,4 @@
-# What is a Starter Bug?
+# What is a Starter Issue?
 
 Inspired by [Adobe's Brackets project](https://github.com/adobe/brackets/issues), a starter bug is a label for issues in the PressForward GitHub project. 
 
