@@ -14,6 +14,6 @@ Welcome to the pressforward wiki! Extensive documentation is forming here.
 
 [[Developer Handbook | devbook]]
 
-[[What are Starter Bugs | starter-bugs]]
+[[What are Starter Issues | starter-bugs]]
 
 [[Known Incompatible Feeds | broken-feeds]]
