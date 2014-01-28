@@ -1,6 +1,6 @@
 ### What is the PressForward Plugin?
 
-The PressForward Plugin is a tool for aggregating and curating content from the web from within the WordPress dashboard. It is designed to support bloggers and editorial teams who wish to aggregate and share content from a variety of sources.
+The PressForward Plugin is a tool for aggregating and curating content from the web from within the WordPress dashboard. It is designed by the [Roy Rosenzweig Center for History and New Media] (http://chnm.gmu.edu) to support bloggers and editorial teams who wish to aggregate and share content from a variety of sources.
 
 The plugin provides an RSS reader within the WordPress dashboard, a tool for collaborative editorial work, and a process for republishing aggregated content.
 
@@ -20,6 +20,11 @@ Publication features include:
 + Sends full content and metadata of nominated posts to regular WordPress dashboard for publishing.
 + Ability to auto-redirect published posts to original source.
 
+
+Screenshots and sample instructions for editorial groups are available in the [Editors’ Corner](http://digitalhumanitiesnow.org/editors-corner/instructions/) on [Digital Humanities Now](http://digitalhumanitiesnow.org), the largest publication using the PressForward plugin.
+
+
+
 ### What’s in the works for the PressForward plugin?
 
 Even with so many great features out of the box, we are not done! 
@@ -35,6 +40,8 @@ We are working hard on additional features to extend the functionality of the Pr
 + An automated recommendation system that predicts which items in the feed you are most likely to publish.
 
 In addition, we are working on an editor management plugin to make it even easier to coordinate multiple editors.
+
+
 
 Post questions and feedback to our Google Group:  
 [https://groups.google.com/forum/?fromgroups#!forum/pressforward-dev](https://groups.google.com/forum/?fromgroups#!forum/pressforward-dev)
