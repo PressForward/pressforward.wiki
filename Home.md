@@ -1,4 +1,4 @@
-Welcome to the pressforward wiki! Extensive documentation is forming here. 
+Welcome to the PressForward wiki! Extensive documentation is forming here. 
 
 # Major Sections #
 
