@@ -1,3 +1,3 @@
 [[The Retrieval Process | retrieve-walkthrough]]
 
-[[Terms used in the code | dev-terms]]
+[[Terms used in the code | Terms-used-throughout-development]]
