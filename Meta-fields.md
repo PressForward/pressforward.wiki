@@ -1,5 +1,37 @@
 The following meta fields and data are passed to stories that PressForward users take all the way to draft posts. They can be retrieved and displayed in templates with `get_post_meta`.
 
+On items:
+--------------------
+* item_id
+* source_title
+* item_date
+* item_author
+* item_link
+* item_feat_img
+* item_wp_date
+* item_tags
+* source_repeat
+* sortable_item_date
+* readable_status
+* revertible_feed_text
+* pf_feed_item_word_count
+
+Displayed
+--------------
+* origin_item_ID
+* nomination_count
+* submitted_by
+* source_title
+* posted_date
+* authors
+* nomination_permalink
+* date_nominated
+* item_tags
+* source_repeat
+
+
+Nominations
+--------------
 * `origin_item_ID` - The unique ID of the feed-item within the PressForward site. 
 * `nomination_count` - The number of times a feed-item was nominated.
 * `submitted_by` - The numerical user ID who first submitted the post. 
