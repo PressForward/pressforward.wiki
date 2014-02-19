@@ -16,6 +16,8 @@ _You can either add feeds one at a time or import them from another reader with 
    + File does not necessarily have to exist, ie you can use a dropbox-generated url
 1. Save Changes
 
+_**When installing 2.3 or 2.4 be sure to click "Switch Feeds to new retrieval setup." Note: you only need to do this one time after updating to 2.3 or 2.4**_
+
 ### Preferences
 _Select the **Preferences** menu from the **PressForward** tab in the Wordpress Dashboard_
 
