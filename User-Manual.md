@@ -21,8 +21,9 @@ _The feeds you add will populate content on the “All Content” page and a lis
    + No HTTPS allowed
    + Link Needs to be live http:// link, no local files
    + File does not necessarily have to exist, ie you can use a dropbox-generated url
-1. Save Changes
-1. If you are installing version 2.3 or 2.4, you will need to click the _**Switch feeds to new retrieval setup**_ button after adding your first feeds.  This only needs to be done once.  
+1. Save Options
+1. You will see a confirmation dialog box that confirms the addition of the feed.
+1. If you are upgrading from any version lower than 2.2 to any version higher than 2.3, you will need to click the _**Switch feeds to new retrieval setup**_ button.  This only needs to be done once at the time of the upgrade. If you are installing any version higher than 2.3 for the first time, or upgrading from 2.3 to any higher version, you do not need to click this button.
 1. Click on **Subscribed Feeds** to confirm that each feed has been uploaded. The posts sent via the feeds will appear on the **All Content** page.
 
 
