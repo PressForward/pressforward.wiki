@@ -24,7 +24,7 @@ _The feeds you add will populate content on the “All Content” page and a lis
 1. Save Options
 1. You will see a confirmation dialog box that confirms the addition of the feed.
 1. If you are upgrading from any version lower than 2.2 to any version higher than 2.3, you will need to click the _**Switch feeds to new retrieval setup**_ button.  This only needs to be done once at the time of the upgrade. If you are installing any version higher than 2.3 for the first time, or upgrading from 2.3 to any higher version, you do not need to click this button.
-1. Click on **Subscribed Feeds** to confirm that each feed has been uploaded. The posts sent via the feeds will appear on the **All Content** page.
+1. The **Subscribed Feeds** menu will list all of the feed subscriptions. The posts sent via the feeds will appear on the **All Content** page.
 
 
 ### Preferences
