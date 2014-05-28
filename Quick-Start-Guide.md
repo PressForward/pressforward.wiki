@@ -1,0 +1,1 @@
+To duplicate in WordPress SVN
