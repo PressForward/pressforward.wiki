@@ -1,18 +1,20 @@
 Welcome to the PressForward wiki! Extensive documentation is forming here. 
 
-# Major Sections #
+### Major Sections
 
 [[About | About]]
+
+[[Quick Start Guide | Quick-Start-Guide]]
 
 [[User Manual | User-Manual]]
 
 [[User Control | User-Control]]
 
-[[List of Meta Fields on Published Content | meta-fields]]
-
 [[Debugging | debug]]
 
 [[Developer Handbook | devbook]]
+
+[[List of Meta Fields on Published Content | meta-fields]]
 
 [[What are Starter Issues | starter-issues]]
 
