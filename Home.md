@@ -1,3 +1,5 @@
+![](http://pressforward.org/wp-content/uploads/2014/05/PressForwardDirectoryImage.jpg)
+
 Welcome to the PressForward wiki! Extensive documentation is forming here. 
 
 ### Major Sections
