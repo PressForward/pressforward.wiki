@@ -4,31 +4,31 @@ _The plugin provides a feed reader within the WordPress dashboard, a tool for co
 
 
 ### How to Install
-1. Go to [https://github.com/PressForward/pressforward/tags](https://github.com/PressForward/pressforward/tags)
+1. Go to the <a href="https://github.com/PressForward/pressforward/tags">latest version on GitHub</a>.
 1. Download the zip or tar.gz file of the most recent version
 1. Rename zipped folder 'pressforward'
-1. Place the ‘pressforward’ folder in your ‘/wp-content/plugins’ directory in your **FTP client**.
-1. Activate plugin via the **Installed Plugins** menu in the Wordpress Dashboard
-1. The installed plug-in should now appear in your toolbar on your Wordpress Dashboard. Clicking on the item will provide a dropdown menu. (note: a collapsed toolbar will appear differently on your page.) Take a moment to click through each of the PressForward menus and familiarize yourself with the structure of the plugin.
+1. Place the ‘pressforward’ folder in your ‘/wp-content/plugins’ directory in your FTP client.
+1. Activate plugin via the "Installed Plugins" menu in the Wordpress Dashboard
+1. The PressForward menu should now appear in your Wordpress Dashboard. Clicking on the PressForward icon will display tabs. (note: a collapsed menu will appear differently on your page.) Take a moment to click through each of the PressForward tabs and familiarize yourself with the structure of the plugin.
 
 
 ### How to Add Feeds
-_The feeds you add will populate content on the “All Content” page and a list of the feeds to which you have subscribed will appear on the “Subscribed Feeds” page. If this is your first time using feeds, please visit the tutorial available [here](http://www.paulstamatiou.com/how-to-getting-started-with-rss/). There are two ways to add feeds. You can either add feeds one at a time or import them from another reader with an OPML file._
+_The feeds you add will populate content on the “All Content” panel and a list of the feeds to which you have subscribed will appear on the “Subscribed Feeds” panel. If this is your first time using feeds, please visit the tutorial available [here](http://www.paulstamatiou.com/how-to-getting-started-with-rss/). There are two ways to add feeds. You can either add feeds one at a time or import them with an OPML file._
 
-1. Select the **Feeder** panel from the **PressForward** menu in the Wordpress Dashboard
+1. Select the **Add Feed** tab from the **PressForward** menu in the Wordpress Dashboard
 1. To add a single feed just past the complete URL (http://...) or RSS path into the "Add Single Feed" box
 1. To add a list of feeds copy the link to the OPML file into the "Add OPML" box
    + No HTTPS allowed
    + Link Needs to be live http:// link, no local files
-   + File does not necessarily have to exist, ie you can use a dropbox-generated url
+   + File does not necessarily have to exist, i.e. you can use a dropbox-generated url
 1. Save Options
 1. You will see a confirmation dialog box that confirms the addition of the feed.
-1. If you are upgrading from any version lower than 2.2 to any version higher than 2.3, you will need to click the _**Switch feeds to new retrieval setup**_ button.  This only needs to be done once at the time of the upgrade. If you are installing any version higher than 2.3 for the first time, or upgrading from 2.3 to any higher version, you do not need to click this button.
+1. If you are upgrading from any version lower than 2.2 to any version higher than 2.3, you will need to click the _**Switch feeds to new retrieval setup**_ button. This only needs to be done once at the time of the upgrade. If you are installing any version higher than 2.3 for the first time, or upgrading from 2.3 to any higher version, you do not need to click this button.
 1. The **Subscribed Feeds** menu will list all of the feed subscriptions. The posts sent via the feeds will appear on the **All Content** page.
 
 
 ### Preferences
-_The PressForward plug-in requires several settings in order to function appropriately. Select the **Preferences** panel from the **PressForward** menu in the left toolbar and set the following preferences:_
+_The PressForward plugin requires several settings in order to function appropriately. Select the **Preferences** tab from the **PressForward** menu in the left toolbar and set the following preferences:_
 
 #### _Modules_
 
@@ -41,19 +41,19 @@ _The PressForward plug-in requires several settings in order to function appropr
 1. **Redirect Box** - Enable site viewers’ automatic redirect to posts’ original content after a number of seconds (eg, 0= no redirect; 5 = 5 seconds)
 
 #### _User Control_
-_The PressForward plug-in allows for multiple users to add, nominate and post content. For a list and description of Wordpress User Roles see the [Wordpress Codex article](http://codex.wordpress.org/Roles_and_Capabilities). Modify these settings under **Preferences** and **User Control**. These settings can be modified at any time._
+_The PressForward plugin allows for multiple users to add, nominate and post content. For a list and description of Wordpress User Roles see the [Wordpress Codex article](http://codex.wordpress.org/Roles_and_Capabilities). Modify these settings under **Preferences** and **User Control**. These settings can be modified at any time._
 
 1. **PressForward Menu Group** - users can see the plugin in the left toolbar
 1. **All Content Menu** - users can see all the content from feeds and nominate items
 1. **Under Review Menu** - users can see all the nominated items and send them to draft
 1. **Preferences Menu** - users can access and alter Preferences
-1. **Feeder Menu** - users can add feeds
+1. **Add Feed Menu** - users can add feeds
 1. **Internal Commenting Menu** - this menu is currently under development but will contain options for controlling the commenting features of the plugin
 1. **Internal Commenting Feature** - users can use the commenting function
 1. **Debugging Log** - users can access the **View Log** menu to view the feed retrieval log  
 
 ### How to Read and Nominate Content
-_Familiarize yourself with the organization of the content pages. Content items are populated from your subscribed feeds. (You can view a list of your feeds under **Subscribed Feeds** and add more feeds in **Feeder**.)  In both **All Content** and **Under Review** panel users have the option of viewing items in several ways, outlined below. Users may also select **Full Screen** mode by selecting that option on the top of the page. In **All Content** the user may also **Refresh** to update the content._
+_Familiarize yourself with the organization of the content panels. Content items are populated from your subscribed feeds. (You can view a list of your feeds under **Subscribed Feeds** and add more feeds in **Add Feeds**.)  In both **All Content** and **Under Review** panels users have the option of viewing items in several ways, outlined below. Users may also select **Full Screen** mode by selecting that option on the top of the page. In **All Content** the user may also **Refresh** to update the content._
 
 1. Select the **All Content** panel from the **PressForward** menu in the left toolbar
 1. There are two main ways to read the items in **All Content**:
@@ -62,7 +62,7 @@ _Familiarize yourself with the organization of the content pages. Content items 
    + To read the full item, click on the title. This will launch the reading view. From here you can navigate between articles, click "respond to this post" in order to add a comment, star items to return to later, and nominate items for publication. If you want to go back to the “snippet” view, use the "X" in the top right corner or the "close" button in the bottom right corner. To move to the Previous or Next item click on the titles.
 ![Full Article Text](https://lh5.googleusercontent.com/2WbnVX04dZVFxLt48zX_HqMeZw1Q9yLr6sJa6ZyvjAzvi9JdmS6MYoWXqgpMdKD2tvygvoXYMPnmYl2ikn2VG7u4KaghpYOZw1Wsb9RTudCy3tA6k1tFPPkBtQ)
 
-The bar that appears with each individual post enables you to interact with each item and to select particular items for publication.
+The toolbar that appears with each individual post enables you to interact with each item and to select particular items for publication.
 ![Toolbar](https://lh5.googleusercontent.com/ulWIAzQf9KpsweJohTciufkLEGWZgfQ4q17NpoOjO35AwLQYn05a3gsTz4ARRDZ0dqpfs4h11-vp9VmIQlHqXnMO1Z1zvHyne1hsZkZBEtWMPDK6GLziBKxd9Q)
 
 From left to right:
@@ -98,7 +98,7 @@ _In addition to nominating items in the feed via the double arrow button for eac
 
 ### How to Review and Publish Nominations
 
-1. Select the **Under Review** panel from the **PressForward** menu in the left toolbar.
+1. Select the **Under Review** panel from the **PressForward** menu.
 1. Extended content of all the nominated items will appear in a list view.
 ![Under Review](https://lh6.googleusercontent.com/Jw3smeVE0Six0WBHK0v8oYAsabLuvYrr2NNDYIwb5VIoQwJ-xCPT44c25g-nMjVgogXck85-kCDCfg5fcO7jk5taxZM_rTThFI62XfngqhoF4GEzlYArUbogDQ)
 1. Nominated items can be sorted by item date or by date nominated via buttons on top left.
@@ -109,7 +109,7 @@ _In addition to nominating items in the feed via the double arrow button for eac
    + The double arrow icon sends the full content and metadata of the post into the regular WordPress dashboard as a draft post. The button will turn green.
    + Nominated posts remain visible in **Under Review** until archived.
 1. To read the full item, click on the title. This will launch the reading view. From here you can navigate between articles, add a comment, star items to return to later, and send items to draft for publication. If you want to go back to the “snippet” view, use the "X" in the top right corner or the "close" button in the bottom right corner.
-1. After all the items have been sent to draft that you wish to publish, switch to the **Posts** menu in the WordPress toolbar to view them.
-1. Addtional metadata related to each post is visible if you enable the "Custom Fields," available from the "Screen Options" in the top right corner.
+1. After all the items have been sent to draft that you wish to publish, switch to the WordPress **Posts** menu to view them.
+1. Additional metadata related to each post is visible if you enable the "Custom Fields," available from the "Screen Options" in the top right corner.
 1. Check each post to ensure that it is formatted how you wish.
 1. Publish like you would a standard WordPress post.
