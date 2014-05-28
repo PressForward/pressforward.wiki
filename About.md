@@ -1,3 +1,4 @@
+![](file:///users/joanftroyano/desktop/pressforwarddirectoryimage.jpg)
 ### What is the PressForward Plugin?
 
 The PressForward Plugin is a tool for aggregating and curating content from the web from within the WordPress dashboard. It is designed by the [Roy Rosenzweig Center for History and New Media] (http://chnm.gmu.edu) to support bloggers and editorial teams who wish to aggregate and share content from a variety of sources.
@@ -37,9 +38,8 @@ We are working hard on additional features to extend the functionality of the Pr
    + Filter by number of comments. 
    + Sort feeds into folders for targeted reading.
 + Search across all feeds within the PressForward plugin.
-+ An automated recommendation system that predicts which items in the feed you are most likely to publish.
 
-In addition, we are working on an editor management plugin to make it even easier to coordinate multiple editors.
+In addition, we are working on an editor management plugin to make it even easier to coordinate multiple editors and an automated recommendation system that predicts which items in the feed you are most likely to publish.
 
 
 
