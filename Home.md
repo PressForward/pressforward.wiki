@@ -5,19 +5,14 @@ Welcome to the PressForward wiki! Extensive documentation is forming here.
 ### Major Sections
 
 [[About | About]]
-
-[[Quick Start Guide | Quick-Start-Guide]]
+* [[FAQ | FAQ]]
 
 [[User Manual | User-Manual]]
-
-[[User Control | User-Control]]
-
-[[Debugging | debug]]
+* [[Quick Start Guide | Quick-Start-Guide]]
+* [[User Control | User-Control]]
+* [[Debugging | debug]]
 
 [[Developer Handbook | devbook]]
-
-[[List of Meta Fields on Published Content | meta-fields]]
-
-[[What are Starter Issues | starter-issues]]
-
-[[Known Incompatible Feeds | broken-feeds]]
+* [[List of Meta Fields on Published Content | meta-fields]]
+* [[What are Starter Issues | starter-issues]]
+* [[Known Incompatible Feeds | broken-feeds]]
