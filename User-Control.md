@@ -6,11 +6,11 @@ The following options are used internally for setting user control.
 * * Default: _edit_posts_
 * `pf_menu_under_review_access` - Access to the Under Review menu page.
  + Default: _edit_posts_
-* `pf_menu_preferences_access` - Access to the Preferences page. 
- + Default: _edit_posts_
-* `pf_menu_feeder_access` - Access to the Feeder menu page. 
+* `pf_menu_feeder_access` - Access to the Add Feed menu page. 
  + Default: _edit_others_posts_
-* `pf_menu_add_nomination_access` - Access to the  Add Nomination menu page. 
+* `pf_menu_add_nomination_access` - Access to the Add Nomination menu page. 
+ + Default: _edit_posts_
+* `pf_menu_preferences_access` - Access to the Preferences page. 
  + Default: _edit_posts_
 
 From: `admin.php ln 38`
