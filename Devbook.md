@@ -1,3 +1,11 @@
+[[Terms used in the Code | Terms-used-throughout-development]]
+
 [[The Retrieval Process | retrieve-walkthrough]]
 
-[[Terms used in the code | Terms-used-throughout-development]]
+[[Meta Fields | Meta-fields]]
+
+[[Debugging  | Debug]]
+
+[[Broken Feeds | Broken-feeds]]
+
+
