@@ -1,1 +1,1 @@
-![](http://pressforward.org/wp-content/uploads/2014/05/PressForwardDirectoryImage.jpg)
+http://pressforward.org/wp-content/uploads/2013/08/cropped-pressforward_logo.png
