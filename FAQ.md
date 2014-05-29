@@ -23,4 +23,25 @@ Here’s a list of frequently asked questions about the plugin:
 **How can I attribute content to the original author and source?**
 > The original author and source of all aggregated content is retained and visible at each stage within PressForward. A link to the original site of publication is available at the bottom of each draft post. The original author’s name will appear with a republished post if you use WordPress default themes such as [Twenty Fourteen](http://wordpress.org/themes/twentyfourteen), or you can make your own site display additional information by revealing [Custom Fields](http://codex.wordpress.org/Custom_Fields).
 
+**Can you point me to some publications that use PressForward?** 
+> Yes. [Digital Humanities Now](www.digitalhumanitiesnow.org) and [dh+lib](http://acrl.ala.org/dh/) both use PressForward to power their collaboratively-edited publications. 
+
+**Will PressForward work on a multisite or network site?**
+> Yes; however, the multisite administrator must activate the PressForward plugin from the multisite plugin administration panel first in order to make it available to sub-site administrators and users. Each individual sub-site on a multisite can then decide whether or not to activate the plugin. 
+
+**How often does PressForward refresh and check for more sources?**
+> Every thirty minutes, PressForward pulls in new items from your feeds.
+
+**Why do I see short excerpts from some articles and the full content of others?**
+> This originates with the feed you’ve added, rather than with PressForward. Some feeds choose only to syndicate excerpts, rather than the full article. 
+
+**Where can I find more extensive documentation?** 
+> The [PressForward repository on GitHub](https://github.com/PressForward/pressforward) and [PressForward’s own site](http://pressforward.org/) both include more extensive information about the plugin and its development. 
+
+**Who built PressForward?** 
+> PressForward was created by the [Roy Rosenzweig Center for History and New Media](http://chnm.gmu.edu/) as part of a larger effort to develop tools and methods to facilitate the aggregation, curation, and redistribution of scholarship on the open web. PressForward was funded by the Alfred P. Sloan foundation. 
+
+**I’ve got a question not listed here. How can I get an answer?**
+> The PressForward team will monitor and respond to questions posted on the support forum in the WordPress directory. Ask! We’re happy to help. 
+
 
