@@ -5,8 +5,10 @@
 ### [[About | About]]
 * [[FAQ | FAQ]]
 
-### [[User Manual | User-Manual]]
+### [[Using PressForward | Using-PressForward]]
 * [[Quick Start Guide | Quick-Start-Guide]]
+* [[Installation Instructions | Installation-Instructions]]
+* [[Full User Manual | User-Manual]]
 * [[User Control | User-Control]]
 * [[Debugging | debug]]
 
@@ -14,4 +16,5 @@
 * [[Terms used in the Code | Terms-used-throughout-development]]
 * [[The Retrieval Process | retrieve-walkthrough]]
 * [[Meta Fields | Meta-fields]]
+* [[Starter Issues | starter-issues]]
 * [[Broken Feeds | Broken-feeds]]
