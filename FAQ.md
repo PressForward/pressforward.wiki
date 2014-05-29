@@ -40,7 +40,7 @@ Here’s a list of frequently asked questions about the plugin:
 > The original author and source of all aggregated content is retained and visible at each stage within PressForward. A link to the original site of publication is available at the bottom of each draft post. The original author’s name will appear with a republished post if you use WordPress default themes such as [Twenty Fourteen](http://wordpress.org/themes/twentyfourteen), or you can make your own site display additional information by revealing [Custom Fields](http://codex.wordpress.org/Custom_Fields).
 
 #####**Can you point me to some publications that use PressForward?** 
-> Yes. [Digital Humanities Now](www.digitalhumanitiesnow.org) and [dh+lib](http://acrl.ala.org/dh/) both use PressForward to power their collaboratively-edited publications. 
+> Yes. [Digital Humanities Now](http://digitalhumanitiesnow.org) and [dh+lib](http://acrl.ala.org/dh/) both use PressForward to power their collaboratively-edited publications. 
 
 #####**Will PressForward work on a multisite or network site?**
 > Yes; however, the multisite administrator must activate the PressForward plugin from the multisite plugin administration panel first in order to make it available to sub-site administrators and users. Each individual sub-site on a multisite can then decide whether or not to activate the plugin. 
