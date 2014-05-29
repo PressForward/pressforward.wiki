@@ -1,6 +1,22 @@
 The PressForward Plugin uses RSS and Atom feeds to aggregate content and then allows you to read, discuss, select, and republish items discovered through your feeds on your own WordPress site. 
 
-Here’s a list of frequently asked questions about the plugin:  
+####Here’s a list of frequently asked questions about the plugin:  
+Will PressForward aggregate all types of content?
+Who can see my feed subscriptions? 
+Can I choose what to publish? 
+Will PressForward work with my theme?
+Can I change the way the item looks on my site?  
+Am I allowed to republish content created by other people? 
+How can I attribute content to the original author and source?
+Can you point me to some publications that use PressForward? 
+Will PressForward work on a multisite or network site?
+How often does PressForward refresh and check for more sources?
+Why do I see short excerpts from some articles and the full content of others?
+Where can I find more extensive documentation? 
+Who built PressForward? 
+I’ve got a question not listed here. How can I get an answer? 
+
+
 
 #####**Will PressForward aggregate all types of content?**
 > Yes, PressForward will aggregate any content sent via an RSS or Atom feed, including video and images and tweets published with Tumblr, Pinterest, YouTube, or Twitter. You also can add any content from the open web using our [Nominate This! bookmarklet.](User-Manual#how-to-use-the-nominate-this-bookmarklet)
