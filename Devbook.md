@@ -1,11 +1,11 @@
-[[Terms used in the Code | Terms-used-throughout-development]]
+We welcome volunteers to help develop and extend PressForward functionality or modules. Our GPL2 license also allows you to fork and modify the code to suit your needs.
 
-[[The Retrieval Process | retrieve-walkthrough]]
+You can find detailed information about the code on this wiki, including [issues that are good for beginners](https://github.com/PressForward/pressforward/wiki/Starter-Issues).
 
-[[Meta Fields | Meta-fields]]
-
-[[Debugging  | Debug]]
-
-[[Broken Feeds | Broken-feeds]]
-
+* [[Terms used in the Code | Terms-used-throughout-development]]
+* [[The Retrieval Process | retrieve-walkthrough]]
+* [[Meta Fields | Meta-fields]]
+* [[Debugging  | Debug]]
+* [[Starter Issues | starter-issues]]
+* [[Broken Feeds | Broken-feeds]]
 
