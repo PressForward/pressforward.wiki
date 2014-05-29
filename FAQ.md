@@ -1,20 +1,20 @@
 The PressForward Plugin uses RSS and Atom feeds to aggregate content and then allows you to read, discuss, select, and republish items discovered through your feeds on your own WordPress site. 
 
 ####Here’s a list of frequently asked questions about the plugin:  
-* Will PressForward aggregate all types of content?
-* Who can see my feed subscriptions? 
-* Can I choose what to publish? 
-* Will PressForward work with my theme?
-* Can I change the way the item looks on my site?  
-* Am I allowed to republish content created by other people? 
-* How can I attribute content to the original author and source?
-* Can you point me to some publications that use PressForward? 
-* Will PressForward work on a multisite or network site?
-* How often does PressForward refresh and check for more sources?
-* Why do I see short excerpts from some articles and the full content of others?
-* Where can I find more extensive documentation? 
-* Who built PressForward? 
-I’ve got a question not listed here. How can I get an answer? 
+* [Will PressForward aggregate all types of content?](FAQ#will-pressforward-aggregate-all-types-of-content)
+* [Who can see my feed subscriptions?](FAQ#who-can-see-my-feed-subscriptions)
+* [Can I choose what to publish?](FAQ#can-i-choose-what-to-publish)
+* [Will PressForward work with my theme?](FAQ#will-pressforward-work-with-my-theme)
+* [Can I change the way the item looks on my site?](FAQ#can-i-change-the-way-the-item-looks-on-my-site)
+* [Am I allowed to republish content created by other people?](FAQ#am-i-allowed-to-republish-content-created-by-other-people)
+* [How can I attribute content to the original author and source?](FAQ#am-i-allowed-to-republish-content-created-by-other-people)
+* [Can you point me to some publications that use PressForward?](FAQ#can-you-point-me-to-some-publications-that-use-pressforward) 
+* [Will PressForward work on a multisite or network site?](FAQ#will-pressforward-work-on-a-multisite-or-network-site)
+* [How often does PressForward refresh and check for more sources?](FAQ#will-pressforward-work-on-a-multisite-or-network-site)
+* [Why do I see short excerpts from some articles and the full content of others?](FAQ#why-do-i-see-short-excerpts-from-some-articles-and-the-full-content-of-others)
+* [Where can I find more extensive documentation?] (FAQ#where-can-i-find-more-extensive-documentation)
+* Who built PressForward? (FAQ#who-built-pressforward)
+* [I’ve got a question not listed here. How can I get an answer?] (FAQ#ive-got-a-question-not-listed-here-how-can-i-get-an-answer)
 
 
 
