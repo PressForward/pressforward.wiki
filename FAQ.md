@@ -22,7 +22,7 @@ Here’s a list of frequently asked questions about the plugin:
 > Yes, PressForward will aggregate any content sent via an RSS or Atom feed, including video and images and tweets published with Tumblr, Pinterest, YouTube, or Twitter. You also can add any content from the open web using our [Nominate This! bookmarklet.](User-Manual#how-to-use-the-nominate-this-bookmarklet)
 
 #####**Who can see my feed subscriptions?** 
-> Only users with access to your WordPress dashboard and appropriate permissions can view the feeds added to PressForward. [Learn more about user permissions here.](FAQ#ive-got-a-question-not-listed-here-how-can-i-get-an-answer)
+> Only users with access to your WordPress dashboard and appropriate permissions can view the feeds added to PressForward. [Learn more about user permissions here.](User-Manual#user-control)
 
 #####**Can I choose what to publish?**
 > Yes. PressForward is not an autoblogger. PressForward provides a workflow to select the aggregated content you want to appear on your site. [Learn more about the reading and selection workflow here.](User-Manual#how-to-read-and-nominate-content)
