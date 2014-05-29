@@ -13,7 +13,7 @@ The PressForward Plugin uses RSS and Atom feeds to aggregate content and then al
 * [How often does PressForward refresh and check for more sources?](FAQ#will-pressforward-work-on-a-multisite-or-network-site)
 * [Why do I see short excerpts from some articles and the full content of others?](FAQ#why-do-i-see-short-excerpts-from-some-articles-and-the-full-content-of-others)
 * [Where can I find more extensive documentation?] (FAQ#where-can-i-find-more-extensive-documentation)
-* Who built PressForward? (FAQ#who-built-pressforward)
+* [Who built PressForward?](FAQ#who-built-pressforward)
 * [I’ve got a question not listed here. How can I get an answer?] (FAQ#ive-got-a-question-not-listed-here-how-can-i-get-an-answer)
 
 
