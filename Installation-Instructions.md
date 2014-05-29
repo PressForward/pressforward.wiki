@@ -1,4 +1,4 @@
-How to Install and Activate PressForward
+## How to Install and Activate PressForward
 
 1. Search the [WordPress Plugin Directory](http://wordpress.org/plugins/) and download the PressForward plugin
 1. Activate PressForward via the "Installed Plugins" menu in the Wordpress Dashboard
