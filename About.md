@@ -1,25 +1,37 @@
 ![](http://pressforward.org/wp-content/uploads/2014/05/PressForwardDirectoryImage.jpg)
 ### What is the PressForward Plugin?
+PressForward is a free plugin that provides an editorial workflow for content aggregation and curation within the WordPress dashboard. It is designed by the [Roy Rosenzweig Center for History and New Media] (http://chnm.gmu.edu) for bloggers and editorial teams who wish to collect, discuss, and share content from a variety of sources on the open web.
 
-The PressForward Plugin is a tool for aggregating and curating content from the web from within the WordPress dashboard. It is designed by the [Roy Rosenzweig Center for History and New Media] (http://chnm.gmu.edu) to support bloggers and editorial teams who wish to aggregate and share content from a variety of sources.
+**PressForward includes:**
 
-The plugin provides a feed reader within the WordPress dashboard, a tool for collaborative editorial work, and a process for republishing aggregated content.
+* a feed reader embedded within the WordPress dashboard
+* a bookmarklet to capture content from the web
+* tools for collaborative, editorial work
+* a process for republishing aggregated content
 
-The feed reader includes:
-+ Batch import of feeds from OPML, including Google OPML.
-+ Readability integration to clean and standardize the formatting of imported content.
-+ Individual starring, allowing individual users to flag items of interest prior to nominating them for publication.
-+ Ability to incorporate content not accessible by RSS or Atom feed through the “Nominate This” bookmarklet.
-+ Storage of the aggregated content outside of the WordPress database until it is “nominated” for publication. This enables users to survey content without overwhelming their WordPress installation.
+**The feed reader features:**
 
-Tools for collaboration include:
-+ Ability to set levels of access by user privileges.
-+ Ability to comment on all items.
+* Readability integration to standardize the formatting of aggregated content
+* Full text, image, video content, and post metadata import for each item
+* Starring, allowing individual users to flag items of interest
+* Nomination of single items for further review prior to publication
+* Capture of any web content through the “Nominate This” bookmarklet
+* Batch import of feeds from OPML, including Google OPML
+* Temporary storage of aggregated content, enabling users to survey content without overwhelming their WordPress installation
+* Responsive design for grid or list viewing options
 
-Publication features include:
-+ Interface for editors to view and discuss nominations from all users.
-+ Sends full content and metadata of nominated posts to regular WordPress dashboard for publishing.
-+ Ability to auto-redirect published posts to original source.
+**Tools for collaboration:**
+
+* Separate “Under Review” interface for editors to discuss and select nominations from all users
+* Commenting on each item
+* Customizable user privileges
+
+**Publication features:**
+
+* Full content, attribution link, and metadata of posts accessible in WordPress dashboard
+* Republish any or all content in any format supported by your theme (text, image, quote, snippet, etc.)
+* Optional auto-redirect back to original source
+* Produces a single RSS feed of all your aggregated content
 
 
 Screenshots and sample instructions for editorial groups are available in the [Editors’ Corner](http://digitalhumanitiesnow.org/editors-corner/instructions/) on [Digital Humanities Now](http://digitalhumanitiesnow.org), the largest publication using the PressForward plugin.
