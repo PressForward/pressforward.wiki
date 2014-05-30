@@ -85,7 +85,7 @@ From left to right:
 * Select the single arrow to nominate the item for editorial review. Nominated items will appear under the **Under Review** section.
 * Select "close" to exit the full post view.
 
-##How to Review & Publish Nominations
+###How to Review & Publish Nominations
 1. Select the **Under Review** tab.
 ![Under Review](https://raw.githubusercontent.com/PressForward/images/wiki/Under%20Review.png)
 1. Extended content of all the nominated items will appear in a list view. 
