@@ -10,8 +10,16 @@ You may also wish to view the [Quick Start Guide](Quick-Start-Guide)
 * [Preferences](https://github.com/PressForward/pressforward/wiki/User-Manual#preferences)
 
 ##Installing PressForward
-1. Go to [https://github.com/PressForward/pressforward/tags](https://github.com/PressForward/pressforward/tags).
-1. Download the zip or tar.gz file of the most recent version.
+_To install from the WordPress Administrative Dashboard:_
+
+1. Select the **Add New** tab from the **Plugins** menu
+1. Search for PressForward
+1. Click **Install Now**
+
+_To install via FTP:_
+
+1. Go to [http://wordpress.org/plugins/pressforward/](http://wordpress.org/plugins/pressforward/).
+1. Download the most recent version.
 1. Rename the unzipped folder ‘pressforward.’
 1. Place the ‘pressforward’ folder in your ‘/wp-content/plugins’ directory through your FTP client.
 1. Activate plugin via the “Installed Plugins” menu in WordPress Dashboard.
