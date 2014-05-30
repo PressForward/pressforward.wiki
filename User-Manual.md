@@ -40,7 +40,7 @@ _The feeds you add will populate the “All Content” panel and your feed subsc
 
 Any content from the web can be collected using the **Nominate This** bookmarklet.
 
-##Installing the Bookmarklet##
+####Installing the Bookmarklet####
 
 1. Select the **All Content** tab from the **PressForward** menu in the left toolbar.
 1. Select the **Menu** button in the top right of the page.
@@ -49,7 +49,7 @@ Any content from the web can be collected using the **Nominate This** bookmarkle
 
 ![PressForward Installer](https://raw.githubusercontent.com/PressForward/images/wiki/Nominate%20This%20Installer.png)
 
-##Using the Bookmarklet##
+####Using the Bookmarklet####
 
 1. Open the blog post or article you would like to select on its own individual page. 
 1. Press the **Nominate This** bookmarklet in your Bookmark Bar. A popup window will appear and the content from the current page will populate the title and content fields. 
