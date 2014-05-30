@@ -27,7 +27,7 @@ Here’s a list of frequently asked questions about the plugin:
 > Only users with access to your WordPress dashboard and appropriate permissions can view the feeds added to PressForward. [Learn more about user permissions here.](User-Manual#user-control)
 
 #####**Can I choose what to publish?**
-> Yes. PressForward is not an autoblogger. PressForward provides a workflow to select the aggregated content you want to appear on your site. [Learn more about the reading and selection workflow here.](User-Manual#how-to-read-and-nominate-content)
+> Yes. PressForward is not an autoblogger. PressForward allows you to select the aggregated content you want to appear on your site. [Learn more about the reading and selection workflow here.](User-Manual#how-to-read-and-nominate-content)
 
 #####**Will PressForward work with my theme?**
 > Yes, content aggregated by PressForward and selected for publication first becomes a "draft post" in your WordPress dashboard. At this stage, you can reformat and publish the content just as you would any other blog post on your site. 
@@ -44,7 +44,7 @@ Here’s a list of frequently asked questions about the plugin:
 > The original author and source of all aggregated content is retained and visible at each stage within PressForward. A link to the original site of publication is available at the bottom of each draft post. You also can turn on the [auto-redirect setting](https://github.com/PressForward/pressforward/wiki/User-Manual#modules). The original author’s name will appear with a republished post if you use WordPress default themes such as [Twenty Fourteen](http://wordpress.org/themes/twentyfourteen), or you can make your own site display additional information by revealing [Custom Fields](http://codex.wordpress.org/Custom_Fields).
 
 #####**Can you point me to some publications that use PressForward?** 
-> Yes. [Digital Humanities Now](http://digitalhumanitiesnow.org) and [dh+lib](http://acrl.ala.org/dh/) both use PressForward to power their collaboratively-edited publications. 
+> Yes. [_Digital Humanities Now_](http://digitalhumanitiesnow.org) and [_dh+lib_](http://acrl.ala.org/dh/) both use PressForward to power their collaboratively-edited publications. 
 
 #####**Will PressForward work on a multisite or network site?**
 > Yes; however, the multisite administrator must activate the PressForward plugin from the multisite plugin administration panel first in order to make it available to sub-site administrators and users. Each individual sub-site on a multisite can then decide whether or not to activate the plugin. 
@@ -59,7 +59,7 @@ Here’s a list of frequently asked questions about the plugin:
 > The [PressForward repository on GitHub](https://github.com/PressForward/pressforward) and [PressForward’s own site](http://pressforward.org/) both include more extensive information about the plugin and its development. 
 
 #####**Who built PressForward?** 
-> PressForward was created by the [Roy Rosenzweig Center for History and New Media](http://chnm.gmu.edu/) as part of a larger effort to develop tools and methods to facilitate the aggregation, curation, and redistribution of scholarship on the open web. PressForward was funded by the Alfred P. Sloan foundation. 
+> PressForward is developed and maintained by the [Roy Rosenzweig Center for History and New Media](http://chnm.gmu.edu/) as part of a larger effort to develop tools and methods to facilitate the aggregation, curation, and redistribution of scholarship on the open web. PressForward was funded by the Alfred P. Sloan foundation. Our developers include [Aram Zucker-Scharff](http://aramzs.me) and [Boone B. Gorges](http://boone.gorg.es/).
 
 #####**I’ve got a question not listed here. How can I get an answer?**
 > The PressForward team will monitor and respond to questions posted on the support forum in the WordPress directory. Ask! We’re happy to help. 
