@@ -1,5 +1,5 @@
 ###Step 1: Install and Activate Plugin
-1. Install the Plugin. 
+1. Install the plugin. 
  * Search the [WordPress Plugin Directory](http://wordpress.org/plugins/) and download the PressForward plugin, _or_ 
  * Download the zip or tar.gz from [GitHub](https://github.com/PressForward/pressforward/tags), place it into your ‘wp-content/plguins’ directory, unzip, and rename the folder ‘pressforward’.
 1. Activate PressForward from your WordPress plugin menu.
