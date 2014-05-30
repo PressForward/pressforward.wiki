@@ -55,7 +55,7 @@ In addition, we are working on an editor management plugin to make it even easie
 
 
 
-Post questions and feedback to our Google Group:  
-[https://groups.google.com/forum/?fromgroups#!forum/pressforward-dev](https://groups.google.com/forum/?fromgroups#!forum/pressforward-dev)
+Post questions and feedback to our Support Forum on WordPress: 
+[http://wordpress.org/support/plugin/pressforward](http://wordpress.org/support/plugin/pressforward)
 
 Want to chat? Join our live chat in #PressForward on Freenode.
