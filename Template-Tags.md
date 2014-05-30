@@ -12,7 +12,7 @@ Returns the name of the site that hosted the aggregated item, as listed in that 
 
 * `the_source_title()`
 
-Echos the name of the site that hosted the aggregated item, as listed in that site's feed.
+Echoes the name of the site that hosted the aggregated item, as listed in that site's feed.
 
 * `get_the_original_post_date()`
 
@@ -20,6 +20,22 @@ Returns the date that the original aggregated item states it was posted on the s
 
 * `the_origonal_post_date()`
 
-Returns the date that the original aggregated item states it was posted on the site's feed. If no date was listed, then it will store the time and date in GMT that the item was retrieved. Item dates are stored in the format retrieved.
+Echoes the date that the original aggregated item states it was posted on the site's feed. If no date was listed, then it will store the time and date in GMT that the item was retrieved. Item dates are stored in the format retrieved.
 
-* 
+* `get_the_item_author()`
+
+Returns the author listed for the aggregated item in the item's feed. It will be empty if no author was listed in the feed. 
+
+* `the_item_author()`
+
+Echoes the author listed for the aggregated item in the item's feed. It will be empty if no author was listed in the feed. 
+
+* `get_the_item_link()`
+
+Returns the URL to the original post. 
+
+* `the_item_link()`
+
+Echoes the URL to the original post.
+
+* `get_the_item_feat_image()
