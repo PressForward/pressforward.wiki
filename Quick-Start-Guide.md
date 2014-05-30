@@ -1,6 +1,7 @@
 ###Step 1: Install and Activate Plugin
-1. Search the [WordPress Plugin Directory](http://wordpress.org/plugins/) and download the PressForward plugin, or 
-1. Download the zip or tar.gz from https://github.com/PressForward/pressforward/tags, place it into your ‘wp-content/plguins’ directory, unzip, and rename the folder ‘pressforward’.
+1. Install the PressForward Plugin. 
+* Search the [WordPress Plugin Directory](http://wordpress.org/plugins/) and download the PressForward plugin, or 
+* Download the zip or tar.gz from https://github.com/PressForward/pressforward/tags, place it into your ‘wp-content/plguins’ directory, unzip, and rename the folder ‘pressforward’.
 1. Activate PressForward from your WordPress plugin menu.
 
 ###Step 2: Add RSS/ATOM feeds and OPML files
@@ -9,7 +10,7 @@
 1. Click Save Options.
 
 ###Step 3: Read Content, Discuss, and Nominate Items:
-1. Posts from added feeds will populate the All Content panel. Use the PressForward tool bar to read, star, comment on, and nominate items to share on your site.
+1. Posts from added feeds will populate the All Content panel. Use the PressForward toolbar to see additional information, star items, add a comment, and nominate items to share on your site.
 1. Select the All Content tab from the PressFoward plugin menu.
 1. Click on a title from the All Content panel to launch the full post reader view.
 1. Read the full text here in the reader view or follow the embedded link to view the item outside WordPress. 
