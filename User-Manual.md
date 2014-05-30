@@ -75,10 +75,10 @@ _The **All Content** panel is populated from your subscribed feeds. Items from t
 	
 	![Reading View All Content](https://raw.githubusercontent.com/PressForward/images/wiki/Reading%20View.png)
 	
-The tool bar that appears with each individual post enables you to interact with each item and to select particular items for publication.![All Content Tool Bar](https://raw.githubusercontent.com/PressForward/images/wiki/All%20Content%20toolbar.png)<br>
+The toolbar that appears with each individual post enables you to interact with each item and to select particular items for publication.![All Content Tool Bar](https://raw.githubusercontent.com/PressForward/images/wiki/All%20Content%20toolbar.png)<br>
 From left to right:
 * The "i"  reveals more detailed information about the item, such as the original URL, the date published, the author, and assigned tags.
-* The star is a user-specific feature that enables you to mark particular items that you would like to return to or find interesting, but have not determined if worthy of nomination.
+* The star is a user-specific feature that enables you to mark particular items that you would like to return to or find interesting.
 * The conversation box refers to the number of comments that have been made on the post.
 * Select the single arrow to nominate the item for editorial review. Nominated items will appear under the **Under Review** section.
 * Select "close" to exit the full post view.
@@ -95,14 +95,14 @@ a. Users can also decide whether to **Show Archived** items or **Hide** them by 
 	+ The icon next to the nomination counter archives the nomination.
 	+ The double arrow icon sends the full content and metadata of the post into the regular WordPress dashboard as a draft post. The button will turn **Green** when the content is sent to draft.
 	+ Nominated posts remain visible in **Under Review** until Archived.
-1. To read the full item, click on the title. This will launch the reading view. From here you can navigate between articles, add a comment, star items to return to later, and send items to draft for publication. If you want to go back to the “snippet” view, use the "X" in the top right corner or the "close" button in the bottom right corner.
-1. After all the items have been sent to draft that you wish to publish, switch to the **Posts** tab in the Wordpress toolbar to view them.
+1. To read the full item, click on the title. This will launch the **Reader View**. From here you can navigate between articles, add a comment, star items to return to later, and send items to draft for publication. If you want to go back to the “snippet” view, use the "X" in the top right corner or the "close" button in the bottom right corner.
+1. After all the items have been sent to draft that you wish to publish, switch to the WordPress **Posts** panel to view them.
 1. Check each post to ensure that it is formatted how you wish.
-1. Publish as you would a standard Wordpress post.
+1. Publish as you would any other Wordpress post.
 
 
 ##Preferences
-_The PressForward plugin requires several settings in order to function appropriately. Select the **Preferences** menu from the **PressForward** tab in the left toolbar and set the following preferences:_
+_The PressForward plugin requires several settings in order to function appropriately. Select the **Preferences** tab from the **PressForward** menu in the left toolbar and set the following preferences:_
 ###Modules
 1. **Internal Commenting** - Administrators can disable the internal commenting feature.
 1. **Debugger Log Viewing Module** - Enables “Log View” menu to view feed retrieval log
@@ -114,7 +114,7 @@ _The PressForward plugin requires several settings in order to function appropri
 ###User Control
 _The PressForward plugin allows for multiple users to add, nominate and post content. For a list and description of Wordpress User Roles see the Wordpress Codex article. Modify these settings under **Preferences** and **User Control**. These settings can be modified at any time._
 
-1. **PressForward Menu Group** - users can see the plugin in the left toolbar
+1. **PressForward Menu Group** - users can see the plugin in the WordPress dashboard
 1. **All Content Menu** - users can see all the content from feeds and nominate items
 1. **Under Review Menu** - users can see all the nominated items and send them to draft
 1. **Preferences Menu** - users can access and alter Preferences
