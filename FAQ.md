@@ -66,5 +66,5 @@ Here’s a list of frequently asked questions about the plugin:
 > PressForward is developed and maintained by the [Roy Rosenzweig Center for History and New Media](http://chnm.gmu.edu/) as part of a larger effort to develop tools and methods to facilitate the aggregation, curation, and redistribution of scholarship on the open web. PressForward was funded by the Alfred P. Sloan foundation. Our developers include [Aram Zucker-Scharff](http://aramzs.me) and [Boone B. Gorges](http://boone.gorg.es/).
 
 #####**I’ve got a question not listed here. How can I get an answer?**
-> The PressForward team will monitor and respond to questions posted on the support forum in the WordPress directory. Ask! We’re happy to help. 
+> The PressForward team will monitor and respond to questions posted on the [support forum in the WordPress directory](http://wordpress.org/support/plugin/pressforward). Ask! We’re happy to help. 
 
