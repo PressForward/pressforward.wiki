@@ -5,8 +5,7 @@ You can find detailed information about the code on this wiki, including [issues
 * [[Terms used in the Code | Terms-used-throughout-development]]
 * [[The Retrieval Process | retrieve-walkthrough]]
 * [[Meta Fields | Meta-fields]]
-* [[Debugging  | Debug]]
-* [[Starter Issues | starter-issues]]
-* [[Broken Feeds | Broken-feeds]]
 * [[Template Tags | template-tags]]
-
+* [[Debugging  | Debug]]
+* [[Broken Feeds | Broken-feeds]]
+* [[Starter Issues | starter-issues]]
