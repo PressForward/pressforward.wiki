@@ -9,7 +9,7 @@
 1. Add a feed URL or OPML file under **Subscribe to Feeds**.
 1. Click **Save Options**.
 
-###Step 3: Read Content, Discuss, and Nominate Items:
+###Step 3: Read Content, Discuss, and Nominate Items
 Posts from added feeds will populate the **All Content** panel. Use the PressForward toolbar to see additional information, star items, add a comment, and nominate items to share on your site. To read and nominate posts: 
 
 1. Select the **All Content** tab from the PressFoward menu to review items.
