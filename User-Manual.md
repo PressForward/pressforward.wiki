@@ -103,7 +103,7 @@ a. Users can also decide whether to **Show Archived** items or **Hide** them by 
 
 ##Preferences
 _The PressForward plugin requires several settings in order to function appropriately. Select the **Preferences** menu from the **PressForward** tab in the left toolbar and set the following preferences:_
-###_Modules_
+###Modules
 1. **Internal Commenting** - Administrators can disable the internal commenting feature.
 1. **Debugger Log Viewing Module** - Enables “Log View” menu to view feed retrieval log
 1. **Foo Test Module** - keep at **Yes**
@@ -111,7 +111,7 @@ _The PressForward plugin requires several settings in order to function appropri
 1. **RSS Output Module** - Enables an output of RSS feeds from your subscribed items.
 1. **Redirect Box** - Enable site viewers’ automatic redirect to posts’ original content.
 
-###_User Control_
+###User Control
 _The PressForward plugin allows for multiple users to add, nominate and post content. For a list and description of Wordpress User Roles see the Wordpress Codex article. Modify these settings under **Preferences** and **User Control**. These settings can be modified at any time._
 
 1. **PressForward Menu Group** - users can see the plugin in the left toolbar
