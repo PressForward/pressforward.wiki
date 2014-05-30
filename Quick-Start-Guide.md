@@ -9,12 +9,13 @@
 1. Add a feed URL or OPML file under **Subscribe to Feeds**.
 1. Click **Save Options**.
 
-###Step 3: Read Content, Discuss, and Nominate Items
+###Step 3: Read, Discuss, and Nominate Content
 Posts from added feeds will populate the **All Content** panel. Use the PressForward toolbar to see additional information, star items, add a comment, and nominate items to share on your site. To read and nominate posts: 
 
-1. Select the **All Content** tab from the PressFoward menu to review items.
+1. Select the **All Content** tab from the PressForward menu to review items.
 1. Click on a title from the **All Content** panel to read the full text in **Reader View** or follow the embedded link to view the original item. 
 1. Navigate between items with the forward and backward arrows.
+1. Click **Add Comment** to respond to an item.
 1. Click the **Single Arrow** in the toolbar to **Nominate** an item, sending it to **Under Review**.
 
 ###Step 4: Select Content and Send to Draft
