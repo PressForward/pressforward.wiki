@@ -4,12 +4,10 @@ _PressForward provides a feed reader within the WordPress dashboard, a tool for 
 
 You may also wish to view the [Quick Start Guide](/Quick-Start-Guide) 
 
-* [Installing PressForward]()
-* [Aggregating Content]()
-* [Reading, Discussing, and Curating Content]()
-* [Sharing Content on Your Site]()
-* [Collaboration Settings]()
-* [Preferences]()
+* [Installing PressForward](https://github.com/PressForward/pressforward/wiki/User-Manual#installing-pressforward)
+* [Aggregating Content](https://github.com/PressForward/pressforward/wiki/User-Manual#aggregating-content)
+* [Reading, Discussing, and Curating Content](https://github.com/PressForward/pressforward/wiki/User-Manual#aggregating-content)
+*[Preferences](https://github.com/PressForward/pressforward/wiki/User-Manual#preferences)
 
 ##Installing PressForward
 1. Go to [https://github.com/PressForward/pressforward/tags](https://github.com/PressForward/pressforward/tags).
