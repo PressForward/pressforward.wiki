@@ -2,7 +2,7 @@ _The PressForward Plugin is a tool for aggregating and curating content from the
 
 _PressForward provides a feed reader within the WordPress dashboard, a tool for collaborative editorial work, and a process for republishing aggregated content._
 
-You may also wish to view the [Quick Start Guide](wiki/Quick-Start-Guide) 
+You may also wish to view the [Quick Start Guide](Quick-Start-Guide) 
 
 * [Installing PressForward](https://github.com/PressForward/pressforward/wiki/User-Manual#installing-pressforward)
 * [Aggregating Content](https://github.com/PressForward/pressforward/wiki/User-Manual#aggregating-content)
