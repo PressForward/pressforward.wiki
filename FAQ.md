@@ -6,6 +6,7 @@ Here’s a list of frequently asked questions about the plugin:
 * [Will PressForward aggregate all types of content?](FAQ#will-pressforward-aggregate-all-types-of-content)
 * [Who can see my feed subscriptions?](FAQ#who-can-see-my-feed-subscriptions)
 * [Can I choose what to publish?](FAQ#can-i-choose-what-to-publish)
+* [How does PressForward compare to other plugins?](FAQ#how-does-pressforward-compare-to-other-plugins)
 * [Will PressForward work with my theme?](FAQ#will-pressforward-work-with-my-theme)
 * [Can I change the way the item looks on my site?](FAQ#can-i-change-the-way-the-item-looks-on-my-site)
 * [Am I allowed to republish content created by other people?](FAQ#am-i-allowed-to-republish-content-created-by-other-people)
@@ -28,6 +29,9 @@ Here’s a list of frequently asked questions about the plugin:
 
 #####**Can I choose what to publish?**
 > Yes. PressForward is not an autoblogger. PressForward allows you to select the aggregated content you want to appear on your site. [Learn more about the reading and selection workflow here.](User-Manual#how-to-read-and-nominate-content)
+
+#####**How does PressForward compare to other plugins?**
+> ![](https://raw.githubusercontent.com/PressForward/images/wiki/PFpluginMatrix052014.png)
 
 #####**Will PressForward work with my theme?**
 > Yes, content aggregated by PressForward and selected for publication first becomes a "draft post" in your WordPress dashboard. At this stage, you can reformat and publish the content just as you would any other blog post on your site. 
