@@ -17,7 +17,7 @@ You may also wish to view the [Quick Start Guide](Quick-Start-Guide)
 1. Activate plugin via the “Installed Plugins” menu in WordPress Dashboard.
 1. The installed plugin should now appear in your toolbar on your Wordpress Dashboard. Clicking on the item will provide a dropdown menu. (Note: a collapsed toolbar will appear differently on your page. Please see the screenshots below.)Take a moment to click through each of the PressForward tabs and familiarize yourself with the structure of the plugin.
 
-![Press Forward Menu](https://raw.githubusercontent.com/PressForward/images/wiki/PressForward%20Menu.png)![Wordpress Menu](https://raw.githubusercontent.com/PressForward/images/wiki/Wordpress%20Menu.png)![Collapsed Wordpress Menu](https://raw.githubusercontent.com/PressForward/images/wiki/Wordpress%20Menu%20Collapsed.png)
+![Press Forward Menu](https://raw.githubusercontent.com/PressForward/images/wiki/PressForward%20Menu.png)    ![Wordpress Menu](https://raw.githubusercontent.com/PressForward/images/wiki/Wordpress%20Menu.png)    ![Collapsed Wordpress Menu](https://raw.githubusercontent.com/PressForward/images/wiki/Wordpress%20Menu%20Collapsed.png)
 
 ##Aggregating Content
 ###Subscribe to RSS/Atom Feeds
