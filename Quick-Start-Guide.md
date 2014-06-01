@@ -1,8 +1,12 @@
 ###Step 1: Install and Activate Plugin
-1. Install the plugin. 
- * Search the [WordPress Plugin Directory](http://wordpress.org/plugins/) and download the PressForward plugin, _or_ 
- * Download the zip or tar.gz from [GitHub](https://github.com/PressForward/pressforward/tags), place it into your ‘wp-content/plugins’ directory, unzip, and rename the folder ‘pressforward’.
-1. Activate PressForward from your WordPress plugin menu.
+1. Install and Activate PressForward from your WordPress **Plugins** menu.
+
+* Click **Add New** and search for "PressForward and click **Install Now** then **Activate**, _or_
+
+* Upload via FTP:
+   * Download [PressForward](http://wordpress.org/plugins/pressforward/ plugin) from the [WordPress Plugin Directory](http://wordpress.org/plugins/), _or_ 
+   * Download the zip or tar.gz from [GitHub](https://github.com/PressForward/pressforward/tags), place it into your ‘wp-content/plugins’ directory, unzip, and rename the folder ‘pressforward’.
+   * Activate PressForward from your WordPress **Installed Plugins** menu.
 
 ###Step 2: Add RSS/ATOM Feeds and OPML Files
 1. Choose the **Add Feeds** tab in the PressForward menu.
