@@ -70,32 +70,33 @@ Notes: If you have appropriate user privileges, you will see a “send to draft�
 ![Nominate This Popup](https://raw.githubusercontent.com/PressForward/images/wiki/Nominate%20This%20Popup.png)
 
 ##Reading, Discussing, and Curating Content
-###How to Read and Nominate Content
+###How to Read, Add Comments, and Nominate Items
 _The **All Content** panel is populated from your subscribed feeds. Items from the **Nominate This** bookmarklet can be found in **Under Review**. In both **All Content** and **Under Review** panels users have the option of viewing items in several ways, outlined below. Users may also select **Full Screen** mode by selecting that option on the top of the page. In **All Content** the user may also **Refresh** the feeds._
 
 1. Select the **All Content** tab from the **PressForward** menu.
-1. There are two modes to view items:
-	+ The default view is the **Grid** “snippet” view, where you can see the title, author, and the first 50 characters of each post. As you scroll down the page, additional items will load. You can also switch to a **List** layout. 
-	
-	![All Content](https://raw.githubusercontent.com/PressForward/images/wiki/All%20Content%20Grid.png)
-	
-	+ To read the full item, click on the title. This will launch the **Reader View**. From here you can navigate between articles, add a comment, star items, and nominate items for publication. If you want to go back to the **All Content** view, click the "X" in the top right corner or the "close" button in the bottom right corner. To move to the Previous or Next item within that feed, click on the titles.
+1. From **All Content** you can browse items by seeing the title, author, and the first 75 characters of each post. As you scroll down the page, additional items will load. You also can **sort by item date** or **sort by date entered feed**, and quickly show only **my starred items** or **my nominations**.
+1. There are two modes to browse items:
+	+ The default browse view is the **Grid** “snippet” view.	
+	![All Content Grid View](https://raw.githubusercontent.com/PressForward/images/wiki/All%20Content%20Grid.png)	
+	+ You can also switch to a **List** layout. 
+	![All Content List View](https://raw.githubusercontent.com/PressForward/images/wiki/All%20Content%20List.png)
+1. To read a full item, click on the title. This will launch the **Reader View**. From here you can navigate between articles, **Add a Comment**, star items, and nominate items for publication. If you want to go back to the **All Content** view, click the "X" in the top right corner or the "close" button in the bottom right corner. To move to the Previous or Next item within that feed, click on the titles.
 	
 	![Reading View All Content](https://raw.githubusercontent.com/PressForward/images/wiki/Reading%20View.png)
 	
-The toolbar that appears with each individual post enables you to interact with each item and to select particular items for publication.![All Content Tool Bar](https://raw.githubusercontent.com/PressForward/images/wiki/All%20Content%20toolbar.png)<br>
+* The toolbar that appears with each individual post enables you to interact with each item and to select particular items for publication.![All Content Tool Bar](https://raw.githubusercontent.com/PressForward/images/wiki/All%20Content%20toolbar.png)<br>
 From left to right:
-* The "i"  reveals more detailed information about the item, such as the original URL, the date published, the author, and assigned tags.
-* The star is a user-specific feature that enables you to mark particular items that you would like to return to or find interesting.
-* The conversation box refers to the number of comments that have been made on the post.
-* Select the single arrow to nominate the item for editorial review. Nominated items will appear under the **Under Review** section.
-* Select "close" to exit the full post view.
+	* The "i"  reveals more detailed information about the item, such as the original URL, the date published, the author, and assigned tags.
+	* The star is a user-specific feature that enables you to mark particular items that you would like to return to or find interesting.
+	* The conversation box refers to the number of comments that have been made on the post.
+	* Select the single arrow to nominate the item for editorial review. Nominated items will appear under the **Under Review** section.
+	* Select "close" to exit the full post view.
 
-###How to Review & Publish Nominations
+###How to Review, Select, and Publish Nominations
 1. Select the **Under Review** tab.
 ![Under Review](https://raw.githubusercontent.com/PressForward/images/wiki/Under%20Review.png)
 1. Extended content of all the nominated items will appear in a list view. 
-1. Nominated items can be sorted by item date, by date nominated, or by number of nominations via buttons on top left.
+1. Nominated items can be sorted by **item date**, by **date nominated**, or by **number of nominations** via buttons on top left.
 a. Users can also decide whether to **Show Archived** items or **Hide** them by toggling the orange button.
 1. Each item has a similar icon bar to the **All Content** with three variations:
 <br>![Under Review Tool Bar](https://raw.githubusercontent.com/PressForward/images/wiki/Under%20Review%20menu.png)<br>
@@ -103,7 +104,7 @@ a. Users can also decide whether to **Show Archived** items or **Hide** them by 
 	+ The icon next to the nomination counter archives the nomination.
 	+ The double arrow icon sends the full content and metadata of the post into the regular WordPress dashboard as a draft post. The button will turn **Green** when the content is sent to draft.
 	+ Nominated posts remain visible in **Under Review** until Archived.
-1. To read the full item, click on the title. This will launch the **Reader View**. From here you can navigate between articles, add a comment, star items to return to later, and send items to draft for publication. If you want to go back to the “snippet” view, use the "X" in the top right corner or the "close" button in the bottom right corner.
+1. To read the full item, click on the title. This will launch the **Reader View**. From here you can navigate between articles, read or **Add a Comment**, star items to return to later, and send items to draft for publication. If you want to go back to the “snippet” view, use the "X" in the top right corner or the "close" button in the bottom right corner.
 1. After all the items have been sent to draft that you wish to publish, switch to the WordPress **Posts** panel to view them.
 1. Check each post to ensure that it is formatted how you wish.
 1. Publish as you would any other Wordpress post.
