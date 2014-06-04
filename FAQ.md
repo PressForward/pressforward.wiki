@@ -28,7 +28,7 @@ Here’s a list of frequently asked questions about the plugin:
 > Only users with access to your WordPress dashboard and appropriate permissions can view the feeds added to PressForward. [Learn more about user permissions here.](User-Manual#user-control)
 
 #####**Can I choose what to publish?**
-> Yes. PressForward is not an autoblogger. PressForward allows you to select the aggregated content you want to appear on your site. [Learn more about the reading and selection workflow here.](User-Manual#how-to-read-and-nominate-content)
+> Yes. PressForward is not an autoblogger. PressForward allows you to select the aggregated content you want to appear on your site. [Learn more about the reading and selection workflow here.](User-Manual#reading-discussing-and-curating-content)
 
 #####**How does PressForward compare to other plugins?**
 > ![](https://raw.githubusercontent.com/PressForward/images/wiki/PFpluginMatrix052014.png)
