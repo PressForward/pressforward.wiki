@@ -84,7 +84,8 @@ _The **All Content** panel is populated from your subscribed feeds. Items from t
 	
 	![Reading View All Content](https://raw.githubusercontent.com/PressForward/images/wiki/Reading%20View.png)
 	
-* The toolbar that appears with each individual post enables you to interact with each item and to select particular items for publication.![All Content Tool Bar](https://raw.githubusercontent.com/PressForward/images/wiki/All-Content-toolbar-annotated.png)<br>
+* The toolbar that appears with each individual post enables you to interact with each item and to select particular items for publication.
+![All Content Tool Bar](https://raw.githubusercontent.com/PressForward/images/wiki/All-Content-toolbar-annotated.png)<br>
 From left to right:
 	* The "i"  reveals more detailed information about the item, such as the original URL, the date published, the author, and assigned tags.
 	* The star is a user-specific feature that enables you to mark particular items that you would like to return to or find interesting.
