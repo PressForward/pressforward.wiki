@@ -84,7 +84,7 @@ _The **All Content** panel is populated from your subscribed feeds. Items from t
 	
 	![Reading View All Content](https://raw.githubusercontent.com/PressForward/images/wiki/Reading%20View.png)
 	
-* The toolbar that appears with each individual post enables you to interact with each item and to select particular items for publication.![All Content Tool Bar](https://raw.githubusercontent.com/PressForward/images/wiki/All%20Content%20toolbar.png)<br>
+* The toolbar that appears with each individual post enables you to interact with each item and to select particular items for publication.![All Content Tool Bar](https://raw.githubusercontent.com/PressForward/images/wiki/All-Content-toolbar-annotated.png)<br>
 From left to right:
 	* The "i"  reveals more detailed information about the item, such as the original URL, the date published, the author, and assigned tags.
 	* The star is a user-specific feature that enables you to mark particular items that you would like to return to or find interesting.
@@ -99,7 +99,7 @@ From left to right:
 1. Nominated items can be sorted by **item date**, by **date nominated**, or by **number of nominations** via buttons on top left.
 a. Users can also decide whether to **Show Archived** items or **Hide** them by toggling the orange button.
 1. Each item has a similar icon bar to the **All Content** with three variations:
-<br>![Under Review Tool Bar](https://raw.githubusercontent.com/PressForward/images/wiki/Under%20Review%20menu.png)<br>
+<br>![Under Review Tool Bar](https://raw.githubusercontent.com/PressForward/images/wiki/Under-Review-menu%20annotated.png)<br>
 	+ The icon next to the comment counter indicates the number of nominations. 
 	+ The icon next to the nomination counter archives the nomination.
 	+ The double arrow icon sends the full content and metadata of the post into the regular WordPress dashboard as a draft post. The button will turn **Green** when the content is sent to draft.
