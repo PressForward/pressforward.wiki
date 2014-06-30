@@ -92,7 +92,7 @@ From left to right:
 	* The conversation box refers to the number of comments that have been made on the post.
 	* Select the single arrow to nominate the item for editorial review. Nominated items will appear under the **Under Review** section.
 	* Select "close" to exit the full post view.
-
+[View the Reading and Nominating Content Screencast](https://www.youtube.com/watch?v=lyWgHm_DqnA)
 ###How to Review, Select, and Publish Nominations
 1. Select the **Under Review** tab.
 ![Under Review](https://raw.githubusercontent.com/PressForward/images/wiki/Under%20Review.png)
