@@ -10,6 +10,9 @@ You may also wish to view the [Quick Start Guide](Quick-Start-Guide)
 * [Preferences](https://github.com/PressForward/pressforward/wiki/User-Manual#preferences)
 
 ##Installing PressForward
+
+[View the PressForward Installation Screencast](https://www.youtube.com/watch?v=VZGh_PwdFwU&feature=youtu.be)
+
 _To install from the WordPress Administrative Dashboard:_
 
 1. Select the **Add New** tab from the **Plugins** menu
