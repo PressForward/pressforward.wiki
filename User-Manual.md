@@ -71,6 +71,9 @@ Notes: If you have appropriate user privileges, you will see a â€œsend to draftâ
 
 ##Reading, Discussing, and Curating Content
 ###How to Read, Add Comments, and Nominate Items
+
+[View the Reading and Nominating Content Screencast](https://www.youtube.com/watch?v=lyWgHm_DqnA)
+
 _The **All Content** panel is populated from your subscribed feeds. Items from the **Nominate This** bookmarklet can be found in **Under Review**. In both **All Content** and **Under Review** panels users have the option of viewing items in several ways, outlined below. Users may also select **Full Screen** mode by selecting that option on the top of the page. In **All Content** the user may also **Refresh** the feeds._
 
 1. Select the **All Content** tab from the **PressForward** menu.
@@ -92,8 +95,13 @@ From left to right:
 	* The conversation box refers to the number of comments that have been made on the post.
 	* Select the single arrow to nominate the item for editorial review. Nominated items will appear under the **Under Review** section.
 	* Select "close" to exit the full post view.
-[View the Reading and Nominating Content Screencast](https://www.youtube.com/watch?v=lyWgHm_DqnA)
+
+
+
 ###How to Review, Select, and Publish Nominations
+
+[View the Reviewing, Selecting, and Publishing Nominations Screencast](https://www.youtube.com/watch?v=lVUQEq2oIE0&feature=youtu.be)
+
 1. Select the **Under Review** tab.
 ![Under Review](https://raw.githubusercontent.com/PressForward/images/wiki/Under%20Review.png)
 1. Extended content of all the nominated items will appear in a list view. 
