@@ -11,7 +11,7 @@ You may also wish to view the [Quick Start Guide](Quick-Start-Guide)
 
 ##Installing PressForward
 
-[View the PressForward Installation Screencast](https://www.youtube.com/watch?v=VZGh_PwdFwU&feature=youtu.be)
+[View the PressForward Installation Screencast](http://pressforward.org/the-pressforward-plugin/screencasts/)
 
 _To install from the WordPress Administrative Dashboard:_
 
@@ -75,7 +75,7 @@ Notes: If you have appropriate user privileges, you will see a â€œsend to draftâ
 ##Reading, Discussing, and Curating Content
 ###How to Read, Add Comments, and Nominate Items
 
-[View the Reading and Nominating Content Screencast](https://www.youtube.com/watch?v=lyWgHm_DqnA)
+[View the Reading and Nominating Content Screencast](http://pressforward.org/the-pressforward-plugin/screencasts/)
 
 _The **All Content** panel is populated from your subscribed feeds. Items from the **Nominate This** bookmarklet can be found in **Under Review**. In both **All Content** and **Under Review** panels users have the option of viewing items in several ways, outlined below. Users may also select **Full Screen** mode by selecting that option on the top of the page. In **All Content** the user may also **Refresh** the feeds._
 
@@ -103,7 +103,7 @@ From left to right:
 
 ###How to Review, Select, and Publish Nominations
 
-[View the Reviewing, Selecting, and Publishing Nominations Screencast](https://www.youtube.com/watch?v=lVUQEq2oIE0&feature=youtu.be)
+[View the Reviewing, Selecting, and Publishing Nominations Screencast](http://pressforward.org/the-pressforward-plugin/screencasts/)
 
 1. Select the **Under Review** tab.
 ![Under Review](https://raw.githubusercontent.com/PressForward/images/wiki/Under%20Review.png)
