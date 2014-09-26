@@ -18,7 +18,7 @@ Echoes the name of the site that hosted the aggregated item, as listed in that s
 
 Returns the date that the original aggregated item states it was posted on the site's feed. If no date was listed, then it will store the time and date in GMT that the item was retrieved. Item dates are stored in the format retrieved.
 
-* `the_origonal_post_date()`
+* `the_original_post_date()`
 
 Echoes the date that the original aggregated item states it was posted on the site's feed. If no date was listed, then it will store the time and date in GMT that the item was retrieved. Item dates are stored in the format retrieved.
 
