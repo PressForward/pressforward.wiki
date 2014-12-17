@@ -51,8 +51,7 @@ Any content from the web can be collected using the **Nominate This** bookmarkle
 
 ####Installing the Bookmarklet####
 
-1. Select the **All Content** tab from the **PressForward** menu in the left toolbar.
-1. Select the **Menu** button in the top right of the page.
+1. Select the **Tools** tab from the **PressForward** menu in the left toolbar.
 1. The bookmarklet is installed by adding it to your browser's bookmark bar. You’ll want to ensure you have the bookmark bar visible in your browser when installing the bookmarklet. 
 1. To complete the installation, drag and drop the **Nominate This** bookmarklet into your browser’s Bookmark Bar.
 
@@ -124,13 +123,16 @@ a. Users can also decide whether to **Show Archived** items or **Hide** them by 
 
 ##Preferences
 _The PressForward plugin requires several settings in order to function appropriately. Select the **Preferences** tab from the **PressForward** menu in the left toolbar and set the following preferences:_
-###Modules
-1. **Internal Commenting** - Administrators can disable the internal commenting feature.
-1. **Debugger Log Viewing Module** - Enables “Log View” menu to view feed retrieval log
-1. **Foo Test Module** - keep at **Yes**
-1. **rss-import Module** - keep at **Yes**
-1. **RSS Output Module** - Enables an output of RSS feeds from your subscribed items.
+
+###Options
 1. **Redirect Box** - Enable site viewers’ automatic redirect to posts’ original content.
+1. **Advanced User Role Management** - May be required if you customize the user roles or capabilities within Wordpress.
+1. **Show item author as source** - this is on by default. 
+1. **Turn Alerts on or off**
+1. **Infinite Scroll Active** -- Unchecking this option will turn on pagination in All Content and Under Review. 
+1. **Number of feed items per page** -- default is 20.
+1. **Months to retain feed items** -- default is 2.
+1. **Number of errors before a feed is marked as malfunctioning** -- default is 50.
 
 ###User Control
 _The PressForward plugin allows for multiple users to add, nominate and post content. For a list and description of Wordpress User Roles see the Wordpress Codex article. Modify these settings under **Preferences** and **User Control**. These settings can be modified at any time._
@@ -144,3 +146,10 @@ _The PressForward plugin allows for multiple users to add, nominate and post con
 1. **Internal Commenting Menu** - this menu is currently under development but will contain options for controlling the commenting features of the plugin
 1. **Internal Commenting Feature** - users can use the commenting function
 1. **Debugging Log** - users can access the **View Log** menu to view the feed retrieval log  
+
+###Modules
+1. **Internal Commenting** - Administrators can disable the internal commenting feature.
+1. **Debugger Log Viewing Module** - Enables “Log View” menu to view feed retrieval log
+1. **Foo Test Module** - keep at **Yes**
+1. **rss-import Module** - keep at **Yes**
+1. **RSS Output Module** - Enables an output of RSS feeds from your subscribed items.
