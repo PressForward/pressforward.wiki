@@ -141,10 +141,9 @@ _Feeds can be organized into folders and items in **All Content** can be filtere
 1. Select the **All Content** tab from the **PressForward** menu in the left toolbar.
 1. On the right side of the screen select the **Folders** button.
 1. A hierarchical list of folders and their associated feeds will appear.  Select any folder to filter the content. 
-1. Select the blue **Show All** button to unfilter the content.
+1. Select the blue **Show All** button to un-filter the content.
 
 ##Preferences
-_The PressForward plugin requires several settings in order to function appropriately. Select the **Preferences** tab from the **PressForward** menu in the left toolbar and set the following preferences:_
 
 ###Options
 1. **Redirect Box** - Enable site viewers’ automatic redirect to posts’ original content.
