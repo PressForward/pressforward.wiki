@@ -66,7 +66,7 @@ _(You will be prompted to log in if you are not already logged in.)_
 1. Ensure that all the information you would like to display in the nomination is displayed in the fields. 
 1. Enter the **Author(s)** in the box provided if you wish to include that metadata.
 1. Add any Categories or Tags that you wish to at this stage.
-1. Click the **Nominate** button on the top right of the popup window. After the nomination has been processed, the window will then appear blank. Nominated items will appear in the **Under Review** tab. 
+1. Click the **Nominate** button on the top right of the popup window. After the nomination has been processed, the window will then appear blank. Nominated items will appear in the **Nominated** tab. 
 
 Notes: If you have appropriate user privileges, you will see a “send to draft” button. Any items sent to draft will appear as a draft post under **Posts**.
 
@@ -77,7 +77,7 @@ Notes: If you have appropriate user privileges, you will see a “send to draft�
 
 [View the Reading and Nominating Content Screencast](http://pressforward.org/the-pressforward-plugin/screencasts/)
 
-_The **All Content** panel is populated from your subscribed feeds. Items from the **Nominate This** bookmarklet can be found in **Under Review**. In both **All Content** and **Under Review** panels users have the option of viewing items in several ways, outlined below. Users may also select **Full Screen** mode by selecting that option on the top of the page. In **All Content** the user may also **Refresh** the feeds._
+_The **All Content** panel is populated from your subscribed feeds. Items from the **Nominate This** bookmarklet can be found in **Nominated**. In both the **All Content** and **Nominated** panels users have the option of viewing items in several ways, outlined below. Users may also select **Full Screen** mode by selecting that option on the top of the page. In **All Content** the user may also **Refresh** the feeds._
 
 1. Select the **All Content** tab from the **PressForward** menu.
 1. From **All Content** you can browse items by seeing the title, author, and the first 75 characters of each post. As you scroll down the page, additional items will load. You also can **sort by item date** or **sort by date entered feed**, and quickly show only **my starred items** or **my nominations**.
@@ -96,7 +96,7 @@ From left to right:
 	* The "i"  reveals more detailed information about the item, such as the original URL, the date published, the author, and assigned tags.
 	* The star is a user-specific feature that enables you to mark particular items that you would like to return to or find interesting.
 	* The conversation box refers to the number of comments that have been made on the post.
-	* Select the single arrow to nominate the item for editorial review. Nominated items will appear under the **Under Review** section.
+	* Select the single arrow to nominate the item for editorial review. Nominated items will appear under the **Nominated** section.
 	* Select "close" to exit the full post view.
 
 
@@ -105,17 +105,17 @@ From left to right:
 
 [View the Reviewing, Selecting, and Publishing Nominations Screencast](http://pressforward.org/the-pressforward-plugin/screencasts/)
 
-1. Select the **Under Review** tab.
-![Under Review](https://raw.githubusercontent.com/PressForward/images/wiki/Under%20Review.png)
+1. Select the **Nominated** tab.
+![Nominated](https://raw.githubusercontent.com/PressForward/images/wiki/Under%20Review.png)
 1. Extended content of all the nominated items will appear in a list view. 
 1. Nominated items can be sorted by **item date**, by **date nominated**, or by **number of nominations** via buttons on top left.
 a. Users can also decide whether to **Show Archived** items or **Hide** them by toggling the orange button.
 1. Each item has a similar icon bar to the **All Content** with three variations:
-<br>![Under Review Tool Bar](https://raw.githubusercontent.com/PressForward/images/wiki/Under-Review-menu%20annotated.png)<br>
+<br>![Nominated Tool Bar](https://raw.githubusercontent.com/PressForward/images/wiki/Under-Review-menu%20annotated.png)<br>
 	+ The icon next to the comment counter indicates the number of nominations. 
 	+ The icon next to the nomination counter archives the nomination.
 	+ The double arrow icon sends the full content and metadata of the post into the regular WordPress dashboard as a draft post. The button will turn **Green** when the content is sent to draft.
-	+ Nominated posts remain visible in **Under Review** until Archived.
+	+ Nominated posts remain visible in **Nominated** until Archived.
 1. To read the full item, click on the title. This will launch the **Reader View**. From here you can navigate between articles, read or **Add a Comment**, star items to return to later, and send items to draft for publication. If you want to go back to the “snippet” view, use the "X" in the top right corner or the "close" button in the bottom right corner.
 1. After all the items have been sent to draft that you wish to publish, switch to the WordPress **Posts** panel to view them.
 1. Check each post to ensure that it is formatted how you wish.
@@ -137,7 +137,7 @@ _The PressForward plugin allows for multiple users to add, nominate and post con
 
 1. **PressForward Menu Group** - users can see the plugin in the WordPress dashboard
 1. **All Content Menu** - users can see all the content from feeds and nominate items
-1. **Under Review Menu** - users can see all the nominated items and send them to draft
+1. **Nominated Menu** - users can see all the nominated items and send them to draft
 1. **Preferences Menu** - users can access and alter Preferences
 1. **Feeder Menu** - users can add feeds
 1. **Add Nomination Menu**
