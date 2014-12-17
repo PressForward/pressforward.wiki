@@ -7,6 +7,7 @@ You may also wish to view the [Quick Start Guide](Quick-Start-Guide)
 * [Installing PressForward](https://github.com/PressForward/pressforward/wiki/User-Manual#installing-pressforward)
 * [Aggregating Content](https://github.com/PressForward/pressforward/wiki/User-Manual#aggregating-content)
 * [Reading, Discussing, and Curating Content](https://github.com/PressForward/pressforward/wiki/User-Manual#reading-discussing-and-curating-content)
+* [Folders](https://github.com/PressForward/pressforward/wiki/User-Manual#folders)
 * [Preferences](https://github.com/PressForward/pressforward/wiki/User-Manual#preferences)
 
 ##Installing PressForward
@@ -120,6 +121,27 @@ a. Users can also decide whether to **Show Archived** items or **Hide** them by 
 1. Check each post to ensure that it is formatted how you wish.
 1. Publish as you would any other Wordpress post.
 
+##Folders
+
+_Feeds can be organized into folders and items in **All Content** can be filtered by folder._ 
+
+###Add New Folders: 
+1. Select the **Folders** tab from the **PressForward** menu in the left toolbar.
+1. Underneath **Add a New Folder** enter a name for the folder.  You can also enter a slug, a parent folder if desired, and a description.  
+1. When finished, click the **Add New Folder** button.
+1. The new folder will appear in the list on the right. 
+
+###Add Feeds to Folders: 
+1. Select the **Subscribed Feeds** tab from the **PressForward** menu in the left toolbar. 
+1. Hovering over any feed will bring up a menu of actions that can be applied to the feed.
+1. Select **Quick Edit**
+1. Under **Folders** select the folders that the feed should belong to.  
+
+###Filter Content by Folders: 
+1. Select the **All Content** tab from the **PressForward** menu in the left toolbar.
+1. On the right side of the screen select the **Folders** button.
+1. A hierarchical list of folders and their associated feeds will appear.  Select any folder to filter the content. 
+1. Select the blue **Show All** button to unfilter the content.
 
 ##Preferences
 _The PressForward plugin requires several settings in order to function appropriately. Select the **Preferences** tab from the **PressForward** menu in the left toolbar and set the following preferences:_
