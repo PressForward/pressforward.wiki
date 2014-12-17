@@ -23,7 +23,7 @@ Posts from added feeds will populate the **All Content** panel. Use the PressFor
 1. Click the **Single Arrow** in the toolbar to **Nominate** an item, sending it to **Under Review**.
 
 ###Step 4: Select Content and Send to Draft
-1. Open the **Under Review** panel and find your item. 
+1. Open the **Nominated** panel and find your item. 
 1. Click the title to open an item in **Reader View**. 
 1. Click the **Double Arrow** in the PressForward toolbar to send a selected item to **Draft**. 
 
