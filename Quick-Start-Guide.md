@@ -19,7 +19,7 @@ Posts from added feeds will populate the **All Content** panel. Use the PressFor
 1. Select the **All Content** tab from the PressForward menu to review items.
 1. Click on a title from the **All Content** panel to read the full text in **Reader View** or follow the embedded link to view the original item. 
 1. Navigate between items with the forward and backward arrows.
-1. Click **Add Comment** to respond to an item.
+1. Click **Submit Response** or **Add Comment** to respond to an item.
 1. Click the **Single Arrow** in the toolbar to **Nominate** an item, sending it to **Under Review**.
 
 ###Step 4: Select Content and Send to Draft
