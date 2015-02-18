@@ -144,14 +144,20 @@ _Feeds can be organized into folders and items in **All Content** can be filtere
 1. Select the blue **Show All** button to un-filter the content.
 
 ##Preferences
+###User Options
+1. **Infinite Scroll Active** - Turns infinite scroll on or off. 
+1. **Show side menu** - Turns the 'Menu' option on in both All Content and Under Review.  The 'Menu' panel displays feed alerts.
+1. **Number of feed items per page** - Default is 20. 
+2. 
+###Site Options
+###User Control
+###Module Control
 
-###Options
-1. **Redirect Box** - Enable site viewers’ automatic redirect to posts’ original content.
+###Site Options
+1. **Seconds to redirect user to source** - Enable site viewers’ automatic redirect to posts’ original content. 0 means no direct.
 1. **Advanced User Role Management** - May be required if you customize the user roles or capabilities within Wordpress.
 1. **Show item author as source** - this is on by default. 
-1. **Turn Alerts on or off**
-1. **Infinite Scroll Active** -- Unchecking this option will turn on pagination in All Content and Under Review. 
-1. **Number of feed items per page** -- default is 20.
+1. **Turn Alerts on or off** - default is on. 
 1. **Months to retain feed items** -- default is 2.
 1. **Number of errors before a feed is marked as malfunctioning** -- default is 50.
 
@@ -161,16 +167,14 @@ _The PressForward plugin allows for multiple users to add, nominate and post con
 1. **PressForward Menu Group** - users can see the plugin in the WordPress dashboard
 1. **All Content Menu** - users can see all the content from feeds and nominate items
 1. **Nominated Menu** - users can see all the nominated items and send them to draft
-1. **Preferences Menu** - users can access and alter Preferences
+1. **Non-User Preferences Tabs** - users can access and alter Preferences
 1. **Feeder Menu** - users can add feeds
-1. **Add Nomination Menu**
-1. **Internal Commenting Menu** - this menu is currently under development but will contain options for controlling the commenting features of the plugin
 1. **Internal Commenting Feature** - users can use the commenting function
 1. **Debugging Log** - users can access the **View Log** menu to view the feed retrieval log  
 
-###Modules
-1. **Internal Commenting** - Administrators can disable the internal commenting feature.
-1. **Debugger Log Viewing Module** - Enables “Log View” menu to view feed retrieval log
-1. **Foo Test Module** - keep at **Yes**
+###Module Control
+1. **Internal Commenting** - This module provides allows users to comment on posts through the editorial process.
+1. **Debugger Log Viewing Module** - This module provides a way to view the feed retrieval log within the dashboard.
+1. **Foo Test Module** - This module provides a set of test functions for developers to check. 
 1. **rss-import Module** - keep at **Yes**
-1. **RSS Output Module** - Enables an output of RSS feeds from your subscribed items.
+1. **RSS Output Module** - This module provides a way to output RSS Feeds from your subscribed items. An RSS Feed consisting of all your subscribed items will be available at your domain "/feedforward."
