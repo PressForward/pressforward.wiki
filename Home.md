@@ -12,6 +12,7 @@ You can learn more about how PressForward has been prototyped and developed on o
 * [[Quick Start Guide | Quick-Start-Guide]]
 * [[Installation Instructions | Installation-Instructions]]
 * [[Full User Manual | User-Manual]]
+    * [Installing PressForward](https://github.com/PressForward/pressforward/wiki/User-Manual#installing-pressforward)
 * [[User Control | User-Control]]
 
 ### [[Developer Handbook | devbook]]
