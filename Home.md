@@ -14,7 +14,12 @@ You can learn more about how PressForward has been prototyped and developed on o
 * [[Full User Manual | User-Manual]]
 * [[User Control | User-Control]]
 
-### [[Developer Handbook | devbook]]
+### Developer Handbook
+
+We welcome volunteers to help develop and extend PressForward functionality or modules. Our GPL2 license also allows you to fork and modify the code to suit your needs.
+
+You can find detailed information about the code on this wiki, including [issues that are good for beginners](https://github.com/PressForward/pressforward/wiki/Starter-Issues).
+
 * [[Terms used in the Code | Terms-used-throughout-development]]
 * [[The Retrieval Process | retrieve-walkthrough]]
 * [[Meta Fields | Meta-fields]]
@@ -22,3 +27,4 @@ You can learn more about how PressForward has been prototyped and developed on o
 * [[Debugging  | Debug]]
 * [[Broken Feeds | Broken-feeds]]
 * [[Starter Issues | starter-issues]]
+* [[Testing tools | testing-tools]]
