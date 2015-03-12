@@ -1,8 +1,4 @@
-_The PressForward Plugin is a tool for aggregating and curating content from the web from within the WordPress dashboard. PressForward is designed to support bloggers and editorial teams who wish to aggregate and share content from a variety of sources._
-
-_PressForward provides a feed reader within the WordPress dashboard, a tool for collaborative editorial work, and a process for republishing aggregated content._
-
-You may also wish to view the [Quick Start Guide](Quick-Start-Guide) 
+_[PressForward](http://pressforward.org) is a tool for aggregating and curating content from the web with WordPress. Designed to support bloggers and editorial teams who wish to collect and share content from a variety of sources, PressForward provides a feed reader within the WordPress dashboard, a tool for collaborative editorial work, and a process for republishing aggregated content._
 
 * [Installing PressForward](https://github.com/PressForward/pressforward/wiki/User-Manual#installing-pressforward)
 * [Aggregating Content](https://github.com/PressForward/pressforward/wiki/User-Manual#aggregating-content)
@@ -10,15 +6,20 @@ You may also wish to view the [Quick Start Guide](Quick-Start-Guide)
 * [Folders](https://github.com/PressForward/pressforward/wiki/User-Manual#folders)
 * [Preferences](https://github.com/PressForward/pressforward/wiki/User-Manual#preferences)
 
+If you would like to get started right away, you can also begin with our [Quick Start Guide](Quick-Start-Guide) 
+
+
 ##Installing PressForward
 
 [View the PressForward Installation Screencast](http://pressforward.org/the-pressforward-plugin/screencasts/)
 
-_To install from the WordPress Administrative Dashboard:_
+_To install PressForward from the WordPress Administrative Dashboard:_
 
-1. Select the **Add New** tab from the **Plugins** menu
-1. Search for PressForward
+1. Click on the Plugins tab in the WordPress dashboard.
+1. Select the **Add New** tab.
+1. Search for PressForward in the search box.
 1. Click **Install Now**
+1. Once PressForward is installed, find it the list of plugins and click **Activate**.
 
 _To install via FTP:_
 
@@ -68,7 +69,7 @@ _(You will be prompted to log in if you are not already logged in.)_
 1. Add any Categories or Tags that you wish to at this stage.
 1. Click the **Nominate** button on the top right of the popup window. After the nomination has been processed, the window will then appear blank. Nominated items will appear in the **Nominated** tab. 
 
-Notes: If you have appropriate user privileges, you will see a “send to draft” button. Any items sent to draft will appear as a draft post under **Posts**.
+Note: If you have appropriate user privileges, you will see a “send to draft” button. Any items sent to draft will appear as a draft post under **Posts**.
 
 ![Nominate This Popup](https://raw.githubusercontent.com/PressForward/images/wiki/Nominate%20This%20Popup.png)
 
@@ -98,8 +99,6 @@ From left to right:
 	* The conversation box refers to the number of comments that have been made on the post.
 	* Select the single arrow to nominate the item for editorial review. Nominated items will appear under the **Nominated** section.
 	* Select "close" to exit the full post view.
-
-
 
 ###How to Review, Select, and Publish Nominations
 
