@@ -2,7 +2,7 @@
 
 ## Welcome to the PressForward wiki! 
 
-### [[About | About]]
+### About
 
 [PressForward](http://pressforward.org) is a free plugin that provides an editorial workflow for content aggregation and curation within the WordPress dashboard. It is designed by the [Roy Rosenzweig Center for History and New Media] (http://chnm.gmu.edu) for bloggers and editorial teams who wish to collect, discuss, and share content from a variety of sources on the open web.
 
@@ -27,6 +27,5 @@ You can find detailed information about the code on this wiki, including [issues
 * [[Meta Fields | Meta-fields]]
 * [[Template Tags | template-tags]]
 * [[Debugging  | Debug]]
-* [[Broken Feeds | Broken-feeds]]
 * [[Starter Issues | starter-issues]]
 * [[Testing tools | testing-tools]]
