@@ -1,0 +1,2 @@
+* Servers running PHP 5.2 or below will get the error `*Parse error*: syntax error, unexpected T_FUNCTION` when upgrading from PressForward 3.3. 
+* Deleting a large number of feeds at the same time causes PHP to timeout. Although an error appears, the background deletion process continues to run and the feeds will be deleted. This normally occurs when trying to delete hundreds of feeds at one time.  
