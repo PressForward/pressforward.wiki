@@ -1,4 +1,5 @@
 * [[Home | Home]]
+* [[Installation Instructions | Installation-Instructions]]
 * [[Quick Start Guide | Quick-Start-Guide]]
 * [[User Manual | User-Manual]] 
     - [Installing PressForward](https://github.com/PressForward/pressforward/wiki/User-Manual#installing-pressforward)
@@ -11,6 +12,7 @@
     - [Preferences](https://github.com/PressForward/pressforward/wiki/User-Manual#preferences)
     - [Tools](https://github.com/PressForward/pressforward/wiki/User-Manual#tools)
     - [Folders](https://github.com/PressForward/pressforward/wiki/User-Manual#folders)
+* [[FAQ | FAQ]]
 * Developer Handbook
     + [[Terms used in the Code | Terms-used-throughout-development]]
     + [[The Retrieval Process | retrieve-walkthrough]]
