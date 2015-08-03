@@ -38,7 +38,7 @@ _To install via FTP:_
 1. Activate plugin via the “Installed Plugins” menu in WordPress Dashboard.
 1. The installed plugin will now appear in your toolbar on your Wordpress Dashboard. Clicking on the word PressForward, or the double triangle icon, will provide a dropdown menu. (Note: a collapsed toolbar will appear differently on your page. Please see the screenshots below.)
 
-![Press Forward Menus](https://raw.githubusercontent.com/PressForward/images/3.5.x/menus.png)
+![Press Forward Menus](https://raw.githubusercontent.com/PressForward/images/wiki/menus.png)
 
 
 ##Installing and Using the “Nominate This” Bookmarklet
@@ -48,12 +48,12 @@ _The **Nominate This** bookmarklet allows you to visit a static page on the web,
 ###Installing the Nominate This Bookmarklet
 
 1. Make sure you have the bookmark bar visible in your browser. This is where the bookmarklet will go. (Most browsers have a "view" option in their menu bar, and the "bookmarks bar" options can be turned on there.) 
-1. The **Nominate This** bookmarklet can be found in three places. You can select **Tools** from the **PressForward** menu in the WordPress dashboard, find the bookmarklet as the first item in the **All Content** section, or drag and drop it into your bookmark bar from the **Add Feeds** page.
+1. The **Nominate This** bookmarklet can be found in two places. You can select **Tools** from the **PressForward** menu in the WordPress dashboard or find the bookmarklet as the first item in the **All Content** section.
 1. To complete the installation, drag and drop the **Nominate This** bookmarklet into your browser’s bookmark bar.
 
-![PressForward Installer](https://raw.githubusercontent.com/PressForward/images/3.5.x/NominateThis--InstallerTools.png)
+![PressForward Installer](https://raw.githubusercontent.com/PressForward/images/wiki/NominateThis--InstallerTools.png)
 
-![PressForward Installer All Content](https://raw.githubusercontent.com/PressForward/images/3.5.x/NominateThis--InstallerAllContent.png)
+![PressForward Installer All Content](https://raw.githubusercontent.com/PressForward/images/wiki/NominateThis--InstallerAllContent.png)
 
 ###Using the Bookmarklet
 
@@ -63,38 +63,50 @@ _(You will be prompted to log in if you are not already logged in.)_
 1. Check to be sure that the information you would like to display in the nomination is displayed in the **Nominate This** popup window. 
 1. Enter **Author(s)** names in the box provided if you wish to include that metadata.
 1. Add or select any Categories or Tags. If you choose not to at this stage, admins will have a chance to do so when the item is sent to draft.
+1. If you wish to also subscribe to the feed associated with the post you are nominating, check the subscribe to this sites feed box underneath the author field. Checking this box will prompt the plugin to attempt to add the RSS/Atom feed if one exists. If the plugin was able to successfully find and add a feed, it will appear in Subscribed Feeds.
 1. Click the **Nominate** button on the top right of the popup window. After the nomination has been processed, the window will then appear blank. Nominated items will appear in the **Nominated** tab. 
+
 
 Note: Users with administrative privileges will also see a “send to draft” button. Any items sent to draft will appear in draft status on the **Posts** page.
 
-![Nominate This Popup](https://raw.githubusercontent.com/PressForward/images/3.5.x/NominateThis--PopupWindow.png)
+![Nominate This Popup](https://raw.githubusercontent.com/PressForward/images/wiki/NominateThis--PopupWindow.png)
 
 ##Subscribe to RSS/Atom Feeds
 _Add feeds to PressForward using the Add Feeds page. Items from feeds will populate the “All Content” page. Once added successfully, your feed will appear in the Subscribed Feeds page. More information about feeds can be found [here](http://www.paulstamatiou.com/how-to-getting-started-with-rss/)._
 
-_Feeds can be added 2 ways: one at a time or in batches using an OPML file. Either way, you should save a list of your feeds in a backup file outside of the plugin._ 
+_Feeds can be added 3 ways: one at a time, in batches using an OPML file, or by subscribing to an OPML file. Either way, you should save a list of your feeds in a backup file outside of the plugin._ 
 
-![Adding Feeds](https://raw.githubusercontent.com/PressForward/images/3.5.x/SubscribeToFeeds.png)
+![Adding Feeds](https://raw.githubusercontent.com/PressForward/images/wiki/SubscribeToFeeds.png)
 
 ###To add feeds one at a time:
 
 1. Select **Add Feeds** from the **PressForward** menu.
-1. Paste the complete URL (http://...) or RSS path into the “Add Single Feed” box. (eg. http://www.plosone.org/taxonomy/browse/neuroscience )
+1. On the **Subscribe to Feeds** tab, paste the complete URL (http://...) or RSS path into the “Add Single Feed” box. (eg. http://www.plosone.org/taxonomy/browse/neuroscience )
 1. HTTPS feeds can be added individually here.
-1. Click the "Save Options" button at the bottom of the Subscribe to Feeds box.
+1. Click the "Save Options" button at the bottom of the Subscribe to Feeds panel.
 
 _When feeds have been added successfully, the following message will appear at the top of your window: You have submitted a feed. If there are problems with the feed you added, the message will read: You have submitted a feed. The feed was not found. **Note:** When a feed is added with errors, it will immediately appear in a list of "Feed Problems" at the top of the Add Feeds page._
 
 ###To add feeds in bulk:
 
-1. OPML files can be added using a live link. Copy and paste the link in the “Add OPML File” field. **Note:** HTTPS files are not permitted in this field. 
+1. OPML files can be added using a live link. Copy and paste the link in the “Add OPML File” field. 
 1. **Or** drag a file from your desktop into the "Add OPML File" field.
 1. **Or** Click the "Upload OPML file" button to open a dialogue box, select a local OPML file from your directory and upload it to PressForward by clicking the "Add to Subscription list" button.
-1. Click the "Save Options" button at the bottom of the Subscribe to Feeds box. 
+1. Click the "Save Options" button at the bottom of the Subscribe to Feeds panel. 
 
 _When feeds have been added successfully, a message will appear at the top of the window which reads: You have submitted an OPML file. When the OPML file has errors, you will see the following message at the top of your window: You have added an OPML file. The OPML file was not found. **Note:** When an OPML file with errors is added to your feed, it will also appear in a list of Feed Problems at the top of the Add Feeds page._
 
-![Subscribe to Feeds](https://raw.githubusercontent.com/PressForward/images/3.5.x/SubscribeToFeeds.png)
+##OPML Subscriptions
+In addition to a single OPML import, users can also subscribe to OPML files in the "Add Feeds" panel. An OPML subscription, similarly to an RSS subscription, will import all the feeds associated with the file and check for newly added feeds during the feed retrieval cycle. 
+
+###Subscribe to an OPML
+Select the “OPML as Feed” tab in the “Add Feeds” panel.
+1. OPML subscriptions should be added using a live link. Copy and paste the link in the "Add OPML Subscription" field.
+1. Click the "Save Options" button. 
+
+_All of the feeds associated with an OPML subscription will appear in the "Subscribed Feeds" panel within 30 minutes. The OPML file will appear as a feed in the “Subscribed Feeds” panel and each feed included in the file will appear a child of the OPML file. If the OPML includes folders, PressForward will import the folder structure as well. For more information see the [Folders](https://github.com/PressForward/pressforward/wiki/User-Manual#folders) section._
+
+![Subscribe to Feeds](https://raw.githubusercontent.com/PressForward/images/wiki/SubscribeToFeeds.png)
 
 Click on **Subscribed Feeds** to confirm that each feed has been uploaded. The syndicated content will begin to appear on the **All Content** page in 30 minutes.
 
@@ -107,13 +119,13 @@ _The **All Content** page is populated with items from the feeds you have added 
 1. The options in the **All Content** navigation bar allows users to sort and filter items, filter by folder, view items in infinite scroll or grid view, and get help using the plugin. As users scroll through content, the navigation bar will stick at the top of the window.
 * In the **View** dropdown menu, there are two modes to view items:
 	* The default browse view is the **Grid** “snippet” view. (Default options can be changed in the Preferences menu on the WordPress sidebar.)	
-	![All Content Grid View](https://raw.githubusercontent.com/PressForward/images/3.5.x/AllContent--Grid.png)
+	![All Content Grid View](https://raw.githubusercontent.com/PressForward/images/wiki/AllContent--Grid.png)
 		
 	* You can also switch to a **List** layout. 
 
-	![All Content List View](https://raw.githubusercontent.com/PressForward/images/3.5.x/AllContent--List.png)
+	![All Content List View](https://raw.githubusercontent.com/PressForward/images/wiki/AllContent--List.png)
 
-	![All Content List View](https://raw.githubusercontent.com/PressForward/images/3.5.x/AllContent--MenuOptions.png)
+	![All Content List View](https://raw.githubusercontent.com/PressForward/images/wiki/AllContent--MenuOptions.png)
 	
 * In the **Filter** dropdown, you can filter  **All Content** by starred, hidden, or nominated items. Choosing to reset the filter will show all items. Filtering items using this dropdown menu will reload the **All Content** page.
 * The **Sort** dropdown menu allows you to sort items by the date they were retrieved by the plugin's feed reader, and by the date the item was published. Sorting items does not reload **All Content**. Sorting and filtering choices can be traced using the breadcrumb trail at the top of the page.
@@ -122,9 +134,9 @@ _The **All Content** page is populated with items from the feeds you have added 
 
 1. Below this navigation bar, you will see feed items in either list or grid view. Each list item contains the item title, the source feed, an item toolbar, a snippet view of the item text, and the date the item was retrieved by the plugin. The toolbar that appears with each individual post enables you to interact with each item and to select particular items for publication.
 	
-	![All Content Tool Bar](https://raw.githubusercontent.com/PressForward/images/3.5.x/AllContent--AnnotatedToolbar.png)
+	![All Content Tool Bar](https://raw.githubusercontent.com/PressForward/images/wiki/AllContent--AnnotatedToolbar.png)
 
- ![Amplify Button Options](https://raw.githubusercontent.com/PressForward/images/3.5.x/AllContent--Amplify.png)
+ ![Amplify Button Options](https://raw.githubusercontent.com/PressForward/images/wiki/AllContent--Amplify.png)
 
  From left to right:
 	* The info button (**i**) reveals more detailed information about the item, such as the original URL, the date published, the author, and assigned tags.
@@ -142,13 +154,13 @@ _The **All Content** page is populated with items from the feeds you have added 
 * Using the toolbar in the bottom right, you can get information about the item, star it, nominate it, or use the amplify button to send the item to draft or tweet.
 1. To close the **Reader View**, click the 'x' in the top right corner, or use the 'Close' button in the bottom right toolbar. 
 
-	![Reading View All Content](https://raw.githubusercontent.com/PressForward/images/3.5.x/ReadingView.png)
+	![Reading View All Content](https://raw.githubusercontent.com/PressForward/images/wiki/ReadingView.png)
 	
 ##Using the Nominated Page: How to Review, Select, and Publish Nominations
 
 Select the **Nominated** tab.
 
-![Nominated](https://raw.githubusercontent.com/PressForward/images/3.5.x/Nominated.png)
+![Nominated](https://raw.githubusercontent.com/PressForward/images/wiki/Nominated.png)
 
 1. In **Nominated**, the items nominated in **All Content** or through the **Nominate This** bookmarklet, will appear in list view with an extended snippet.
 
@@ -158,7 +170,7 @@ Select the **Nominated** tab.
 * The third button, **Need Help?**, will bring you to this Guide.
 1. Like items in **All Content**, nominated items include the name of the item, the source feed, a longer snippet, the date the item was retrieved, and a toolbar with additional options. There are seven buttons on the toolbar:
 
-	![Nominated Tool Bar](https://raw.githubusercontent.com/PressForward/images/3.5.x/Nominated--AnnotatedToolbar.png)
+	![Nominated Tool Bar](https://raw.githubusercontent.com/PressForward/images/wiki/Nominated--AnnotatedToolbar.png)
 
 	* The first button is the "Info" button. When this button is selected, a popup window containing the item metadata will appear. Click the info button again to close the popup.
 	* The second button stars the item. You can use the navigation bar options to sort your starred items. 
@@ -194,7 +206,7 @@ Select the **Nominated** tab.
 
 
 ##Preferences
-![Preferences Panel](https://raw.githubusercontent.com/PressForward/images/3.5.x/PreferencesPanel.png)
+![Preferences Panel](https://raw.githubusercontent.com/PressForward/images/wiki/PreferencesPanel.png)
 ###User Options
 _Users can control aspects of the content display in the All Content and Nominated pages by setting preferences here._
 
@@ -211,6 +223,9 @@ _These preferences are available only to users with an Administrator role in Pre
 1. **Turn alerts on**: By default this option is on. When alerts are on, feeds that continually return errors display as alerted. You can dismiss alerts in the Subscribed Feeds page.
 1. **Months to retrieve and retain feed items**: This number determines the number of months that items aggregated by the PressForward feed reader will remain visible in All Content. This is set to 2 months by default.
 1. **Number of errors before a feed is marked as malfunctioning**: Feeds sometimes respond slowly or have errors that cause them to be unreadable. This setting determines the number of consecutive errors PressForward will allow from a feed before creating an alert and disabling it. The default is 3 errors.
+1. **Minutes between feed retrieval cycles**: This setting is the frequency at which PressForward will attempt to start the process of retrieving all the feeds your list. **_Warning_**: if you have a large number of feeds this setting should not go below 30 minutes. 
+1 **Post status for new content.**: This setting allows you to set a default post status that gets set when you send nominations to become posts. Options include: Published, Privates, Draft or Pending Review. See the [WordPress documentation](https://codex.wordpress.org/Post_Status) for more information on each post status. 
+1 **Post type for New Content**: This setting allows you to set a default post status that gets set when you send nominations to become posts. The default WordPress post types are: Posts, Pages, and Media. Any custom post types will also appear here. For more information of Post Types see the [WordPress documentation](https://codex.wordpress.org/Post_Types).
 
 ###User Control
 _These preferences determine the type of access granted to each user role within the PressForward plugin. The user roles allowed by PressForward in order of most restrictive to least restrictive include: Administrator, Editor, Contributor, and Subscriber. These are based on the default WordPress user roles. For more information on customizing user roles refer to the [WordPress codex]((http://codex.wordpress.org/Roles_and_Capabilities)._
@@ -238,25 +253,24 @@ _PressForward Modules are addons to alter or improve the functionality of the pl
 _The **Tools** page contains the Nominate This bookmarklet, as well as debugging tools for developers._
 
 ##Folders
-![Folders Panel](https://raw.githubusercontent.com/PressForward/images/3.5.x/FoldersPage.png)
+![Folders Panel](https://raw.githubusercontent.com/PressForward/images/wiki/FoldersPage.png)
 
-_The **Folders Page** allows users to create folders.  Folders can be used to organize and group feeds as well as to filter items in **All Content**. Folders work similarly to [Wordpress’s post tags](http://codex.wordpress.org/Posts_Tags_Screen) however, folders only apply to feeds and will not overwrite your post tags. Feeds can belong to multiple folders at once._ 
+_The **Folders Page** allows users to create folders.  Folders can be used to organize and group feeds as well as to filter items in **All Content** and **Nominated**. Folders work similarly to [Wordpress’s post tags](http://codex.wordpress.org/Posts_Tags_Screen) however, folders only apply to feeds and will not overwrite your post tags. Feeds can belong to multiple folders at once. OPML subscriptions will automatically import folders and assign feeds according to the OPML structure._ 
 
 ###Add a New Folder: 
 1. Select the **Folders** tab from the **PressForward** menu in the left toolbar.
-1. Underneath **Add a New Folder** enter a name for the folder. The Folder Name must be unique.  
+1. Underneath **Add a New Folder** enter a name for the folder. The Folder Name must be unique. 
 1. The slug and description fields are optional.  These fields may display on your site if your theme supports it. 
 1. When finished, click the **Add New Folder** button.
 1. The new folder will appear in the Table of Folders on the right. There are four pieces of information associated with each Folder in this view: The name, description, slug, number of feeds in that folder. 
 
-![Add Feed to Folder from Quick Edit](https://raw.githubusercontent.com/PressForward/images/3.5.x/Folders--AddingFromQuickEdit.png)
-###Add Feeds to Folders: 
+![Add Feed to Folder from Quick Edit](https://raw.githubusercontent.com/PressForward/images/wiki/Folders--AddingFromQuickEdit.png)Add Feeds to Folders: 
 1. Feeds can be added to a folder once it is created from the **Subscribed Feeds** page.
 1. Hovering over any feed will bring up a menu of actions that can be applied to the feed.
 1. Feeds can quickly be added to folders by selecting **Quick Edit** and using the check boxes to assign the feed to folders. 
-![Add Feed to Folder from Edit Feed](https://raw.githubusercontent.com/PressForward/images/3.5.x/Folders--AddingFromEditFeed.png)
+![Add Feed to Folder from Edit Feed](https://raw.githubusercontent.com/PressForward/images/wiki/Folders--AddingFromEditFeed.png)
 1. Feeds can also be assigned to folders inside of the **Edit Feed** page that appears when you click the title of an individual feed. New folders can also be created from this screen by clicking “+ Add New Folder” in the Folders pane on the right side of the **Edit Feed** screen.
-![Foldering%in%All%Content.png](https://raw.githubusercontent.com/PressForward/images/3.5.x/AllContent--Foldering.png)
+![Foldering%in%All%Content.png](https://raw.githubusercontent.com/PressForward/images/wiki/AllContent--Foldering.png)
 
 ###Filter Content by Folders: 
 1. Folders can be used to filter feed items in **All Content**.
