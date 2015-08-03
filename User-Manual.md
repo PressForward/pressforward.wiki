@@ -100,7 +100,8 @@ _When feeds have been added successfully, a message will appear at the top of th
 In addition to a single OPML import, users can also subscribe to OPML files in the "Add Feeds" panel. An OPML subscription, similarly to an RSS subscription, will import all the feeds associated with the file and check for newly added feeds during the feed retrieval cycle. 
 
 ###Subscribe to an OPML
-Select the “OPML as Feed” tab in the “Add Feeds” panel.
+
+1. Select the “OPML as Feed” tab in the “Add Feeds” panel.
 1. OPML subscriptions should be added using a live link. Copy and paste the link in the "Add OPML Subscription" field.
 1. Click the "Save Options" button. 
 
