@@ -230,7 +230,7 @@ _These preferences are available only to users with an Administrator role in Pre
 ###User Control
 _These preferences determine the type of access granted to each user role within the PressForward plugin. The user roles allowed by PressForward in order of most restrictive to least restrictive include: Administrator, Editor, Contributor, and Subscriber. These are based on the default WordPress user roles. For more information on customizing user roles refer to the [WordPress codex]((http://codex.wordpress.org/Roles_and_Capabilities)._
 
-1. PressForward Menu Group: The default is Contributor. PressForward Menu Group sets the user role required in order to access the PressForward plugin from the WordPress dashboard.
+1. **PressForward Menu Group**: The default is Contributor. PressForward Menu Group sets the user role required in order to access the PressForward plugin from the WordPress dashboard.
 2. **All Content Menu**: All Content Menu sets the user role required to see items in All Content. This is set to contributor by default.
 3. **Nominated Menu**: Nominated Menu sets the user role required to see items in Nominated. This is set to contributor by default.
 4. **Non-User Preference Tabs**: Side-wide Preferences sets the user role required to access the preferences on this page. This is set to administrator by default.
@@ -265,11 +265,15 @@ _The **Folders Page** allows users to create folders.  Folders can be used to or
 1. The new folder will appear in the Table of Folders on the right. There are four pieces of information associated with each Folder in this view: The name, description, slug, number of feeds in that folder. 
 
 ![Add Feed to Folder from Quick Edit](https://raw.githubusercontent.com/PressForward/images/wiki/Folders--AddingFromQuickEdit.png)Add Feeds to Folders: 
+
 1. Feeds can be added to a folder once it is created from the **Subscribed Feeds** page.
 1. Hovering over any feed will bring up a menu of actions that can be applied to the feed.
 1. Feeds can quickly be added to folders by selecting **Quick Edit** and using the check boxes to assign the feed to folders. 
+
 ![Add Feed to Folder from Edit Feed](https://raw.githubusercontent.com/PressForward/images/wiki/Folders--AddingFromEditFeed.png)
+
 1. Feeds can also be assigned to folders inside of the **Edit Feed** page that appears when you click the title of an individual feed. New folders can also be created from this screen by clicking “+ Add New Folder” in the Folders pane on the right side of the **Edit Feed** screen.
+
 ![Foldering%in%All%Content.png](https://raw.githubusercontent.com/PressForward/images/wiki/AllContent--Foldering.png)
 
 ###Filter Content by Folders: 
