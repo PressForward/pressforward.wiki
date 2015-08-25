@@ -13,6 +13,7 @@
     - [Tools](https://github.com/PressForward/pressforward/wiki/User-Manual#tools)
     - [Folders](https://github.com/PressForward/pressforward/wiki/User-Manual#folders)
 * [[FAQ | FAQ]]
+* [[Recommended Server Configuration | Recommended-Server-Configuration]]
 * Developer Handbook
     + [[Terms used in the Code | Terms-used-throughout-development]]
     + [[The Retrieval Process | retrieve-walkthrough]]
