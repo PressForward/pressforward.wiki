@@ -14,6 +14,7 @@ Here’s a list of frequently asked questions about the plugin:
 * [Can you point me to some publications that use PressForward?](FAQ#can-you-point-me-to-some-publications-that-use-pressforward) 
 * [Will PressForward work on a multisite or network site?](FAQ#will-pressforward-work-on-a-multisite-or-network-site)
 * [How often does PressForward refresh and check for more sources?](FAQ#will-pressforward-work-on-a-multisite-or-network-site)
+* [Why isn't my site retrieving content from a feed?](FAQ#why-isnt-my-site-retrieving-content-from-a-feed
 * [Why do I see short excerpts from some articles and the full content of others?](FAQ#why-do-i-see-short-excerpts-from-some-articles-and-the-full-content-of-others)
 * [Where can I find more extensive documentation?] (FAQ#where-can-i-find-more-extensive-documentation)
 * [Who built PressForward?](FAQ#who-built-pressforward)
@@ -67,4 +68,5 @@ Here’s a list of frequently asked questions about the plugin:
 
 #####**I’ve got a question not listed here. How can I get an answer?**
 > The PressForward team will monitor and respond to questions posted on the [support forum in the WordPress directory](http://wordpress.org/support/plugin/pressforward). Ask! We’re happy to help. 
+
 
