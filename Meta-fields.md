@@ -22,6 +22,7 @@ Displayed
 * nomination_count
 * submitted_by
 * source_title
+* `item_added_date` - the date the item was added into the PressForward system via a feed.
 * posted_date
 * authors
 * nomination_permalink
