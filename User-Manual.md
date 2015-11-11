@@ -199,7 +199,7 @@ Select the **Nominated** tab.
 1. The **Subscribed Feeds** page is a list of the feeds that have been added to your PressForward plugin via OPML or individual feed addition. The options at the top of the page, allow you to filter your subscribed feeds by:
 - Active feeds - Fully functional feeds that are actively used by the plugin 
 - Inactive feeds - Feeds that have been sent to draft by users because they are broken or are throwing errors. Dismissing an alert marks a feed as inactive.
-- Alerts - Feeds that are throwing alerts in PressForward's feed reader. These feeds may be taking too long to load, may have moved, or may be incompatible with the feed reader. Alerted feeds will also appear red in the "All" filter.
+- Alerts - Feeds that are throwing alerts in PressForward's feed reader. These feeds may be taking too long to load, may have moved, or may be incompatible with the feed reader. Alerted feeds will also appear red in the "All" filter. You can also see the number of alerts in the Pressforward WordPress Menu next to **Subscribed Feeds**.
 - Under Review - Feeds that have been nominated through the Nominate This bookmarklet. These feeds will appear yellow in the "All" filter until they are approved.
 1. The **Subscribed Feeds** table headers allow you to find out more about how the plugin is using a feed.
 - The Folders header contains the names of the folders with which a feed is associated.
@@ -207,7 +207,7 @@ Select the **Nominated** tab.
 - The "Last Time Feed Checked" column tells you when the plugin last checked that feed for new items.
 - The "Items" column tells you how many items the plugin has pulled from that feed into All Content. 
 1. Feeds can be manually refreshed from the **Subscribed Feeds** page by clicking "Refresh" under the url in the Title column.
-1. 
+
 
 
 
