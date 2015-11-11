@@ -128,7 +128,7 @@ _The **All Content** page is populated with items from the feeds you have added 
 
 	![All Content List View](https://raw.githubusercontent.com/PressForward/images/wiki/AllContent--MenuOptions.png)
 	
-* In the **Filter** dropdown, you can filter  **All Content** by starred, hidden, or nominated items. Choosing to reset the filter will show all items. Filtering items using this dropdown menu will reload the **All Content** page.
+* In the **Filter** dropdown, you can filter  **All Content** by starred, hidden, nominated, unread, or drafted items. Choosing to reset the filter will show all items. Filtering items using this dropdown menu will reload the **All Content** page.
 * The **Sort** dropdown menu allows you to sort items by the date they were retrieved by the plugin's feed reader, and by the date the item was published. Sorting items does not reload **All Content**. Sorting and filtering choices can be traced using the breadcrumb trail at the top of the page.
 * The **Need Help?** button will direct you to this User Guide.
 * On the far right, the **Folders** button provides you with a list of the folders created within the plugin. (See below to find out how to create and use folders). Clicking this button will allow you to sort feed items by their assigned folder.
