@@ -166,7 +166,7 @@ Select the **Nominated** tab.
 1. In **Nominated**, the items nominated in **All Content** or through the **Nominate This** bookmarklet, will appear in list view with an extended snippet.
 
 1. Using the top navigation bar, nominated items can be sorted and filtered.
-* Items can be filtered by starred, or by whether they have been archived. 
+* Items can be filtered by starred, unread, drafted, or by whether they have been archived. 
 * Items can be sorted by **Date of Item**, by **Date Nominated**, by **Date Retrieved**, or by number of  **Nominations received** via buttons on top left.
 * The third button, **Need Help?**, will bring you to this Guide.
 1. Like items in **All Content**, nominated items include the name of the item, the source feed, a longer snippet, the date the item was retrieved, and a toolbar with additional options. There are seven buttons on the toolbar:
