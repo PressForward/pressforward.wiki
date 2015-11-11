@@ -202,7 +202,7 @@ Select the **Nominated** tab.
 * Alerts - Feeds that are throwing alerts in PressForward's feed reader. These feeds may be taking too long to load, may have moved, or may be incompatible with the feed reader. Alerted feeds will also appear red in the "All" filter.
 * Under Review - Feeds that have been nominated through the Nominate This bookmarklet. These feeds will appear yellow in the "All" filter until they are approved.
 1. The **Subscribed Feeds** table headers allow you to find out more about how the plugin is using a feed.
-* The Folders header contains the names of the folders with which a feed is associated.
+* * The Folders header contains the names of the folders with which a feed is associated.
 * The "Last Time Feed Item Retrieved" column tells you when the plugin last found a new feed item on this feed.
 * The "Last Time Feed Checked" column tells you when the plugin last checked that feed for new items.
 * The "Items" column tells you how many items the plugin has pulled from that feed into All Content. 
