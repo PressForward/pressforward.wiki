@@ -14,7 +14,7 @@
     - [Folders](https://github.com/PressForward/pressforward/wiki/User-Manual#folders)
 * [[FAQ | FAQ]]
 * [[Recommended Server Configuration | Recommended-Server-Configuration]]
-* Developer Handbook
+* [Developer Handbook](https://github.com/PressForward/pressforward/wiki/Devbook)
     + [[Terms used in the Code | Terms-used-throughout-development]]
     + [[The Retrieval Process | retrieve-walkthrough]]
     + [[Meta Fields | Meta-fields]]
