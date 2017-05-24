@@ -45,6 +45,8 @@ _To install via FTP:_
 
 _The **Nominate This** bookmarklet allows you to visit a static page on the web, and nominate the page content, or send the page content to a draft WordPress post. The **Nominate This** bookmarklet, once placed in your browser's bookmarks bar, can be used to nominate any item, even those not associated with RSS/Atom feeds._
 
+_Version 4.3 and Later:_ If you are experiencing issues with the Nominate This bookmarklet, please make sure that you are using the latest version of PressForward. After updating the PressForward plugin please make sure to uninstall the bookmarklet (delete the bookmarklet from your bookmark bar) and then reinstall the updated bookmarklet from the tools tab in PressForward. 
+
 ###Installing the Nominate This Bookmarklet
 
 1. Make sure you have the bookmark bar visible in your browser. This is where the bookmarklet will go. (Most browsers have a "view" option in their menu bar, and the "bookmarks bar" options can be turned on there.) 
