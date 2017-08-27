@@ -7,7 +7,7 @@ _PressForward provides an RSS/Atom feed reader within the WordPress dashboard, a
 
 You may also wish to view the [Quick Start Guide](Quick-Start-Guide) 
 
-##Table of Contents
+## Table of Contents
 * [Installing PressForward](https://github.com/PressForward/pressforward/wiki/User-Manual#installing-pressforward)
 * [Installing and Using the “Nominate This” Bookmarklet](https://github.com/PressForward/pressforward/wiki/User-Manual#installing-and-using-the-nominate-this-bookmarklet)
 * [Subscribe to RSS/Atom Feeds](https://github.com/PressForward/pressforward/wiki/User-Manual#subscribe-to-rssatom-feeds)
@@ -19,7 +19,7 @@ You may also wish to view the [Quick Start Guide](Quick-Start-Guide)
 * [Tools](https://github.com/PressForward/pressforward/wiki/User-Manual#tools)
 * [Folders](https://github.com/PressForward/pressforward/wiki/User-Manual#folders)
 
-##Installing PressForward
+## Installing PressForward
 
 [View the PressForward Installation Screencast](http://pressforward.org/the-pressforward-plugin/screencasts/)
 
@@ -41,13 +41,13 @@ _To install via FTP:_
 ![Press Forward Menus](https://raw.githubusercontent.com/PressForward/images/wiki/menus.png)
 
 
-##Installing and Using the “Nominate This” Bookmarklet
+## Installing and Using the “Nominate This” Bookmarklet
 
 _The **Nominate This** bookmarklet allows you to visit a static page on the web, and nominate the page content, or send the page content to a draft WordPress post. The **Nominate This** bookmarklet, once placed in your browser's bookmarks bar, can be used to nominate any item, even those not associated with RSS/Atom feeds._
 
 _Version 4.3 and Later:_ If you are experiencing issues with the Nominate This bookmarklet, please make sure that you are using the latest version of PressForward. After updating the PressForward plugin please make sure to uninstall the bookmarklet (delete the bookmarklet from your bookmark bar) and then reinstall the updated bookmarklet from the tools tab in PressForward. 
 
-###Installing the Nominate This Bookmarklet
+### Installing the Nominate This Bookmarklet
 
 1. Make sure you have the bookmark bar visible in your browser. This is where the bookmarklet will go. (Most browsers have a "view" option in their menu bar, and the "bookmarks bar" options can be turned on there.) 
 1. The **Nominate This** bookmarklet can be found in two places. You can select **Tools** from the **PressForward** menu in the WordPress dashboard or find the bookmarklet as the first item in the **All Content** section.
@@ -57,7 +57,7 @@ _Version 4.3 and Later:_ If you are experiencing issues with the Nominate This b
 
 ![PressForward Installer All Content](https://raw.githubusercontent.com/PressForward/images/wiki/NominateThis--InstallerAllContent.png)
 
-###Using the Bookmarklet
+### Using the Bookmarklet
 
 1. Open a blog post or article you would like to nominate in your browser. 
 1. While you are on the page, click the **Nominate This** bookmarklet in your bookmark bar. A popup window will appear and the content from the current page will populate the title and content fields. 
@@ -73,14 +73,14 @@ Note: Users with administrative privileges will also see a “send to draft” b
 
 ![Nominate This Popup](https://raw.githubusercontent.com/PressForward/images/wiki/NominateThis--PopupWindow.png)
 
-##Subscribe to RSS/Atom Feeds
+## Subscribe to RSS/Atom Feeds
 _Add feeds to PressForward using the Add Feeds page. Items from feeds will populate the “All Content” page. Once added successfully, your feed will appear in the Subscribed Feeds page. More information about feeds can be found [here](http://www.paulstamatiou.com/how-to-getting-started-with-rss/)._
 
 _Feeds can be added 3 ways: one at a time, in batches using an OPML file, or by subscribing to an OPML file. Either way, you should save a list of your feeds in a backup file outside of the plugin._ 
 
 ![Adding Feeds](https://raw.githubusercontent.com/PressForward/images/wiki/SubscribeToFeeds.png)
 
-###To add feeds one at a time:
+### To add feeds one at a time:
 
 1. Select **Add Feeds** from the **PressForward** menu.
 1. On the **Subscribe to Feeds** tab, paste the complete URL (http://...) or RSS path into the “Add Single Feed” box. (eg. http://www.plosone.org/taxonomy/browse/neuroscience )
@@ -89,7 +89,7 @@ _Feeds can be added 3 ways: one at a time, in batches using an OPML file, or by 
 
 _When feeds have been added successfully, the following message will appear at the top of your window: You have submitted a feed. If there are problems with the feed you added, the message will read: You have submitted a feed. The feed was not found. **Note:** When a feed is added with errors, it will immediately appear in a list of "Feed Problems" at the top of the Add Feeds page._
 
-###To add feeds in bulk:
+### To add feeds in bulk:
 
 1. OPML files can be added using a live link. Copy and paste the link in the “Add OPML File” field. 
 1. **Or** drag a file from your desktop into the "Add OPML File" field.
@@ -98,10 +98,10 @@ _When feeds have been added successfully, the following message will appear at t
 
 _When feeds have been added successfully, a message will appear at the top of the window which reads: You have submitted an OPML file. When the OPML file has errors, you will see the following message at the top of your window: You have added an OPML file. The OPML file was not found. **Note:** When an OPML file with errors is added to your feed, it will also appear in a list of Feed Problems at the top of the Add Feeds page._
 
-##OPML Subscriptions
+## OPML Subscriptions
 In addition to a single OPML import, users can also subscribe to OPML files in the "Add Feeds" panel. An OPML subscription, similarly to an RSS subscription, will import all the feeds associated with the file and check for newly added feeds during the feed retrieval cycle. 
 
-###Subscribe to an OPML
+### Subscribe to an OPML
 
 1. Select the “OPML as Feed” tab in the “Add Feeds” panel.
 1. OPML subscriptions should be added using a live link. Copy and paste the link in the "Add OPML Subscription" field.
@@ -113,7 +113,7 @@ _All of the feeds associated with an OPML subscription will appear in the "Subsc
 
 Click on **Subscribed Feeds** to confirm that each feed has been uploaded. The syndicated content will begin to appear on the **All Content** page in 30 minutes.
 
-##Using the All Content Page: How to Read, Nominate, and Add Comments to Items
+## Using the All Content Page: How to Read, Nominate, and Add Comments to Items
 
 _The **All Content** page is populated with items from the feeds you have added to the reader. (Items from the **Nominate This** bookmarklet can be found in **Nominated**.) In both the **All Content** and **Nominated** pages users have the option of viewing items in several ways, outlined below. Users may also browse in  **Full Screen** mode by selecting that option on the top of the page._
 
@@ -149,7 +149,7 @@ _The **All Content** page is populated with items from the feeds you have added 
 	* Click on the bullhorn icon to see the **Amplify** options. If you are logged into WordPress with administrator permissions, you can use this button to send an item directly to a WordPress draft post. If you do not, you can use this button to tweet the selected feed item.
 1. Each item also has three option buttons associated with it. The 'X' option deletes the item, the checkmark marks the item as read, and the eyeball hides the item. These options are user-specific. Deleting an item does not delete it from other users' **All Content** page.
 	
-###Reader View
+### Reader View
 1. In **All Content**, clicking on the title of a feed item will open the **Reader View**. This window allows you to view the feed item title, author, and source feed, as well as the complete text and associated images. 
 * Using the links at the bottom, you can open the original item in a new window, or reset readability if there are errors in the text. 
 * In the top right corner, you can find information about the item that comes before this item in **All Content**. In the bottom right corner, you can choose to move to the next item.
@@ -159,7 +159,7 @@ _The **All Content** page is populated with items from the feeds you have added 
 
 	![Reading View All Content](https://raw.githubusercontent.com/PressForward/images/wiki/ReadingView.png)
 	
-##Using the Nominated Page: How to Review, Select, and Publish Nominations
+## Using the Nominated Page: How to Review, Select, and Publish Nominations
 
 Select the **Nominated** tab.
 
@@ -184,11 +184,11 @@ Select the **Nominated** tab.
 	* The final button is the **Nominated** version of the Amplify button. Clicking here allows you to tweet the item to your timeline.
 1. The remaining options in the **Nominated** item tile allow you to mark items as read, or to delete items completely. Use the two option buttons in the top right corner to perform these actions.
 
-###Nominated Reader View
+### Nominated Reader View
 1. To open the **Reader View** within **Nominated**, click on the title of an item. This will launch the **Reader View**. This **Reader View** option works the same way as the **Reader View** opened from **All Content**, but contains the extended toolbar associated with **Nominated** items. 
 * Using the toolbar in the bottom right corner, you can send posts to draft, see the number of times an item has been nominated, and use the Amplify button to tweet an item to your timeline.
 
-##Posting Nominated Items to WordPress
+## Posting Nominated Items to WordPress
 1. Once an item has been sent to draft (using the 'send to draft' button in either the **All Content** Amplify options or the 'send to draft' button in the **Nominated** item toolbar), users with administrator permissions can access these drafted WordPress posts, edit them, and publish them to the site. Posts sent to draft from the Nominate This bookmarklet will also appear here as drafts.
 	* Items sent to draft can be found in the WordPress "Posts" menu in the WordPress left sidebar. When you click on posts, you will see a list of posts with "**-Draft**" after the post title. 
 	* These drafted posts contain the content and metadata that the plugin found in the original feed item. Content and metadata can be edited from within the WordPress post edit interface.
@@ -197,7 +197,7 @@ Select the **Nominated** tab.
 * The additional metadata will not be reflected in the published post unless your theme is set to show the content in these custom fields. See the WordPress documentation for custom fields to change these settings. 
 1. Once you have completed your edits, you can publish the post as you would any other WordPress post.
 
-##Managing Feeds Using the Subscribed Feeds Page
+## Managing Feeds Using the Subscribed Feeds Page
 1. The **Subscribed Feeds** page is a list of the feeds that have been added to your PressForward plugin via OPML or individual feed addition. The options at the top of the page, allow you to filter your subscribed feeds by:
 - Active feeds - Fully functional feeds that are actively used by the plugin 
 - Inactive feeds - Feeds that have been sent to draft by users because they are broken or are throwing errors. Dismissing an alert marks a feed as inactive.
@@ -210,11 +210,7 @@ Select the **Nominated** tab.
 - The "Items" column tells you how many items the plugin has pulled from that feed into All Content. 
 3. Feeds can be manually refreshed from the **Subscribed Feeds** page by clicking "Refresh" under the url in the Title column.
 
-
-
-
-
-##Preferences
+## Preferences
 ![Preferences Panel](https://raw.githubusercontent.com/PressForward/images/wiki/PreferencesPanel.png)
 ###User Options
 _Users can control aspects of the content display in the All Content and Nominated pages by setting preferences here._
@@ -223,7 +219,7 @@ _Users can control aspects of the content display in the All Content and Nominat
 1. **Show side menu** - When this box is checked, a menu that includes a list of feeds with alerts displays on the right side of the All Content and Nominated pages. The ‘Menu’ option is turned off by default.
 1. **Number of feed items per page** - Setting this number determines how many items will appear on the All Content and Nominated pages when infinite scroll is turned off. 20 items per page is the default. 
 
-###Site Options
+### Site Options
 _These preferences are available only to users with an Administrator role in PressForward. Options set on this page will determine behavior across the site as a whole._
 
 1. **Seconds to redirect user to source**: 0 means no redirect. PressForward makes use of [canonical URLs.](http://en.wikipedia.org/wiki/Canonical_link_element) If you would like to redirect your readers automatically to the items aggregated by the feed reader and published to your site, this setting will determine how long to wait before redirecting. The default setting is 0 seconds. The redirect setting can be manually overridden in the Edit Post page by editing the forwarding status in the publish box. 
@@ -236,7 +232,7 @@ _These preferences are available only to users with an Administrator role in Pre
 1. **Post status for new content.**: This setting allows you to set a default post status that gets set when you send nominations to become posts. Options include: Published, Privates, Draft or Pending Review. See the [WordPress documentation](https://codex.wordpress.org/Post_Status) for more information on each post status. 
 1. **Post type for New Content**: This setting allows you to set a default post status that gets set when you send nominations to become posts. The default WordPress post types are: Posts, Pages, and Media. Any custom post types will also appear here. For more information of Post Types see the [WordPress documentation](https://codex.wordpress.org/Post_Types).
 
-###User Control
+### User Control
 _These preferences determine the type of access granted to each user role within the PressForward plugin. The user roles allowed by PressForward in order of most restrictive to least restrictive include: Administrator, Editor, Contributor, and Subscriber. These are based on the default WordPress user roles. For more information on customizing user roles refer to the [WordPress codex]((http://codex.wordpress.org/Roles_and_Capabilities)._
 
 1. **PressForward Menu Group**: The default is Contributor. PressForward Menu Group sets the user role required in order to access the PressForward plugin from the WordPress dashboard.
@@ -247,8 +243,7 @@ _These preferences determine the type of access granted to each user role within
 6. **Internal Commenting Feature**: Internal Commenting Feature sets the user role required to be able to add comments in the All Content, Nominated, and Reader View pages. Comments are not publicly visible when an item is moved to draft status in the WordPress Posts menu. This is set to contributor by default.
 7. **Debugging Log**: Debugging sets the user role required to access the Debugging page from the PressForward menu when it is turned on. This is set to administrator by default.
 
-
-###Module Control
+### Module Control
 _PressForward Modules are addons to alter or improve the functionality of the plugin._
 
 1. **Internal Commenting**: This module provides a for users to comment on posts throughout the editorial process. This module is on by default. 
@@ -257,7 +252,7 @@ _PressForward Modules are addons to alter or improve the functionality of the pl
 1. **RSS Import Module**: This module provides the core functionality to read RSS feeds and translate them into PressForward's system. This module is on by default.
 1. **RSS Output Module**: This module provides a way to output RSS Feeds from your subscribed items. An RSS Feed consisting of all your subscribed items will be available at your domain "/feedforward." This module is on by default.
 
-##Tools
+## Tools
 
 _The **Tools** page contains the Nominate This bookmarklet, as well as debugging tools for developers._
 
@@ -266,7 +261,7 @@ _The **Tools** page contains the Nominate This bookmarklet, as well as debugging
 
 _The **Folders Page** allows users to create folders.  Folders can be used to organize and group feeds as well as to filter items in **All Content** and **Nominated**. Folders work similarly to [Wordpress’s post tags](http://codex.wordpress.org/Posts_Tags_Screen) however, folders only apply to feeds and will not overwrite your post tags. Feeds can belong to multiple folders at once. OPML subscriptions will automatically import folders and assign feeds according to the OPML structure._ 
 
-###Add a New Folder: 
+### Add a New Folder: 
 1. Select the **Folders** tab from the **PressForward** menu in the left toolbar.
 1. Underneath **Add a New Folder** enter a name for the folder. The Folder Name must be unique. 
 1. The slug and description fields are optional.  These fields may display on your site if your theme supports it. 
@@ -285,7 +280,7 @@ _The **Folders Page** allows users to create folders.  Folders can be used to or
 
 ![Foldering%in%All%Content.png](https://raw.githubusercontent.com/PressForward/images/wiki/AllContent--Foldering.png)
 
-###Filter Content by Folders: 
+### Filter Content by Folders: 
 1. Folders can be used to filter feed items in **All Content**.
 1. The **Folders** button on the right side of the screen will open a vertical pane containing a hierarchy of all the folders with feeds as well as feeds that are not contained in folders. 
 1. A hierarchical list of folders and their associated feeds will appear.  Select any folder to filter the content and show only feed items from feeds in that folder.
