@@ -1,4 +1,4 @@
-We welcome volunteers to help develop and extend PressForward functionality or modules. Our GPL2 license also allows you to fork and modify the code to suit your needs.
+We welcome volunteers to help develop and extend PressForward functionality or modules. Our AGPLv3 license also allows you to fork and modify the code to suit your needs.
 
 You can find detailed information about the code on this wiki, including [issues that are good for beginners](https://github.com/PressForward/pressforward/wiki/Starter-Issues).
 
