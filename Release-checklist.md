@@ -14,4 +14,7 @@
 * Bump `Stable tag` in readme.txt
 * Sync this change to svn `trunk`
 * `svn cp trunk tags/[tag]`
-* `svn ci` to finish release
+* `svn ci` to finish wordpress.org release
+* Create Git tag
+* Merge Git branches to bleeding version and/or create new branches, as necessary
+* Close GitHub milestone
