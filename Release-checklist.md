@@ -6,6 +6,7 @@
 * Changelog entry in `readme.txt`
 * Make .pot: `wp i18n make-pot . languages/pressforward.pot`
 * NPM build: `npm run build`
+* Composer build: `composer --no-dev`
 * Minify core assets: `gulp minify-core-js && gulp minify-core-css`. Minifying `Libraries` can break bootstrap styling.
 * Copy to svn `trunk` checkout
 * `svn st` and check for deleted/new items
