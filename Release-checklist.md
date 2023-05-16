@@ -4,9 +4,9 @@
   * package.json `"version"`
 * Determine and bump minimum WP version in `readme.txt`
 * Changelog entry in `readme.txt`
-* Make .pot: `wp i18n make-pot . languages/pressforward.pot`
 * NPM build: `npm run build`
 * Composer build: `composer --no-dev`
+* Make .pot: `wp i18n make-pot . languages/pressforward.pot`. Important to do this after `npm run build` so that the line numbers match for JS files.
 * Minify core assets: `gulp minify-core-js && gulp minify-core-css`. Minifying `Libraries` can break bootstrap styling.
 * Copy to svn `trunk` checkout
 * `svn st` and check for deleted/new items
