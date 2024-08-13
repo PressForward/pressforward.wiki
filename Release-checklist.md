@@ -17,5 +17,6 @@
 * `svn cp trunk tags/[tag]`
 * `svn ci` to finish wordpress.org release
 * Create Git tag
+* Create Git release
 * Merge Git branches to bleeding version and/or create new branches, as necessary
 * Close GitHub milestone
