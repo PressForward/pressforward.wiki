@@ -4,7 +4,7 @@
 
 ### About
 
-[PressForward](http://pressforward.org) is a free plugin that provides an editorial workflow for content aggregation and curation within the WordPress dashboard for bloggers and editorial teams who wish to collect, discuss, and share content from a variety of sources on the open web. It was launched in 2011 at the [Roy Rosenzweig Center for History and New Media](https://chnm.gmu.edu/) with funding from the Alfred P. Sloan Foundation. PressForward is now a project of [Digital Scholar](https://digitalscholar.org/).
+[PressForward](http://pressforward.org) is a free plugin that provides an editorial workflow for content aggregation and curation within the WordPress dashboard for bloggers and editorial teams who wish to collect, discuss, and share content from a variety of sources on the open web. It was launched in 2011 at the [Roy Rosenzweig Center for History and New Media](https://chnm.gmu.edu/) with funding from the [Alfred P. Sloan Foundation](http://www.sloan.org/). PressForward is now a project of [Digital Scholar](https://digitalscholar.org/).
 
 ### Getting Started with PressForward
 There are a number of ways to get started using the plugin: 
