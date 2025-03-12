@@ -29,6 +29,7 @@ _To install from the WordPress Administrative Dashboard:_
 1. Search for PressForward
 1. Click **Install Now**
 
+
 _To install via FTP:_
 
 1. Go to [http://wordpress.org/plugins/pressforward/](http://wordpress.org/plugins/pressforward/).
