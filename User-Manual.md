@@ -21,26 +21,24 @@ You may also wish to view the [Quick Start Guide](Quick-Start-Guide)
 
 ## Installing PressForward
 
-[View the PressForward Installation Screencast](http://pressforward.org/the-pressforward-plugin/screencasts/)
+_To install from the WordPress Dashboard:_
 
-_To install from the WordPress Administrative Dashboard:_
-
-1. Select the **Add New** tab from the **Plugins** menu
-1. Search for PressForward
-1. Click **Install Now**
-
+1.  Go to **Installed Plugins** in the **Plugins** menu in the WordPress sidebar and click **Add New**.   
+2.  Search for PressForward.
+3.  Click **Install Now**.
+4.  Click **Activate**.
+    
 
 _To install via FTP:_
 
-1. Go to [http://wordpress.org/plugins/pressforward/](http://wordpress.org/plugins/pressforward/).
-1. Download the most recent version.
-1. Rename the unzipped folder ‘pressforward.’
-1. Place the ‘pressforward’ folder in your ‘/wp-content/plugins’ directory through your FTP client.
-1. Activate plugin via the “Installed Plugins” menu in WordPress Dashboard.
-1. The installed plugin will now appear in your toolbar on your Wordpress Dashboard. Clicking on the word PressForward, or the double triangle icon, will provide a dropdown menu. (Note: a collapsed toolbar will appear differently on your page. Please see the screenshots below.)
+1.  Download PressForward from the [WordPress plugin directory](http://wordpress.org/plugins/pressforward/) or download the most recent version of the zip or tar.gz file from [GitHub](https://github.com/PressForward/pressforward/tags).  
+2.  Place the folder in your "/wp-content/plugins" directory through your FTP client.
+3.  Unzip the folder and rename it "pressforward."
+4.  Activate plugin via **Installed Plugins** in the **Plugins** menu in the WordPress sidebar.   
 
-![Press Forward Menus](https://raw.githubusercontent.com/PressForward/images/wiki/menus.png)
+Once installed, two items will appear in your Wordpress sidebar: **PressForward** and **Subscribed Feeds**.
 
+![PressForward-SubscribedFeeds-sidebar-menu](https://github.com/user-attachments/assets/6fb9e2e1-200f-4eaa-aba5-ac48ae333b09)
 
 ## Installing and Using the “Nominate This” Bookmarklet
 
