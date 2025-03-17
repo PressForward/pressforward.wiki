@@ -434,32 +434,41 @@ _This tab contains an outbound OPML link that can be used to share your subscrib
 ### Debug Log
 
 _This tab includes the Debug log for the plugin. It does not update in real time._
-##Folders
-![Folders Panel](https://raw.githubusercontent.com/PressForward/images/wiki/FoldersPage.png)
 
-_The **Folders Page** allows users to create folders.  Folders can be used to organize and group feeds as well as to filter items in **All Content** and **Nominated**. Folders work similarly to [Wordpress’s post tags](http://codex.wordpress.org/Posts_Tags_Screen) however, folders only apply to feeds and will not overwrite your post tags. Feeds can belong to multiple folders at once. OPML subscriptions will automatically import folders and assign feeds according to the OPML structure._ 
+## Folders
 
-### Add a New Folder: 
-1. Select the **Folders** tab from the **PressForward** menu in the left toolbar.
-1. Underneath **Add a New Folder** enter a name for the folder. The Folder Name must be unique. 
-1. The slug and description fields are optional.  These fields may display on your site if your theme supports it. 
-1. When finished, click the **Add New Folder** button.
-1. The new folder will appear in the Table of Folders on the right. There are four pieces of information associated with each Folder in this view: The name, description, slug, number of feeds in that folder. 
+_The **Folders** panel allows users to create folders. Folders can be used to organize and group feeds as well as to filter items in **Feed Items** and **Nominated Items**. Folders work similarly to_ [_WordPress’s post tags_](http://codex.wordpress.org/Posts_Tags_Screen), _however, folders only apply to feeds and will not overwrite your post tags. Feeds can belong to multiple folders at once. OPML subscriptions will automatically import folders and assign feeds according to the OPML structure._
 
-![Add Feed to Folder from Quick Edit](https://raw.githubusercontent.com/PressForward/images/wiki/Folders--AddingFromQuickEdit.png)Add Feeds to Folders: 
+### Add a New Folder
 
-1. Feeds can be added to a folder once it is created from the **Subscribed Feeds** page.
-1. Hovering over any feed will bring up a menu of actions that can be applied to the feed.
-1. Feeds can quickly be added to folders by selecting **Quick Edit** and using the check boxes to assign the feed to folders. 
+1.  Select the **Folders** tab from the PressForward menu in the WordPress sidebar.
+2.  Enter a name for the folder in the **Name** field. The folder name must be unique.
+3.  Entering a **Slug**, which is a URL-friendly version of the name, is option.  
+4.  Selecting a **Parent Category** creates a folder hierarchy, and is also optional.
+5.  Adding a **Description** is also optional. This field may display on your site if your theme supports it.
+4.  When finished, click the **Add New Folder** button.
+5.  The new folder will appear in the table of folders on the right. There are four pieces of information associated with each folder in this view: the name, description, slug, and number of feeds in that folder.
 
-![Add Feed to Folder from Edit Feed](https://raw.githubusercontent.com/PressForward/images/wiki/Folders--AddingFromEditFeed.png)
+![Add-new-folder](https://github.com/user-attachments/assets/b50e574c-be1a-45de-a0b9-3b599a389f10)
 
-1. Feeds can also be assigned to folders inside of the **Edit Feed** page that appears when you click the title of an individual feed. New folders can also be created from this screen by clicking “+ Add New Folder” in the Folders pane on the right side of the **Edit Feed** screen.
 
-![Foldering%in%All%Content.png](https://raw.githubusercontent.com/PressForward/images/wiki/AllContent--Foldering.png)
+### Add Feeds to Folders
 
-### Filter Content by Folders: 
-1. Folders can be used to filter feed items in **All Content**.
-1. The **Folders** button on the right side of the screen will open a vertical pane containing a hierarchy of all the folders with feeds as well as feeds that are not contained in folders. 
-1. A hierarchical list of folders and their associated feeds will appear.  Select any folder to filter the content and show only feed items from feeds in that folder.
-1. To unfilter content select **Reset Filter** from the **Filter** drop down menu in the PressForward navigation bar.
+_Once a feed has been added to **Subscribed Feeds**, it can be added to a folder in two ways:_
+![Add-to-folder-quick-edit](https://github.com/user-attachments/assets/b69a4e24-a16b-4cc6-a5bc-55aa1af23c63)
+
+*   Hover over any feed and select **Quick Edit**. Then use the check boxes under **Folders** to assign the feed to folders.
+
+*   Hover over any feed and select **Edit** or just click on the title of the feed to bring up the **Edit Feed** page. Then use the check boxes under **Folders** section on the Feed settings panel to assign the feed to folders. (New folders can also be created from this screen by clicking **\+ Add New Folder** below the check boxes.)
+
+
+### Filter Content by Folders
+
+_Folders can be used to filter feed items in **Feed Items**._
+
+1.  The **Folders** button on the right side of the **Feed Items** navigation bar will open a vertical pane containing a hierarchy of all the folders with feeds as well as feeds that are not contained in folders.
+    
+2.  Select any folder to filter the content and show only feed items from feeds in that folder.
+    
+3.  To unfilter content, select **Reset Filter** from the **Filter** dropdown menu in the **Feed Items** navigation bar.
+    
