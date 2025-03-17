@@ -12,7 +12,7 @@ You may also wish to view the [Quick Start Guide](Quick-Start-Guide)
 * [Installing and Using the “Nominate This” Bookmarklet](https://github.com/PressForward/pressforward/wiki/User-Manual#installing-and-using-the-nominate-this-bookmarklet)
 * [Subscribe to RSS/Atom Feeds](https://github.com/PressForward/pressforward/wiki/User-Manual#subscribe-to-rssatom-feeds)
 * [Using the Feed Items Panel: How to Read, Nominate, and Add Comments to Items](https://github.com/PressForward/pressforward/wiki/User-Manual#using-the-feed-items-panel-how-to-read-nominate-and-add-comments-to-items)
-* [Using the Nominated Items Page: How to Review, Select, and Publish Nominations](https://github.com/PressForward/pressforward/wiki/User-Manual#using-the-nominated-items-page-how-to-review-select-and-publish-nominations)
+* [Using the Nominated Items Panel: How to Review, Select, and Publish Nominations](https://github.com/PressForward/pressforward/wiki/User-Manual#using-the-nominated-items-panel-how-to-review-select-and-publish-nominations)
 * [Posting Nominated Items to WordPress](https://github.com/PressForward/pressforward/wiki/User-Manual#posting-nominated-items-to-wordpress)
 * [Managing Feeds Using the Subscribed Feeds Page](https://github.com/PressForward/pressforward/wiki/User-Manual#managing-feeds-using-the-subscribed-feeds-page)
 * [Preferences](https://github.com/PressForward/pressforward/wiki/User-Manual#preferences)
@@ -148,7 +148,6 @@ The options in the **Feed Items** navigation bar allows users to sort and filter
     
 *   On the far right, the **Folders** button provides you with a list of the folders created within the plugin. (See the [Folders](https://github.com/PressForward/pressforward/wiki/User-Manual#folders) section to find out how to create and use folders). Clicking this button will allow you to sort feed items by their assigned folder.
     
-
 ### PressForward Toolbar
 
 Below the navigation bar, you will see feed items in either list or grid view. Each item contains the item title, the source feed, a snippet view of the item text, the date the item was retrieved by the plugin, and an item toolbar. The toolbar that appears with each individual post enables you to interact with each item and to select particular items for publication.
@@ -169,8 +168,7 @@ From left to right:
     
 *   Click on the bullhorn icon to see the **Amplify** options. If you are logged into WordPress with administrator permissions, you can use this button to send an item directly to WordPress **Posts** as a draft. If you are not, you can use this button to tweet the selected feed item.
     
-*   Each item also has three option buttons associated with it. The **X** option deletes the item, the checkmark marks the item as read or unread, and the eyeball hides the item. These options are user-specific. Deleting an item does not delete it from other users' **Feed Items** panels.
-    
+*   Each item also has three option buttons associated with it. The **X** option deletes the item, the checkmark marks the item as read or unread, and the eyeball hides the item. These options are user-specific. Deleting an item does not delete it from other users' **Feed Items** panels.    
 
 ### Reader View
 
