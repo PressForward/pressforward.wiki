@@ -120,53 +120,75 @@ _In addition to a single OPML import, users can also subscribe to OPML files in 
 _The OPML file will appear as a feed in the **All Feeds** panel, and each feed included in the file will appear as a child of the OPML file. If the OPML includes folders, PressForward will import the folder structure, as well. For more information, see the_ [_Folders_](https://github.com/PressForward/pressforward/wiki/User-Manual#folders) _section of the User Manual._
 
 
+## Using the Feed Items Panel: How to Read, Nominate, and Add Comments to Items
 
-## Using the All Content Page: How to Read, Nominate, and Add Comments to Items
+_The **Feed Items** panel is populated with items from the feeds you have added to the reader. (Items from the **Nominate This** bookmarklet can be found in **Nominated**.) In both the **Feed Items** and **Nominated** panels users have the option of viewing items in several ways, outlined below. Users may also browse in **Full Screen** mode by selecting that option on the top of the page._
 
-_The **All Content** page is populated with items from the feeds you have added to the reader. (Items from the **Nominate This** bookmarklet can be found in **Nominated**.) In both the **All Content** and **Nominated** pages users have the option of viewing items in several ways, outlined below. Users may also browse in  **Full Screen** mode by selecting that option on the top of the page._
+Select the **Feed Items** tab from the **PressForward** menu. From **Feed Items**, you can browse items by seeing the title, the first 75 characters of each post, and the name of the source feed.
 
-1. Select the **All Content** tab from the **PressForward** menu.
-1. From **All Content** you can browse items by seeing the title, the first 75 characters of each post, and the name of the source feed.
-1. The options in the **All Content** navigation bar allows users to sort and filter items, filter by folder, view items in infinite scroll or grid view, and get help using the plugin. As users scroll through content, the navigation bar will stick at the top of the window.
-* In the **View** dropdown menu, there are two modes to view items:
-	* The default browse view is the **Grid** “snippet” view. (Default options can be changed in the Preferences menu on the WordPress sidebar.)	
-	![All Content Grid View](https://raw.githubusercontent.com/PressForward/images/wiki/AllContent--Grid.png)
-		
-	* You can also switch to a **List** layout. 
+### Navigation Bar
 
-	![All Content List View](https://raw.githubusercontent.com/PressForward/images/wiki/AllContent--List.png)
+The options in the **Feed Items** navigation bar allows users to sort and filter items, filter by folder, view items in infinite scroll or grid view, and get help using the plugin. As users scroll through content, the navigation bar will stick at the top of the window.
 
-	![All Content List View](https://raw.githubusercontent.com/PressForward/images/wiki/AllContent--MenuOptions.png)
-	
-* In the **Filter** dropdown, you can filter  **All Content** by starred, hidden, nominated, unread, or drafted items. Choosing to reset the filter will show all items. Filtering items using this dropdown menu will reload the **All Content** page.
-* The **Sort** dropdown menu allows you to sort items by the date they were retrieved by the plugin's feed reader, and by the date the item was published. Sorting items does not reload **All Content**. Sorting and filtering choices can be traced using the breadcrumb trail at the top of the page.
-* The **Need Help?** button will direct you to this User Guide.
-* On the far right, the **Folders** button provides you with a list of the folders created within the plugin. (See below to find out how to create and use folders). Clicking this button will allow you to sort feed items by their assigned folder.
+![FeedItems-menu](https://github.com/user-attachments/assets/99255121-0e38-409c-abc6-4a2ff471286a)
 
-1. Below this navigation bar, you will see feed items in either list or grid view. Each list item contains the item title, the source feed, an item toolbar, a snippet view of the item text, and the date the item was retrieved by the plugin. The toolbar that appears with each individual post enables you to interact with each item and to select particular items for publication.
-	
-	![All Content Tool Bar](https://raw.githubusercontent.com/PressForward/images/wiki/AllContent--AnnotatedToolbar.png)
+*   In the **View** dropdown menu, there are two modes to view items:
+    
+    *   The default browse view is the **Grid** "snippet" view. (Default options can be changed in the **Preferences** menu on the WordPress sidebar.)![FeedItems-grid view](https://github.com/user-attachments/assets/a934b4a6-1c10-4844-9ebe-ec25518b9dfc)
 
- ![Amplify Button Options](https://raw.githubusercontent.com/PressForward/images/wiki/AllContent--Amplify.png)
+    *   You can also switch to a **List** layout.![FeedItems-list view](https://github.com/user-attachments/assets/68305f57-b19a-4e23-91f0-f7b656bd59a3)
+        
+    *   In either mode, you also have the option to toggle between **Infinite Scroll** (scroll down and the page automatically loads more content) and **Paginate** (provides previous and next page links at the bottom of the page)
+        
+*   In the **Filter** dropdown menu, you can filter **Feed Items** by my starred, hidden, my nominations, unread, drafted items, or date. Filtering items using this dropdown menu will reload **Feed Items**. Choosing to reset the filter will show all items.
+    
+*   The **Sort** dropdown menu allows you to sort items by the date they were retrieved by the plugin's feed reader and by the date they were published. Sorting items does not reload **Feed Items**. Sorting and filtering choices can be traced using the breadcrumb trail at the top of the page.
+    
+*   The **Need Help?** button will direct you to this user guide.
+    
+*   On the far right, the **Folders** button provides you with a list of the folders created within the plugin. (See the [Folders](https://github.com/PressForward/pressforward/wiki/User-Manual#folders) section to find out how to create and use folders). Clicking this button will allow you to sort feed items by their assigned folder.
+    
 
- From left to right:
-	* The info button (**i**) reveals more detailed information about the item, such as the original URL, the date published, the author, and assigned tags.
-	* The star is a user-specific feature that enables you to mark particular items that you would like to return to or find interesting.
-	* The comment box counts the number of comments that have been made on the post. Clicking on this box will allow you to add comments to the item, and to see comments others have made on the item.
-	* Select the single arrow to nominate the item for editorial review. Nominated items will appear under the **Nominated** section.
-	* Click on the bullhorn icon to see the **Amplify** options. If you are logged into WordPress with administrator permissions, you can use this button to send an item directly to a WordPress draft post. If you do not, you can use this button to tweet the selected feed item.
-1. Each item also has three option buttons associated with it. The 'X' option deletes the item, the checkmark marks the item as read, and the eyeball hides the item. These options are user-specific. Deleting an item does not delete it from other users' **All Content** page.
-	
+### PressForward Toolbar
+
+Below the navigation bar, you will see feed items in either list or grid view. Each item contains the item title, the source feed, a snippet view of the item text, the date the item was retrieved by the plugin, and an item toolbar. The toolbar that appears with each individual post enables you to interact with each item and to select particular items for publication.
+
+![PressForward-toolbar](https://github.com/user-attachments/assets/6c6529de-7f91-4a36-8e82-6abfe000c16f)
+
+![PressForward-toolbar-amplify](https://github.com/user-attachments/assets/e3abfbef-e540-4a14-9ad5-8316d0bba3e6)
+
+From left to right:
+
+*   The **Info** button (i) reveals more detailed information about the item, such as the original URL, the date published, the author, and assigned tags.
+    
+*   The **Star** button is a user-specific feature that enables you to mark particular items that you would like to return to or that you find interesting. You can use the **Filter** menu in the navigation bar to see only your starred items.
+    
+*   The **Comment** button counts the number of comments that have been made on the post. Clicking on this box will allow you to see comments others have made on the item and add your own comments.
+    
+*   Select the **Nominate** button (single arrow icon) to nominate the item for editorial review. Nominated items will appear in the **Nominated** panel.
+    
+*   Click on the bullhorn icon to see the **Amplify** options. If you are logged into WordPress with administrator permissions, you can use this button to send an item directly to WordPress **Posts** as a draft. If you are not, you can use this button to tweet the selected feed item.
+    
+*   Each item also has three option buttons associated with it. The **X** option deletes the item, the checkmark marks the item as read or unread, and the eyeball hides the item. These options are user-specific. Deleting an item does not delete it from other users' **Feed Items** panels.
+    
+
 ### Reader View
-1. In **All Content**, clicking on the title of a feed item will open the **Reader View**. This window allows you to view the feed item title, author, and source feed, as well as the complete text and associated images. 
-* Using the links at the bottom, you can open the original item in a new window, or reset readability if there are errors in the text. 
-* In the top right corner, you can find information about the item that comes before this item in **All Content**. In the bottom right corner, you can choose to move to the next item.
-* In the middle of the right pane, you can add comments, or read comments added by other users. 
-* Using the toolbar in the bottom right, you can get information about the item, star it, nominate it, or use the amplify button to send the item to draft or tweet.
-1. To close the **Reader View**, click the 'x' in the top right corner, or use the 'Close' button in the bottom right toolbar. 
 
-	![Reading View All Content](https://raw.githubusercontent.com/PressForward/images/wiki/ReadingView.png)
-	
+In **Feed Items**, clicking on the title of a feed item will open the **Reader View**. This window allows you to view the feed item title, author, and source feed, as well as the complete text and associated images.
+
+*   Using the links at the bottom, you can open the original item in a new window or reset readability if there are errors in the text.
+    
+*   In the top right corner, you can find information on and a link to the previous item in **Feed Items**. In the bottom right corner, you can choose to move to the next item.
+    
+*   In the middle of the right pane, you can add comments or read comments added by other users.
+    
+*   Using the toolbar in the bottom right, you can get information about the item, star it, nominate it, or use the amplify button to send the item to draft or tweet.
+    
+*   To close the **Reader View**, click the **X** in the top right corner, or use the **Close** button in the bottom right toolbar.
+    
+![Reader-view](https://github.com/user-attachments/assets/d8b805bd-b8db-4ad0-bf44-0c156869b99a)
+
+
 ## Using the Nominated Page: How to Review, Select, and Publish Nominations
 
 Select the **Nominated** tab.
