@@ -42,35 +42,39 @@ Once installed, two items will appear in your Wordpress sidebar: **PressForward*
 
 ## Installing and Using the “Nominate This” Bookmarklet
 
-_The **Nominate This** bookmarklet allows you to visit a static page on the web, and nominate the page content, or send the page content to a draft WordPress post. The **Nominate This** bookmarklet, once placed in your browser's bookmarks bar, can be used to nominate any item, even those not associated with RSS/Atom feeds._
-
-_Version 4.3 and Later:_ If you are experiencing issues with the Nominate This bookmarklet, please make sure that you are using the latest version of PressForward. After updating the PressForward plugin please make sure to uninstall the bookmarklet (delete the bookmarklet from your bookmark bar) and then reinstall the updated bookmarklet from the tools tab in PressForward. 
+_The **Nominate This** bookmarklet allows you to visit a static page on the web and nominate the page content or draft it as a WordPress post. The **Nominate This** bookmarklet, once placed in your browser's bookmarks bar, can be used to nominate any item, even those not associated with RSS/Atom feeds._
 
 ### Installing the Nominate This Bookmarklet
 
-1. Make sure you have the bookmark bar visible in your browser. This is where the bookmarklet will go. (Most browsers have a "view" option in their menu bar, and the "bookmarks bar" options can be turned on there.) 
-1. The **Nominate This** bookmarklet can be found in two places. You can select **Tools** from the **PressForward** menu in the WordPress dashboard or find the bookmarklet as the first item in the **All Content** section.
-1. To complete the installation, drag and drop the **Nominate This** bookmarklet into your browser’s bookmark bar.
+1.  Make sure you have the bookmarks bar visible in your browser. This is where the bookmarklet will go. (Most browsers have a **View** option in their menu bar, and the bookmarks bar options can be turned on there.)
+    
+2.  The **Nominate This** bookmarklet can be found in two places. You can select **Tools** from the PressForward menu in the WordPress sidebar. You can also find the bookmarklet as the first item in the **Feed Items** panel.
+    
+3.  To complete the installation, drag and drop the **Nominate This** bookmarklet into your browser’s bookmarks bar.
+    
+![NominateThis-Bookmarklet](https://github.com/user-attachments/assets/70178b22-129f-4fd0-80aa-8cd0ba89a346)
 
-![PressForward Installer](https://raw.githubusercontent.com/PressForward/images/wiki/NominateThis--InstallerTools.png)
-
-![PressForward Installer All Content](https://raw.githubusercontent.com/PressForward/images/wiki/NominateThis--InstallerAllContent.png)
+_**Nominate This** bookmarklet in **Feed Items**_
 
 ### Using the Bookmarklet
 
-1. Open a blog post or article you would like to nominate in your browser. 
-1. While you are on the page, click the **Nominate This** bookmarklet in your bookmark bar. A popup window will appear and the content from the current page will populate the title and content fields. 
-_(You will be prompted to log in if you are not already logged in.)_
-1. Check to be sure that the information you would like to display in the nomination is displayed in the **Nominate This** popup window. 
-1. Enter **Author(s)** names in the box provided if you wish to include that metadata.
-1. Add or select any Categories or Tags. If you choose not to at this stage, admins will have a chance to do so when the item is sent to draft.
-1. If you wish to also subscribe to the feed associated with the post you are nominating, check the subscribe to this sites feed box underneath the author field. Checking this box will prompt the plugin to attempt to add the RSS/Atom feed if one exists. If the plugin was able to successfully find and add a feed, it will appear in Subscribed Feeds.
-1. Click the **Nominate** button on the top right of the popup window. After the nomination has been processed, the window will then appear blank. Nominated items will appear in the **Nominated** tab. 
+1.  In your browser, open a blog post, article, or web page that you would like to nominate.
+    
+2.  While you are on the page, click the **Nominate This** bookmarklet in your bookmark bar. A popup window will appear and the content from the current page will populate the title and content fields. (Note: You will be prompted to log in if you are not already logged in.)
+    
+3.  Check to be sure that the information you would like to display in the nomination is displayed in the **Nominate This** popup window.
+    
+4.  Add the author name(s) in the box provided above **Enter Authors** if you wish to include that metadata.
+    
+5.  Add or select any **Categories** or **Tags**. If you choose not to at this stage, admins will have a chance to do so when the item is sent to draft.
+    
+6.  If you wish to also subscribe to the feed associated with the post you are nominating, check the "Nominate feed associated with this item" box underneath the author field. Checking this box will prompt the plugin to attempt to add the RSS/Atom feed if one exists. If the plugin was able to successfully find and add a feed, it will appear in **Subscribed Feeds** in the **Under Review** section. (For instructions on approving a nominated feed, see [here](managing-feeds-using-the-subscribed-feeds-panel.html#approving-nominated-feeds).)
+    
+7.  Click the **Nominate** button on the top right of the popup window. After the nomination has been processed, the window will briefly display the message, "Your nomination has been saved." Nominated items will appear in the **Nominated** panel. (Note: Users with administrative privileges will also see a **Send to Draft** button. Any items sent to draft will appear as drafts in the WordPress **Posts** panel.)
+    
+![NominateThis-PopUp](https://github.com/user-attachments/assets/9e0a57e7-3e55-449d-939e-678a4689dccc)
 
-
-Note: Users with administrative privileges will also see a “send to draft” button. Any items sent to draft will appear in draft status on the **Posts** page.
-
-![Nominate This Popup](https://raw.githubusercontent.com/PressForward/images/wiki/NominateThis--PopupWindow.png)
+_**Nominate This** popup window_
 
 ## Subscribe to RSS/Atom Feeds
 _Add feeds to PressForward using the Add Feeds page. Items from feeds will populate the “All Content” page. Once added successfully, your feed will appear in the Subscribed Feeds page. More information about feeds can be found [here](http://www.paulstamatiou.com/how-to-getting-started-with-rss/)._
