@@ -11,8 +11,8 @@ You may also wish to view the [Quick Start Guide](Quick-Start-Guide)
 * [Installing PressForward](https://github.com/PressForward/pressforward/wiki/User-Manual#installing-pressforward)
 * [Installing and Using the “Nominate This” Bookmarklet](https://github.com/PressForward/pressforward/wiki/User-Manual#installing-and-using-the-nominate-this-bookmarklet)
 * [Subscribe to RSS/Atom Feeds](https://github.com/PressForward/pressforward/wiki/User-Manual#subscribe-to-rssatom-feeds)
-* [Using the All Content Page: How to Read, Nominate, and Add Comments to Items](https://github.com/PressForward/pressforward/wiki/User-Manual#using-the-all-content-page-how-to-read-nominate-and-add-comments-to-items)
-* [Using the Nominated Page: How to Review, Select, and Publish Nominations](https://github.com/PressForward/pressforward/wiki/User-Manual#using-the-nominated-page-how-to-review-select-and-publish-nominations)
+* [Using the Feed Items Panel: How to Read, Nominate, and Add Comments to Items](https://github.com/PressForward/pressforward/wiki/User-Manual#using-the-feed-items-panel-how-to-read-nominate-and-add-comments-to-items)
+* [Using the Nominated Items Page: How to Review, Select, and Publish Nominations](https://github.com/PressForward/pressforward/wiki/User-Manual#using-the-nominated-items-page-how-to-review-select-and-publish-nominations)
 * [Posting Nominated Items to WordPress](https://github.com/PressForward/pressforward/wiki/User-Manual#posting-nominated-items-to-wordpress)
 * [Managing Feeds Using the Subscribed Feeds Page](https://github.com/PressForward/pressforward/wiki/User-Manual#managing-feeds-using-the-subscribed-feeds-page)
 * [Preferences](https://github.com/PressForward/pressforward/wiki/User-Manual#preferences)
@@ -188,57 +188,121 @@ In **Feed Items**, clicking on the title of a feed item will open the **Reader V
     
 ![Reader-view](https://github.com/user-attachments/assets/d8b805bd-b8db-4ad0-bf44-0c156869b99a)
 
+## Using the Nominated Items Panel: How to Review, Select, and Publish Nominations
 
-## Using the Nominated Page: How to Review, Select, and Publish Nominations
+_In **Nominated Items**, items nominated from **Feed Items** and from the **Nominate This** bookmarklet will appear in list view with an extended snippet. Users have the option of viewing items in several ways, outlined below. Users may also browse in **Full Screen** mode by selecting that option on the top of the page._
 
-Select the **Nominated** tab.
+Select the **Nominated Items** tab from the PressForward menu.
 
-![Nominated](https://raw.githubusercontent.com/PressForward/images/wiki/Nominated.png)
+![Screenshot of the Nominated panel](../assets/Screen Shot 2017-10-12 at 3.58.19 PM.png)
 
-1. In **Nominated**, the items nominated in **All Content** or through the **Nominate This** bookmarklet, will appear in list view with an extended snippet.
+### Navigation Bar
 
-1. Using the top navigation bar, nominated items can be sorted and filtered.
-* Items can be filtered by starred, unread, drafted, or by whether they have been archived. 
-* Items can be sorted by **Date of Item**, by **Date Nominated**, by **Date Retrieved**, or by number of  **Nominations received** via buttons on top left.
-* The third button, **Need Help?**, will bring you to this Guide.
-1. Like items in **All Content**, nominated items include the name of the item, the source feed, a longer snippet, the date the item was retrieved, and a toolbar with additional options. There are seven buttons on the toolbar:
+The options in the **Nominated Items** navigation bar allows users to sort and filter items, filter by folder, archive items, and get help using the plugin. As users scroll through content, the navigation bar will stick at the top of the window.
 
-	![Nominated Tool Bar](https://raw.githubusercontent.com/PressForward/images/wiki/Nominated--AnnotatedToolbar.png)
+*   In the **Filter** dropdown menu, you can filter by starred, unread, drafted, or by whether they have been archived. unread, or drafted items. Filtering items using this dropdown menu will reload the **Nominated** content. Choosing to reset the filter will show all items.
+    
+*   The **Sort** dropdown menu allows you to sort items by the date they were retrieved by the plugin's feed reader, by the date they were published, by the date they were nominated, or by the number of nominations received. Sorting items does not reload the **Nominated** content.
+    
+*   The **Need Help?** button will direct you to this user guide.
+    
+*   The **Archive all** button on the right will archive all of the items in **Nominated**. This option is not user-specific. It will archive the items in other users' **Nominated** panels. You can use the **Filter** menu in the navigation bar to toggle the visibility of archived items or to view only archived items.
+    
+*   On the far right, the **Folders** button provides you with a list of the folders created within the plugin. (See the [Folders](folders.html) section to find out how to create and use folders). Clicking this button will allow you to sort feed items by their assigned folder.
+    
 
-	* The first button is the "Info" button. When this button is selected, a popup window containing the item metadata will appear. Click the info button again to close the popup.
-	* The second button stars the item. You can use the navigation bar options to sort your starred items. 
-	* The third button allows you to comment, and to read the comments of other users, and has a counter that shows how many comments have been added to the item.
-	* The fourth button is not an action button. The icon on this button shows the number of times this item was nominated.
-	* The fifth button archives the item. 
-	* The sixth button sends the item to draft. Clicking this button creates an unpublished WordPress post containing the original text of the item, as well as the item metadata found in the info button.
-	* The final button is the **Nominated** version of the Amplify button. Clicking here allows you to tweet the item to your timeline.
-1. The remaining options in the **Nominated** item tile allow you to mark items as read, or to delete items completely. Use the two option buttons in the top right corner to perform these actions.
+### PressForward Toolbar
+
+Like items in **Feed Items**, nominated items include the name of the item, the source feed, a longer snippet, the date the item was retrieved, and a toolbar with additional options. There are seven buttons on the toolbar:
+
+![PressForward-toolbar-NominatedItems-Panel](https://github.com/user-attachments/assets/ad23238a-cb72-4fa5-92a2-5dffb855d33e)
+
+From left to right:
+
+*   The **Info** button (i) reveals more detailed information about the item, such as the original URL, the date published, the author, and assigned tags.
+    
+*   The **Star** button is a user-specific feature that enables you to mark particular items that you would like to return to or that you find interesting. You can use the **Filter** menu in the navigation bar to see only your starred items.
+    
+*   The **Comment** button counts the number of comments that have been made on the post. Clicking on this box will allow you to see comments others have made on the item and add your own comments.
+    
+*   The **Nomination Count** button (single arrow icon) is not an action button. The icon on this button shows the number of times this item was nominated.
+    
+*   The **Archive** button archives the item. This option is not user-specific. It will archive an item in other users' **Nominated Items** panels. You can use the **Filter** menu in the navigation bar to toggle the visibility of archived items or to view only archived items.
+    
+*   The **Draft** button (double arrow icon) sends the item to draft. Clicking this button creates an unpublished WordPress post containing the original text of the item, as well as the item metadata found using the **Info** button.
+    
+*   The bullhorn icon is the **Nominated Items** version of the **Amplify** button. You can use this button to tweet the selected item.
+    
+*   Each item also has two option buttons associated with it. The **X** option deletes the item, and the checkmark marks the item as read or unread. The **X** option is not user-specific. Deleting an item will delete it from other users' **Nominated Items** panels.
+    
 
 ### Nominated Reader View
-1. To open the **Reader View** within **Nominated**, click on the title of an item. This will launch the **Reader View**. This **Reader View** option works the same way as the **Reader View** opened from **All Content**, but contains the extended toolbar associated with **Nominated** items. 
-* Using the toolbar in the bottom right corner, you can send posts to draft, see the number of times an item has been nominated, and use the Amplify button to tweet an item to your timeline.
+
+In the **Nominated Items** panel, clicking on the title of a feed item will open the **Reader View**. This **Reader View** option works the same way as the **Reader View** opened from **Feed Items**, but contains the extended toolbar associated with **Nominated Items** items.
+
+![Reader-view](https://github.com/user-attachments/assets/e227270f-40ed-47ea-b77d-b6c5dd7716f9)
+
+*   Using the links at the bottom, you can open the original item in a new window or reset readability if there are errors in the text.
+    
+*   In the top right corner, you can find information on and a link to the previous item in **Nominated Items**. In the bottom right corner, you can choose to move to the next item.
+    
+*   In the middle of the right pane, you can add comments or read comments added by other users.
+    
+*   Using the toolbar in the bottom right, you can get information about the item, star it, see the number of times it has been nominated, archive it, send it to draft, or use the amplify button to tweet it.
+    
+*   To close the **Reader View**, click the **X** in the top right corner, or use the **Close** button in the bottom right toolbar.
+
 
 ## Posting Nominated Items to WordPress
-1. Once an item has been sent to draft (using the 'send to draft' button in either the **All Content** Amplify options or the 'send to draft' button in the **Nominated** item toolbar), users with administrator permissions can access these drafted WordPress posts, edit them, and publish them to the site. Posts sent to draft from the Nominate This bookmarklet will also appear here as drafts.
-	* Items sent to draft can be found in the WordPress "Posts" menu in the WordPress left sidebar. When you click on posts, you will see a list of posts with "**-Draft**" after the post title. 
-	* These drafted posts contain the content and metadata that the plugin found in the original feed item. Content and metadata can be edited from within the WordPress post edit interface.
-1. Text content will appear in the main post window. To see the metadata pulled in by the plugin, and to view or change which author will appear in the published version of the post, click on **Screen Options** in the top right corner of the post page, then make sure that the **Custom Fields** option is checked.
-	* Once this option is selected, a number of custom fields generated by the plugin will appear under the post content. If you have allowed the plugin to overwrite the default WordPress author of the post, the name in the **item_author** field will appear as the author in the published version of the post. (This option can be found on the Preferences page of the plugin's WordPress sidebar menu, and is on by default.) 
-* The additional metadata will not be reflected in the published post unless your theme is set to show the content in these custom fields. See the WordPress documentation for custom fields to change these settings. 
-1. Once you have completed your edits, you can publish the post as you would any other WordPress post.
 
-## Managing Feeds Using the Subscribed Feeds Page
-1. The **Subscribed Feeds** page is a list of the feeds that have been added to your PressForward plugin via OPML or individual feed addition. The options at the top of the page, allow you to filter your subscribed feeds by:
-- Active feeds - Fully functional feeds that are actively used by the plugin 
-- Inactive feeds - Feeds that have been sent to draft by users because they are broken or are throwing errors. Dismissing an alert marks a feed as inactive.
-- Alerts - Feeds that are throwing alerts in PressForward's feed reader. These feeds may be taking too long to load, may have moved, or may be incompatible with the feed reader. Alerted feeds will also appear red in the "All" filter. You can also see the number of alerts in the Pressforward WordPress Menu next to **Subscribed Feeds**.
-- Under Review - Feeds that have been nominated through the Nominate This bookmarklet. These feeds will appear yellow in the "All" filter until they are approved.
-2. The **Subscribed Feeds** table headers allow you to find out more about how the plugin is using a feed.
-- The Folders header contains the names of the folders with which a feed is associated.
-- The "Last Time Feed Item Retrieved" column tells you when the plugin last found a new feed item on this feed.
-- The "Last Time Feed Checked" column tells you when the plugin last checked that feed for new items.
-- The "Items" column tells you how many items the plugin has pulled from that feed into All Content. 
-3. Feeds can be manually refreshed from the **Subscribed Feeds** page by clicking "Refresh" under the url in the Title column.
+1.  Once an item has been sent to draft (using the **Send to Draft** button in the **Amplify** options in **Feed Items** or the **Draft** button in the **Nominated** item toolbar), users with administrator permissions can access these drafted WordPress posts, edit them, and publish them to the site. Posts sent to draft from the **Nominate This** bookmarklet will also appear here as drafts.
+    
+    *   Items sent to draft can be found in the WordPress **Posts** panel, found in the WordPress sidebar. When you click on **All Posts**, you will see a list of posts with " — Draft" after the post title.
+        
+    *   These drafted posts contain the content and metadata that the plugin found in the original feed item. Content and metadata can be edited from within the WordPress Edit Post interface.
+        
+2.  Text content will appear in the main post window. To see the metadata pulled in by the plugin and to view or change which author will appear in the published version of the post, click on **Settings** icon in the top right corner of the post page.Once this option is selected, a number of custom fields generated by the plugin will appear in a menu to the right of the post content. 
+
+    *   In the **PressForward** section, you will see an option to forward to the item's original URL. If you choose to forward, visitors to the item will be forwarded to the source item URL. (This option can be found in the **Preferences** tab of the PressForward menu and is off by default.) 
+
+    *   In the **Nomination Info** section, you will see the **Author on Source** information. If you have allowed the plugin to overwrite the default WordPress author of the post, the name in the **Autbor on Source** field will appear as the author in the published version of the post. (This option can be found in the **Preferences** tab of the PressForward menu and is on by default.)
+        
+3.  Once you have completed your edits, you can publish or schedule the post as you would any other WordPress post.
+
+## Managing Feeds Using the Subscribed Feeds Panel
+
+*   The **Subscribed Feeds** panel is a list of the feeds that have been added to your PressForward plugin via OPML or individual feed addition. The options at the top of the page allow you to filter your subscribed feeds by:
+    
+    *   **Active** - Fully functional feeds that are actively used by the plugin.
+        
+    *   **Inactive** - Feeds that have been sent to draft by users because they are broken or are throwing errors. Dismissing an alert marks a feed as inactive.
+        
+    *   **Alerts** - Feeds that are throwing alerts in PressForward's feed reader. These feeds may be taking too long to load, may have moved, or may be incompatible with the feed reader. Alerted feeds will also appear red in the **All** filter tab. You can also see the number of alerts in the PressForward menu next to **Subscribed Feeds**.
+        
+    *   **Under Review** - Feeds that have been nominated through the **Nominate This** bookmarklet. These feeds will appear yellow in the **All** filter tab until they are approved.
+        
+*   The **Subscribed Feeds** table header allows you to find out more about how the plugin is using a feed.
+    
+    *   The **Folders** column contains the names of the folders with which a feed is associated.
+        
+    *   The **Last Time Feed Item Retrieved** column tells you when the plugin last found a new feed item on this feed.
+        
+    *   The **Last Time Feed Checked** column tells you when the plugin last checked that feed for new items.
+        
+    *   The **Items** column tells you how many items the plugin has pulled from that feed into **All Content**.
+        
+*   Feeds can be manually refreshed from the **Subscribed Feeds** page by clicking **Refresh Feed Items** under the url in the **Title** column.
+    
+
+### Approving Nominated Feeds
+
+1.  In the **Subscribed Feeds** panel, click **Under Review** to see the feeds that have been nominated through the **Nominate This** bookmarklet.
+    
+2.  Hover over the name of the feed under the **Title** column to see your options. If you want to add the nominated feed, click **Quick Edit**. (If you do not want to add the nominated feed, you can just click **Trash**.)
+    
+3.  In **Quick Edit**, select the dropdown menu next to **Status**. Select **Active** instead of **Pending Review**. (You can also change the tags and folders associated with the feed here.)
+    
+4.  Click **Update** in the bottom right corner of **Quick Edit**.
 
 ## Preferences
 ![Preferences Panel](https://raw.githubusercontent.com/PressForward/images/wiki/PreferencesPanel.png)
