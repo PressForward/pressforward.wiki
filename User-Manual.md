@@ -303,48 +303,109 @@ In the **Nominated Items** panel, clicking on the title of a feed item will open
 3.  In **Quick Edit**, select the dropdown menu next to **Status**. Select **Active** instead of **Pending Review**. (You can also change the tags and folders associated with the feed here.)
     
 4.  Click **Update** in the bottom right corner of **Quick Edit**.
-
 ## Preferences
-![Preferences Panel](https://raw.githubusercontent.com/PressForward/images/wiki/PreferencesPanel.png)
-###User Options
-_Users can control aspects of the content display in the All Content and Nominated pages by setting preferences here._
 
-1. **Infinite Scroll Active** - When this box is checked, users can scroll through content continuously.  Infinite scroll is on by default. 
-1. **Show side menu** - When this box is checked, a menu that includes a list of feeds with alerts displays on the right side of the All Content and Nominated pages. The ‘Menu’ option is turned off by default.
-1. **Number of feed items per page** - Setting this number determines how many items will appear on the All Content and Nominated pages when infinite scroll is turned off. 20 items per page is the default. 
+To access the **Preferences** panel, click the **Preferences** tab in the PressForward menu.
+
+### User Options
+
+_Users can control aspects of the content display in the Feed Items and Nominated Items pages by setting preferences here._
+
+1.  **Infinite Scroll**: When this box is checked, users can scroll through content continuously. Infinite scroll is on by default.
+    
+2.  **Side menu**: When this box is checked, a menu that includes a list of feeds with alerts displays on the right side of the **Feed Items** and **Nominated Items** panels. This option is turned off by default.
+    
+3.  **Number of feed items per page**: Setting this number determines how many items will appear on the **Feed Items** and **Nominated Items** panels when infinite scroll is turned off. 20 items per page is the default.
+
+4.  **Email notifications**: Select the situtions when PressForward sends the user an email notification: upon successful item nomination, when a nomination is promoted, or when a comment is post on an item with which the user has interacted.
+    
 
 ### Site Options
-_These preferences are available only to users with an Administrator role in PressForward. Options set on this page will determine behavior across the site as a whole._
 
-1. **Seconds to redirect user to source**: 0 means no redirect. PressForward makes use of [canonical URLs.](http://en.wikipedia.org/wiki/Canonical_link_element) If you would like to redirect your readers automatically to the items aggregated by the feed reader and published to your site, this setting will determine how long to wait before redirecting. The default setting is 0 seconds. The redirect setting can be manually overridden in the Edit Post page by editing the forwarding status in the publish box. 
-1. **Use advanced user role management?**: This option may be needed if you customize user roles or capabilities within your wordpress install.  For sites that manage multiple users using special plugins, administrators can use this option to insure PressForward respects customized user roles and capacities. See the [Wordpress codex](http://codex.wordpress.org/Roles_and_Capabilities) for more information on user roles. This is off by default. 
-1. **Show item author as source**: When this preference is on, the name of the author in a PressFoward item will appear in the item_author custom field when the item is sent to Draft. This author will overwrite the creator of the post. This is on by default.
-1. **Turn alerts on**: By default this option is on. When alerts are on, feeds that continually return errors display as alerted. You can dismiss alerts in the Subscribed Feeds page.
-1. **Months to retrieve and retain feed items**: This number determines the number of months that items aggregated by the PressForward feed reader will remain visible in All Content. This is set to 2 months by default.
-1. **Number of errors before a feed is marked as malfunctioning**: Feeds sometimes respond slowly or have errors that cause them to be unreadable. This setting determines the number of consecutive errors PressForward will allow from a feed before creating an alert and disabling it. The default is 3 errors.
-1. **Minutes between feed retrieval cycles**: This setting is the frequency at which PressForward will attempt to start the process of retrieving all the feeds your list. **_Warning_**: if you have a large number of feeds this setting should not go below 30 minutes. 
-1. **Post status for new content.**: This setting allows you to set a default post status that gets set when you send nominations to become posts. Options include: Published, Privates, Draft or Pending Review. See the [WordPress documentation](https://codex.wordpress.org/Post_Status) for more information on each post status. 
-1. **Post type for New Content**: This setting allows you to set a default post status that gets set when you send nominations to become posts. The default WordPress post types are: Posts, Pages, and Media. Any custom post types will also appear here. For more information of Post Types see the [WordPress documentation](https://codex.wordpress.org/Post_Types).
+_These preferences are available only to users with administrator privileges in PressForward. Options set on this page will determine behavior across the site as a whole. They are grouped into four categories._
+
+#### Source Options
+
+1.  **Opt-in to allow us to collect non-sensitive diagnostic information?** Users will be prompted to opt-in or opt-out upon update to version 5.0 of PressForward. This prefrence can be updated anytime through the Site Options tab in Preferences.
+    
+1.  **Redirect to source**: 0 means no redirect. PressForward makes use of [canonical URLs.](http://en.wikipedia.org/wiki/Canonical_link_element) If you would like to redirect your readers automatically to the items aggregated by the feed reader and published to your site, this setting will determine how long to wait before redirecting. The default setting is 0 seconds. The redirect setting can be manually overridden in the Edit Post page by editing the forwarding status in the publish box.
+
+2.  **Source author**: When this preference is on, the name of the author in a PressFoward item will appear in the item\_author custom field when the item is drafted. This author will overwrite the creator of the post. This is on by default.
+
+3.  **Source statement position**: This setting controls where the link to the source will be positioned on published content: Top or Bottom.
+
+4.  **Source statement format**: These settings allow the for control of the source statement formats for PressForward items with or without a publication. Use the {{item}} and {{publication}} placeholders. "Format without publication" will be used when no publication name can be detected automatically. Leave both fields empty to disable the source statement.
+
+5.  **Archive.org integration**: When this setting is enabled, PressForward will submit items to the Internet Archive (archive.org) when they are promoted to Draft status. Read more about the [Internet Archive](https://archive.org/about/).
+
+#### Email Options
+
+1.  **Nomination emails**: Input email address, separated by commas, to receive notifications about new nominates.
+
+2.  **User defaults**: These settings configure the default user preferences for email notifications, and can be overridden by individual users on the **User Options** panel. The three possible notifications are when a user has successfully nominated an item, when an item that a user has nominated has been promoted, and when a comment is posted on an item with which the user has interacted.
+
+#### Feed Options
+
+1.  **Time to retain feed items**: This number determines the number of months that items aggregated by the PressForward feed reader will remain visible in **Feed Items**. This is set to 2 months by default.
+    
+2.  **Error Limit**: Feeds sometimes respond slowly or have errors that cause them to be unreadable. This setting determines the number of consecutive errors PressForward will allow from a feed before creating an alert and disabling it. The default is 3 errors.
+    
+3.  **Retrieval frequency**: This setting is the frequency at which PressForward will attempt to start the process of retrieving all the feeds your list.
+    *   _**Warning**_: if you have a large number of feeds this setting should not go below 30 minutes.
+
+#### Nomination and Promotion Options
+
+1.  **Promoted item behavior**: These settings control the behavior of the PressForward items created when promoting nominated items or feed items. 
+
+    *   **Post type**: This setting allows you to set a default post status that gets set when you send nominations to become posts. The default WordPress post types are: Posts, Pages, and Media. Any custom post types will also appear here. For more information on post types see the [WordPress documentation](https://codex.wordpress.org/Post_Types).
+    *   **Post status**: This setting allows you to set a default post status that gets set when you send nominations to become posts. Options include: Published, Privates, Draft, or Pending Review. See the [WordPress documentation](https://codex.wordpress.org/Post_Status) for more information on each post status.
+    
+2.  **Nominate This**: By default, Nominate This will use the Block Editor, unless you are using a plugin like Classic Editor that allows the site admin or individual users to default to the Classic Editor. If you would like to force Nominate This to use the Classic Editor, regardless of plugins or user settings, select Yes.
+    
 
 ### User Control
-_These preferences determine the type of access granted to each user role within the PressForward plugin. The user roles allowed by PressForward in order of most restrictive to least restrictive include: Administrator, Editor, Contributor, and Subscriber. These are based on the default WordPress user roles. For more information on customizing user roles refer to the [WordPress codex]((http://codex.wordpress.org/Roles_and_Capabilities)._
 
-1. **PressForward Menu Group**: The default is Contributor. PressForward Menu Group sets the user role required in order to access the PressForward plugin from the WordPress dashboard.
-2. **All Content Menu**: All Content Menu sets the user role required to see items in All Content. This is set to contributor by default.
-3. **Nominated Menu**: Nominated Menu sets the user role required to see items in Nominated. This is set to contributor by default.
-4. **Non-User Preference Tabs**: Side-wide Preferences sets the user role required to access the preferences on this page. This is set to administrator by default.
-5. **Feeder Menu**: Feeder Menu sets the user role required to access the Add Feeds and Subscribed Feeds pages. This is set to editor by default.
-6. **Internal Commenting Feature**: Internal Commenting Feature sets the user role required to be able to add comments in the All Content, Nominated, and Reader View pages. Comments are not publicly visible when an item is moved to draft status in the WordPress Posts menu. This is set to contributor by default.
-7. **Debugging Log**: Debugging sets the user role required to access the Debugging page from the PressForward menu when it is turned on. This is set to administrator by default.
+1.  **Advanced user roles?**: This option may be needed if you customize user roles or capabilities within your WordPress install. For sites that manage multiple users using special plugins, administrators can use this option to insure PressForward respects customized user roles and capacities. See the [Wordpress documentation](http://codex.wordpress.org/Roles_and_Capabilities) for more information on user roles. This is off by default.
+
+#### Access by Role
+_These preferences determine the type of access granted to each user role within the PressForward plugin. The user roles allowed by PressForward in order of most restrictive to least restrictive include: administrator, editor, contributor, and subscriber. These are based on the default WordPress user roles. For more information on customizing user roles refer to the_ [_WordPress documentation_](https://codex.wordpress.org/Roles_and_Capabilities)_._
+
+
+1.  **PressForward Menu Group**: This sets the user role required in order to access the PressForward plugin from the WordPress Dashboard. This is set to contributor by default.
+    
+2.  **Feed Items Menu**: This sets the user role required to see items in **Feed Items**. This is set to contributor by default.
+    
+3.  **Nominated Items Menu**: This sets the user role required to see items in **Nominated Items**. This is set to contributor by default.
+
+4.  **Nominate This**: This setting controls accesso the Nominate This bookmarklet. This is set to Subscriber by default. Note, ability to use different features of the Nominate This bookmarklet will be set by user permissions on feed item and post post types.
+    
+5.  **Non-User Preference Tabs**: This sets the user role required to access the **Site Options**, **User Control**, and **Module Control** preferences in the **Preferences** panel. This is set to administrator by default.
+    
+6.  **Feeder Menu**: This sets the user role required to access the **Add Feeds** and **Subscribed Feeds** panels. This is set to editor by default.
+
+7.  **Stats Panel**: This sets the user role required to access the Stats plan under the Tools menu option. This is set to editor by default.
+
+8.  **Internal Commenting Feature**: This sets the user role required to be able to add comments in **All Content**, **Nominated**, and **Reader View**. Comments are not publicly visible when an item is moved to draft status in the WordPress **Posts** menu. This is set to contributor by default.
+    
+9.  **Debugging Log**: Debugging sets the user role required to access the debugging log (**View Log**) from the PressForward menu when it is turned on. This is set to administrator by default.
+    
 
 ### Module Control
-_PressForward Modules are addons to alter or improve the functionality of the plugin._
 
-1. **Internal Commenting**: This module provides a for users to comment on posts throughout the editorial process. This module is on by default. 
-1. **Debugger Log Viewing Module**: This module provides a way to view the feed retrieval log within the dashboard. This module is on by default.
-1. **Foo Test Module**: This module provides a set of test functions for developers to check. This module is off by default.
-1. **RSS Import Module**: This module provides the core functionality to read RSS feeds and translate them into PressForward's system. This module is on by default.
-1. **RSS Output Module**: This module provides a way to output RSS Feeds from your subscribed items. An RSS Feed consisting of all your subscribed items will be available at your domain "/feedforward." This module is on by default.
+_PressForward modules are add-ons to alter or improve the functionality of the plugin._
+
+1.  **Enable Internal Commenting**: This module provides a way for users to comment on posts throughout the editorial process. This module is on by default.
+    
+2.  **Enable Debugger Log Viewing Module**: This module provides a way to view the feed retrieval log within the WordPress Dashboard. This module is on by default.
+    
+3.  **Enable Foo Test Module**: This module provides a set of test functions for developers to check. This module is off by default.
+    
+4.  **Enable opml-subscribe Module**: This module needs to overwrite the setup-module function and give a description. This module is on by default
+
+5.  **Enable RSS Import Module**: This module provides the core functionality to read RSS feeds and translate them into PressForward's system. This module is on by default.
+    
+6.  **Enable RSS Output Module**: This module provides a way to output RSS feeds from your subscribed items. An RSS feed consisting of all your subscribed items will be available at your domain "/feedforward." This module is on by default.
+
 
 ## Tools
 
