@@ -52,9 +52,7 @@ _The **Nominate This** bookmarklet allows you to visit a static page on the web 
     
 3.  To complete the installation, drag and drop the **Nominate This** bookmarklet into your browser’s bookmarks bar.
     
-![NominateThis-Bookmarklet](https://github.com/user-attachments/assets/70178b22-129f-4fd0-80aa-8cd0ba89a346)
-
-_**Nominate This** bookmarklet in **Feed Items**_
+![NominateThis-Bookmarklet in Feed Items](https://github.com/user-attachments/assets/70178b22-129f-4fd0-80aa-8cd0ba89a346)
 
 ### Using the Bookmarklet
 
@@ -74,47 +72,54 @@ _**Nominate This** bookmarklet in **Feed Items**_
     
 ![NominateThis-PopUp](https://github.com/user-attachments/assets/9e0a57e7-3e55-449d-939e-678a4689dccc)
 
-_**Nominate This** popup window_
-
 ## Subscribe to RSS/Atom Feeds
-_Add feeds to PressForward using the Add Feeds page. Items from feeds will populate the “All Content” page. Once added successfully, your feed will appear in the Subscribed Feeds page. More information about feeds can be found [here](http://www.paulstamatiou.com/how-to-getting-started-with-rss/)._
 
-_Feeds can be added 3 ways: one at a time, in batches using an OPML file, or by subscribing to an OPML file. Either way, you should save a list of your feeds in a backup file outside of the plugin._ 
+_Add feeds to PressForward using the **Add Feeds** panel. Items from feeds will populate the **Feed Items** panel. Once added successfully, your feed will appear in the **All Feeds** panel. More information about feeds can be found_ [_here_](https://en.wikipedia.org/wiki/RSS)_._
 
-![Adding Feeds](https://raw.githubusercontent.com/PressForward/images/wiki/SubscribeToFeeds.png)
+_Feeds can be added three ways: one at a time, in batches using an OPML file, or by subscribing to an OPML file. Either way, you should save a list of your feeds in a backup file outside of the plugin._
+
+![AddFeeds Panel](https://github.com/user-attachments/assets/68fd2c21-e685-4bb4-ae4f-fb657b842512)
 
 ### To add feeds one at a time:
 
-1. Select **Add Feeds** from the **PressForward** menu.
-1. On the **Subscribe to Feeds** tab, paste the complete URL (http://...) or RSS path into the “Add Single Feed” box. (eg. http://www.plosone.org/taxonomy/browse/neuroscience )
-1. HTTPS feeds can be added individually here.
-1. Click the "Save Options" button at the bottom of the Subscribe to Feeds panel.
+1.  Select **Add Feeds** from the PressForward menu.
+    
+2.  On the **Subscribe to Feeds** tab, paste the complete URL (http...) or RSS path into the **Feed URL** box. (e.g. [http://www.plosone.org/taxonomy/browse/neuroscience](http://www.plosone.org/taxonomy/browse/neuroscience))
+    
+3.  Click the **Check Feed** button next to the URL input to validate the feed. If the site has a feed which is different from the inputed URL, it will be detected. To use that feed, click the **Use Detected URL** button
+    
+4.  Click the **Subscribe to Feed** button to finalize the subscription.
+    
 
-_When feeds have been added successfully, the following message will appear at the top of your window: You have submitted a feed. If there are problems with the feed you added, the message will read: You have submitted a feed. The feed was not found. **Note:** When a feed is added with errors, it will immediately appear in a list of "Feed Problems" at the top of the Add Feeds page._
+_When feeds have been added successfully, the following message will appear at the top of your window: "You have submitted a feed." If there are problems with the feed you added, the message will read: "You have submitted a feed. The feed was not found." Note: When a feed is added with errors, it will immediately appear in the **Alerts** tab at the top of the **Add Feeds** panel._
 
 ### To add feeds in bulk:
 
-1. OPML files can be added using a live link. Copy and paste the link in the “Add OPML File” field. 
-1. **Or** drag a file from your desktop into the "Add OPML File" field.
-1. **Or** Click the "Upload OPML file" button to open a dialogue box, select a local OPML file from your directory and upload it to PressForward by clicking the "Add to Subscription list" button.
-1. Click the "Save Options" button at the bottom of the Subscribe to Feeds panel. 
+1.  OPML files can be added using a live link. Copy and paste the link in the **Add OPML File** field. Click the **Import** button.
+    
+2.  **Or** Click the **Upload OPML file** button to open a dialogue box, select a local OPML file from your directory. Click the **Import** button.
+    
 
-_When feeds have been added successfully, a message will appear at the top of the window which reads: You have submitted an OPML file. When the OPML file has errors, you will see the following message at the top of your window: You have added an OPML file. The OPML file was not found. **Note:** When an OPML file with errors is added to your feed, it will also appear in a list of Feed Problems at the top of the Add Feeds page._
+_When feeds have been added successfully, the following message will appear at the top of the window: "You have submitted an OPML file." When the OPML file has errors, you will see the following message at the top of your window: "You have added an OPML file. The OPML file was not found." (Note: When an OPML file with errors is added to your feed, it will also appear in the **Alerts** tab at the top of the **Add Feeds** panel.)_
 
 ## OPML Subscriptions
-In addition to a single OPML import, users can also subscribe to OPML files in the "Add Feeds" panel. An OPML subscription, similarly to an RSS subscription, will import all the feeds associated with the file and check for newly added feeds during the feed retrieval cycle. 
+
+_In addition to a single OPML import, users can also subscribe to OPML files in the **Add Feeds** panel. An OPML subscription, similarly to an RSS subscription, will import all the feeds associated with the file and check for newly added feeds during the feed retrieval cycle._
 
 ### Subscribe to an OPML
 
-1. Select the “OPML as Feed” tab in the “Add Feeds” panel.
-1. OPML subscriptions should be added using a live link. Copy and paste the link in the "Add OPML Subscription" field.
-1. Click the "Save Options" button. 
+1.  Select the **OPML as Feed** tab in the **Add Feeds** panel.
+    
+2.  OPML subscriptions should be added using a live link. Copy and paste the link in the **Add OPML Subscription** field.
+    
+3.  Click the **Submit** button.
+    
+4.  All of the feeds associated with an OPML subscription will appear in the **All Feeds** panel within 30 minutes. Click on **All Feeds** to confirm that each feed has been uploaded.
+    
 
-_All of the feeds associated with an OPML subscription will appear in the "Subscribed Feeds" panel within 30 minutes. The OPML file will appear as a feed in the “Subscribed Feeds” panel and each feed included in the file will appear a child of the OPML file. If the OPML includes folders, PressForward will import the folder structure as well. For more information see the [Folders](https://github.com/PressForward/pressforward/wiki/User-Manual#folders) section._
+_The OPML file will appear as a feed in the **All Feeds** panel, and each feed included in the file will appear as a child of the OPML file. If the OPML includes folders, PressForward will import the folder structure, as well. For more information, see the_ [_Folders_](https://github.com/PressForward/pressforward/wiki/User-Manual#folders) _section of the User Manual._
 
-![Subscribe to Feeds](https://raw.githubusercontent.com/PressForward/images/wiki/SubscribeToFeeds.png)
 
-Click on **Subscribed Feeds** to confirm that each feed has been uploaded. The syndicated content will begin to appear on the **All Content** page in 30 minutes.
 
 ## Using the All Content Page: How to Read, Nominate, and Add Comments to Items
 
