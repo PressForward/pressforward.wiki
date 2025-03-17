@@ -406,11 +406,34 @@ _PressForward modules are add-ons to alter or improve the functionality of the p
     
 6.  **Enable RSS Output Module**: This module provides a way to output RSS feeds from your subscribed items. An RSS feed consisting of all your subscribed items will be available at your domain "/feedforward." This module is on by default.
 
-
 ## Tools
 
-_The **Tools** page contains the Nominate This bookmarklet, as well as debugging tools for developers._
+To access the **Tools** panel, click the **Tools** tab in the PressForward menu.
 
+### Bookmarklet
+
+_The **Nominate This** bookmarklet allows you to visit a static page on the web and nominate the page content or draft it as a WordPress post. The **Nominate This** bookmarklet, once placed in your browser's bookmarks bar, can be used to nominate any item, even those not associated with RSS/Atom feeds. See_ [_Installing and Using the "Nominate This" bookmarklet_](https://github.com/PressForward/pressforward/wiki/User-Manual#installing-and-using-the-nominate-this-bookmarklet) _for more details._
+
+### Debug and Refresh
+
+_The Debug and Refresh panel includes options and advanced tools for system administrators who are attempting to test, debug, or execute advanced functionality. **Please note that these options are capable of breaking your retrieval process.**_
+
+1.  Clean Up: This button will attempt to clean up feed items. Using this button will manually initiate the process of selecting feed items more than 2 months old. There is a chance of initiating this process simultaneously with a process triggered automatically every 30 minutes. If this occurs, error messages will likely appear in your server logs.
+
+### Statistics
+
+_These tools generate statistics about your PressForward installation by querying and compiling information in the PressForward Stats API endpoint._
+
+1.  **Assemble Author Stats:** This button will generate a list of the authors of published PressForward posts and a count of how many times they have been published.
+2.  **Assemble Valid Posts for Stats:** This button generates a list of the feeds that published PressForward Posts have come from and a count of how many posts have published from that source.
+
+### OMPL Link
+
+_This tab contains an outbound OPML link that can be used to share your subscribed feeds as a subscription list with others._
+
+### Debug Log
+
+_This tab includes the Debug log for the plugin. It does not update in real time._
 ##Folders
 ![Folders Panel](https://raw.githubusercontent.com/PressForward/images/wiki/FoldersPage.png)
 
