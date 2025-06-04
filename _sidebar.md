@@ -8,7 +8,7 @@
     - [Using the Feed Items Panel: How to Read, Nominate, and Add Comments to Items](https://github.com/PressForward/pressforward/wiki/User-Manual#using-the-feed-items-panel-how-to-read-nominate-and-add-comments-to-items)
     - [Using the Nominated Items Panel: How to Review, Select, and Publish Nominations](https://github.com/PressForward/pressforward/wiki/User-Manual#using-the-nominated-items-panel-how-to-review-select-and-publish-nominations)
     - [Posting Nominated Items to WordPress](https://github.com/PressForward/pressforward/wiki/User-Manual#posting-nominated-items-to-wordpress)
-    - [Managing Feeds Using the Subscribed Feeds Page](https://github.com/PressForward/pressforward/wiki/User-Manual#managing-feeds-using-the-subscribed-feeds-page)
+    - [Managing Feeds Using the Subscribed Feeds Page](https://github.com/PressForward/pressforward/wiki/User-Manual#managing-feeds-using-the-subscribed-feeds-panel)
     - [Preferences](https://github.com/PressForward/pressforward/wiki/User-Manual#preferences)
     - [Tools](https://github.com/PressForward/pressforward/wiki/User-Manual#tools)
     - [Folders](https://github.com/PressForward/pressforward/wiki/User-Manual#folders)
