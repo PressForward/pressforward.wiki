@@ -192,7 +192,8 @@ _In **Nominated Items**, items nominated from **Feed Items** and from the **Nomi
 
 Select the **Nominated Items** tab from the PressForward menu.
 
-![Screenshot of the Nominated panel](../assets/Screen Shot 2017-10-12 at 3.58.19 PM.png)
+![Screenshot of the Nominated Items menu item](https://github.com/user-attachments/assets/d85f68ae-8e62-41b0-8470-6da63c28a88d)
+
 
 ### Navigation Bar
 
